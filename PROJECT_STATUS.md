@@ -1,6 +1,6 @@
 # PROJECT_STATUS — Mini-site Comparateur Pro
 
-Dernière mise à jour : 14 décembre 2026
+Dernière mise à jour : 14 décembre 2026 (lot « non bloqués » : police WOFF2 + enrichissement de 13 pages)
 Branche : `arena/60720710-mini-site-assurance` (base `36b72d9`)
 Phase courante : **Phases 0 et 1 terminées — Phase 2 (architecture cible) documentée — développement P1 en attente des validations bloquantes**
 
@@ -25,7 +25,7 @@ Phase courante : **Phases 0 et 1 terminées — Phase 2 (architecture cible) doc
 - Site isolé après développement : 127 pages HTML, 124 URL dans le sitemap (3 pages de conversion en `noindex, follow`), `robots.txt` créé, 0 page orpheline, 0 lien cassé.
 - Correspondance : 27 lignes du classeur réutilisent une page existante (15 P1) ; 84 pages à créer (41 P1, 43 P2) ; 16 pages existantes hors matrice.
 - Pages terminées (au sens « existante et saine ») : 43 pages existantes conservées telles quelles en l’état (aucune modification à ce stade).
-- Pages créées : 84 (41 P1 + 43 P2). Pages enrichies : 15. Pages en attente : relecture juridique et validation des points D5 à D11.
+- Pages créées : 84 (41 P1 + 43 P2). Pages enrichies : 28 (15 en `data-enrichi="v1"` → 578–1 105 mots ; 13 en `data-enrichi="v2"` le 14/12/2026 → 683–767 mots ; plus aucune page indexable sous 300 mots visibles). Pages en attente : relecture juridique et validation des points D5 à D11.
 
 ## Anomalies / points de vigilance
 1. Paramètres de campagne supprimés des liens internes tant que l’utilisateur n’a pas consenti (`script.js`) — arbitrage D1.
@@ -44,3 +44,9 @@ D1 paramètres de tracking avant consentement (tranché) • D2 mode de collecte
 - Rédaction de la matrice de contenu et des textes P1 (sans affirmations d’offres non validées).
 - Préparation du plan de tests QA et du guide de déploiement/rollback (`07_QA/`, `08_DEPLOYMENT/`).
 - Durcissement SEO/accessibilité transverse (robots.txt, OG, dimensions d’images, lien d’évitement sur 42 pages) — réversible et sans impact sur les URL SEA.
+
+## Optimisations appliquées le 14/12/2026 (site isolé, non publié)
+- Police Manrope : `assets/fonts/Manrope.woff2` généré depuis `Manrope.ttf` (53 840 octets contre 164 700, soit 32,7 %), `@font-face` mis à jour avec WOFF2 prioritaire et repli TTF, `<link rel="preload">` ajouté dans les 127 pages. Script reproductible : `tools/build_font_woff2.py`.
+- 13 pages existantes fines (189–224 mots) enrichies par `tools/enrich_p2_pages.py` (marqueur `data-enrichi="v2"`, idempotent) : contenu général uniquement, aucune garantie, aucun tarif ni partenaire affirmé.
+- Revue éditoriale automatique : `tools/review_content.py` → rapport `07_QA/03_REVUE_EDITORIALE_AUTO.md` (0 page indexable < 300 mots, 0 description > 180 caractères, 3 occurrences de « gratuit » à relire, 21 paragraphes transverses partagés).
+- Manifeste de fichiers régénéré : 158 fichiers (ajout `Manrope.woff2`).

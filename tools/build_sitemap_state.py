@@ -67,7 +67,7 @@ def main():
             role = {
                 ".html": "page HTML", ".css": "feuille de style", ".js": "script",
                 ".webp": "image WebP", ".jpg": "image JPG", ".png": "image PNG",
-                ".xml": "sitemap", ".txt": "texte",
+                ".xml": "sitemap", ".txt": "texte", ".woff2": "police WOFF2",
             }.get(ext, "autre")
             if fn == "robots.txt":
                 role = "robots.txt"
