@@ -260,7 +260,7 @@ def build_footer():
         '</div><div class="container footer-end">ComparateurPro © 2026 · Mise en relation avec des assureurs partenaires, sans souscription directe.</div></footer>'
     )
 
-def json_ld(file, title, desc, crumbs):
+def json_ld(file, title, desc, crumbs, faq=None):
     graph = [{
         "@type": "WebPage",
         "@id": f"{SITE_ORIGIN}{file}#webpage",
@@ -281,9 +281,18 @@ def json_ld(file, title, desc, crumbs):
         for i, (href, label) in enumerate(crumbs + [(file, title.split(" | ")[0])], 1):
             items.append({"@type": "ListItem", "position": i, "name": label, "item": f"{SITE_ORIGIN}{href}"})
         graph.append({"@type": "BreadcrumbList", "itemListElement": items})
-    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+    if faq:
+        graph.append({
+            "@type": "FAQPage",
+            "@id": f"{SITE_ORIGIN}{file}#faq",
+            "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                for q, a in faq
+            ],
+        })
+    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
 
-def head(file, title, desc, crumbs, robots=None, extra_image="assets/hero.webp"):
+def head(file, title, desc, crumbs, robots=None, extra_image="assets/hero.webp", faq=None):
     canonical = f"{SITE_ORIGIN}{file}"
     parts = [
         '<!doctype html>',
@@ -311,13 +320,27 @@ def head(file, title, desc, crumbs, robots=None, extra_image="assets/hero.webp")
         '<link rel="stylesheet" href="compare.css">',
         '<script defer src="script.js"></script>',
         '<script defer src="sms-verification.js"></script>',
-        f'<script type="application/ld+json">{json_ld(file, title, desc, crumbs)}</script>',
+        f'<script type="application/ld+json">{json_ld(file, title, desc, crumbs, faq)}</script>',
         '</head>',
     ]
     return "\n".join(parts)
 
 def form_data(fd):
     return f'<script type="application/json" id="topic-form-data">{json.dumps(fd, ensure_ascii=False)}</script>'
+
+def body_html(text):
+    """Échappe le texte tout en autorisant quelques balises de mise en forme (strong, a, em)."""
+    import re as _re
+    tokens = _re.split(r'(<a\b[^>]*>.*?</a>|<strong>.*?</strong>|<em>.*?</em>)', text, flags=_re.S)
+    out = []
+    for tok in tokens:
+        if not tok:
+            continue
+        if _re.fullmatch(r'<a\b[^>]*>.*?</a>|<strong>.*?</strong>|<em>.*?</em>', tok, flags=_re.S):
+            out.append(tok)
+        else:
+            out.append(e(tok))
+    return ''.join(out)
 
 def breadcrumb_html(crumbs, current_label):
     parts = ['<nav aria-label="Fil d’Ariane" class="page-breadcrumb container">']
@@ -326,14 +349,19 @@ def breadcrumb_html(crumbs, current_label):
     parts.append(f'<span aria-current="page">{e(current_label)}</span></nav>')
     return "".join(parts)
 
-def hero_html(eyebrow, h1, lead, image, alt, cta="Décrire mon besoin"):
+FORM_NOTE = "ComparateurPro facilite la mise en relation avec un ou plusieurs assureurs susceptibles d’étudier votre demande. La transmission dépend des partenaires disponibles ; chaque assureur décide librement des suites. Aucune proposition n’est garantie."
+LEGAL_NOTE = "ComparateurPro est un service de mise en relation : il ne vend ni ne gère aucun contrat d’assurance. Pour toute question sur un contrat, une cotisation ou un sinistre, adressez-vous à votre assureur."
+
+def hero_html(eyebrow, h1, lead, image, alt, cta="Décrire mon besoin", note=None):
+    note = FORM_NOTE if note is None else note
+    note_html = f'<span class="page-compare-note">{e(note)}</span>' if note else ''
+    button_html = f'<a class="page-button" href="#demande">{e(cta)} <span aria-hidden="true">→</span></a>' if cta else ''
     return (
         f'<section class="page-hero"><img src="{image}" alt="{e(alt)}" fetchpriority="high" width="1200" height="800">'
         '<div class="page-hero-shade"></div>'
         f'<div class="container page-hero-content"><span class="page-eyebrow">{e(eyebrow)}</span>'
         f'<h1>{e(h1)}</h1><p>{e(lead)}</p>'
-        '<span class="page-compare-note">ComparateurPro facilite la mise en relation avec un ou plusieurs assureurs susceptibles d’étudier votre demande. La transmission dépend des partenaires disponibles ; chaque assureur décide librement des suites. Aucune proposition n’est garantie.</span>'
-        f'<a class="page-button" href="#demande">{e(cta)} <span aria-hidden="true">→</span></a></div></section>'
+        f'{note_html}{button_html}</div></section>'
     )
 
 def cards_html(eyebrow, title, intro, cards):
@@ -350,9 +378,9 @@ def details_html(sections):
     for i, (eyebrow, title, paragraphs, items) in enumerate(sections, 1):
         parts.append(f'<section class="detail-section" id="point-{i}"><div class="detail-aside"><span class="detail-number">{e(eyebrow)}</span><h2>{e(title)}</h2></div><div class="detail-body">')
         for p in paragraphs:
-            parts.append(f'<p>{p}</p>')
+            parts.append(f'<p>{body_html(p)}</p>')
         if items:
-            parts.append('<ul>' + ''.join(f'<li>{it}</li>' for it in items) + '</ul>')
+            parts.append('<ul>' + ''.join(f'<li>{body_html(it)}</li>' for it in items) + '</ul>')
         parts.append('</div></section>')
     parts.append('</div>')
     return "".join(parts)
@@ -415,7 +443,7 @@ def build_page(spec):
     if not spec.get("no_form") and not spec.get("form"):
         spec = dict(spec, form=DEFAULT_FORM)
     crumbs = spec.get("crumbs", [("index.html", "Accueil")])
-    h = head(file, spec["title"], spec["desc"], crumbs, robots=spec.get("robots"), extra_image=spec.get("hero_img", "assets/hero.webp"))
+    h = head(file, spec["title"], spec["desc"], crumbs, robots=spec.get("robots"), extra_image=spec.get("hero_img", "assets/hero.webp"), faq=spec.get("faq"))
     body_attr = ' class="page-info"' if spec.get("no_form") else ''
     # Une page sans formulaire n'injecte pas de formulaire de lead (script.js) ; une page
     # avec formulaire doit soit définir 'form', soit réutiliser une configuration existante.
@@ -430,15 +458,18 @@ def build_page(spec):
     if spec.get("no_form"):
         cta_href = spec.get("cta_href", "contact.html")
         cta_label = spec.get("cta", "Nous contacter")
+        note = spec.get("hero_note", LEGAL_NOTE)
+        note_html = f'<span class="page-compare-note">{e(note)}</span>' if note else ''
+        button_html = f'<a class="page-button" href="{cta_href}">{e(cta_label)} <span aria-hidden="true">→</span></a>' if cta_label else ''
         parts.append(
             f'<section class="page-hero"><img src="{spec.get("hero_img", "assets/services.webp")}" alt="{e(spec.get("hero_alt", ""))}" fetchpriority="high" width="1200" height="800">'
             '<div class="page-hero-shade"></div>'
             f'<div class="container page-hero-content"><span class="page-eyebrow">{e(spec["eyebrow"])}</span>'
             f'<h1>{e(spec["h1"])}</h1><p>{e(spec["lead"])}</p>'
-            f'<a class="page-button" href="{cta_href}">{e(cta_label)} <span aria-hidden="true">→</span></a></div></section>'
+            f'{note_html}{button_html}</div></section>'
         )
     else:
-        parts.append(hero_html(spec["eyebrow"], spec["h1"], spec["lead"], spec.get("hero_img", "assets/hero.webp"), spec.get("hero_alt", spec["h1"]), cta))
+        parts.append(hero_html(spec["eyebrow"], spec["h1"], spec["lead"], spec.get("hero_img", "assets/hero.webp"), spec.get("hero_alt", spec["h1"]), cta, note=spec.get("hero_note")))
     if spec.get("intro"):
         parts.append(f'<section class="page-intro container"><span class="section-eyebrow">{e(spec.get("intro_eyebrow", "COMPRENDRE VOTRE BESOIN"))}</span><h2>{e(spec["intro"][0])}</h2><p>{spec["intro"][1]}</p></section>')
     if spec.get("cards"):

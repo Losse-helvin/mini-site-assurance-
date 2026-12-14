@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import site_common
 from gen_p1_data import P1
 from gen_p2_data import P2
+from gen_legal_data import LEGAL
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site-assurances_02")
@@ -29,7 +30,9 @@ REQUIRED = ["file", "title", "desc", "crumbs", "eyebrow", "h1", "lead", "hero_im
 
 def all_specs():
     specs = {}
-    for source in (P1, P2):
+    p1 = dict(P1)
+    p1.update(LEGAL)  # contenus légaux vérifiés (pages officielles ComparateurPro)
+    for source in (p1, P2):
         for key, spec in source.items():
             assert key == spec["file"], f"clé/ficnier incohérents : {key}"
             specs[key] = spec
