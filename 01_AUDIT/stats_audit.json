@@ -1,0 +1,64 @@
+{
+  "total_lignes": 111,
+  "p1": 56,
+  "p2": 55,
+  "reutilisees": 27,
+  "reutilisees_p1": 15,
+  "a_creer": 84,
+  "a_creer_p1": 41,
+  "a_creer_p2": 43,
+  "statuts": {
+    "Hors mapping LP direct": 31,
+    "LP à identifier": 68,
+    "LP associée – à valider": 5,
+    "LP fournie – à valider": 4,
+    "Parcours à identifier": 2,
+    "Parcours à développer": 1
+  },
+  "types": {
+    "Accueil": 1,
+    "Page rubrique": 8,
+    "Page univers": 3,
+    "Page catégorie / LP de lead": 9,
+    "Page offre / LP de lead": 24,
+    "Guide": 10,
+    "Page offre / mise en relation": 1,
+    "Page secteur": 18,
+    "Page métier": 16,
+    "Page profil": 4,
+    "Page intention / LP de lead": 4,
+    "Conversion": 3,
+    "Service": 2,
+    "Information": 8
+  },
+  "lp_fournies": [
+    {
+      "ligne": 30,
+      "url_proposee": "/assurances/sante-prevoyance/loi-madelin",
+      "url_lp": "https://www.comparateurpro.fr/assurance-tns-pro-v2-adw?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+      "page_existante": "loi-madelin.html"
+    },
+    {
+      "ligne": 34,
+      "url_proposee": "/assurances/sante-prevoyance/protection-sociale-collective",
+      "url_lp": "https://www.comparateurpro.fr/protection-sociale-collective/?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+      "page_existante": "assurance-salaries.html"
+    },
+    {
+      "ligne": 60,
+      "url_proposee": "/metiers/services-conseil/consultant",
+      "url_lp": "https://www.comparateurpro.fr/assurance-consultant-societe-conseil-v2/?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+      "page_existante": "aucune"
+    },
+    {
+      "ligne": 71,
+      "url_proposee": "/metiers/agriculture",
+      "url_lp": "https://www.comparateurpro.fr/assurance/agriculteur?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+      "page_existante": "aucune"
+    }
+  ],
+  "pages_existantes_total": 43,
+  "pages_existantes_mappees": 27,
+  "pages_existantes_hors_matrice": 16,
+  "collisions_fichiers": []
+}

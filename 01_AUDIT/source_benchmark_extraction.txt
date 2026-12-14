@@ -1,0 +1,2632 @@
+
+B E N C H M A R K C O N C U R R E N T I E L & C A RT O G R A P H I E D E S A RC H I T E C T U R E S W E B
+TNS · IARD · Protection Sociale Collective
+Analyse comparative de 4 enseignes : Alan — Matmut Pro — Indépendant.io — Allianz
+B E N C H M A R K C O N C U R R E N T I E L & C A RT O G R A P H I E D E S A RC H I T E C T U R E S W E B
+TNS · IARD · Protection Sociale Collective
+Analyse comparative de 4 enseignes : Alan — Matmut Pro — Indépendant.io — Allianz
+47625019361212 cartographies d'architecture
+12 cartographies d'architecture
+27812481936123 analyses de marché
+3 analyses de marché
+450523419361290 URLs vérifiées
+90 URLs vérifiées
+4762506698523 tableaux comparatifs
+3 tableaux comparatifs
+2276434669852Synthèse & recommandations
+Synthèse & recommandations
+Date du relevé : 11 décembre 2026 · Méthode : lecture de pages, extraction de menus, vérification HTTP, recherche indexée · Aucune page, offre ou URL inventée — voir le répertoire des sources (section 7).
+Sommaire
+47625061264
+Contexte, périmètre & méthode
+Synthèse exécutive
+Marché TNS — analyse, comparatif & cartographies (Alan, Matmut Pro, Indépendant.io, Allianz)
+Marché IARD — analyse, comparatif & cartographies
+Marché Protection Sociale Collective — analyse, comparatif & cartographies
+Synthèse & recommandations par marché
+Répertoire des sources & URLs vérifiées
+476250138246Livrables associés : 12 cartographies au format SVG (modifiable) + HTML/CSS (consultable) + PNG (image) dans 01-cartographies/ ; PDF combiné de présentation 01-cartographies/pdf/cartographies-12-combine.pdf ; analyses détaillées dans 02-analyses/ ; comparatifs dans 03-comparatifs/ ; synthèse dans 04-synthese/ ; sources dans 05-sources/ .
+Livrables associés : 12 cartographies au format SVG (modifiable) + HTML/CSS (consultable) + PNG (image) dans 01-cartographies/ ; PDF combiné de présentation 01-cartographies/pdf/cartographies-12-combine.pdf ; analyses détaillées dans 02-analyses/ ; comparatifs dans 03-comparatifs/ ; synthèse dans 04-synthese/ ; sources dans 05-sources/ .
+Contexte, périmètre & méthode
+47625061263
+Objectif. Réaliser un benchmark concurrentiel complet et une analyse des architectures web de quatre enseignes — Alan, Matmut Pro, Indépendant.io, Allianz — sur trois marchés : TNS (travailleurs non salariés), IARD (assurances professionnelles) et Protection Sociale Collective (santé, prévoyance et protection des salariés).
+Méthode. (1) Exploration des menus, hubs et pages produits des quatre sites ; (2) vérification HTTP des URLs candidates (90 testées : 53 en 200, 32 sous protection anti-bot confirmées par lecture de contenu, 404 écartés) ; (3) relevé des structures d'arborescence restituées en 12 cartographies homogènes ; (4) analyse croisée architecture / contenus / SEO / UX-UI / conversion ;
+(5) synthèse et recommandations. Les observations (constatées) sont distinguées des déductions (interprétations) dans les notes de chaque cartographie.
+Règles respectées. Les quatre enseignes sont conservées pour toute l'étude (aucun remplacement, aucun ajout) ; les offres absentes sont signalées « Offre non identifiée » — une fiche de constat remplace l'arborescence (cas Alan × IARD) ; aucune page, offre ou URL n'a été inventée.
+Synthèse exécutive
+47625061337
+Enseigne
+ADN observé
+TNS
+IARD
+Protection sociale collective
+Alan
+Assureur santé digital B2B & TNS
+✔ Mutuelle TNS + contenus Madelin (pas de prévoyance TNS)
+✘ Offre non identifiée
+✔ Mutuelle + prévoyance d'entreprise
+Matmut Pro
+Mutuelle + assurances pro, réseau physique
+✔ Hub complet (mutuelle, prévoyance, garanties, simulateur Madelin)
+✔ Complet (RC, MRP, locaux, cyber, juridique, décennale, véhicules, métiers)
+✔ Complet (Ociane TPE/PME/GE,
+prévoyance) — retraite collective ✘
+Indépendant.io
+Comparateur & média B2B affilié (pas un assureur)
+✔ Guides + comparatifs TNS
+✔ Comparateur assurance pro + guides
+✔ Guides obligations + comparatif mutuelles
+Allianz
+Généraliste, réseau
++ digital
+✔ Santé TNS + prévoyance ANCRE + RC dirigeant
+✔ Complet (matrice activité × métier × secteur)
+✔ Complet (Composio, prévoyance, PEE/PER Entreprise)
+Les 5 learnings clés : (1) le hub produit avec devis intégré (Matmut TNS) est le pattern gagnant ;
+(2) la segmentation par profil/taille structure la navigation et le SEO ; (3) les pages « obligations légales » sont l'entrée SEO commune aux 3 marchés ; (4) la preuve (labels, avis, réseau, transparence) différencie les acteurs ; (5) le contenu sans produit capte de la visibilité mais monétise faiblement.
+Marché TNS
+47625061135
+Enseignes : Alan · Matmut Pro · Indépendant.io · Allianz — Relevé du 11/12/2026
+476250150369
+Vue d'ensemble du marché TNS
+47625061270
+Le marché de la protection des Travailleurs Non Salariés articule deux briques : la mutuelle santé TNS (souvent éligible loi Madelin) et la prévoyance TNS (maintien de revenus, invalidité, capital décès). Les quatre enseignes étudiées couvrent ce marché de manières très différentes : deux assureurs complets (Matmut Pro, Allianz), un assureur santé spécialiste (Alan) et un comparateur/ éditorial (Indépendant.io).
+Enseigne
+Nature de l'offre TNS
+Périmètre observé
+Cartographie
+Alan
+Assureur santé en ligne
+Mutuelle TNS (Rubis/Émeraude/Saphir) + guides Madelin — pas de prévoyance TNS identifiée
+01-alan-tns
+Matmut Pro
+Assureur mutuel complet
+Hub dédié : mutuelle TNS, auto-entrepreneur, prévoyance (maintien de revenus + capital décès), 8 pages garanties, services, simulateur Madelin
+04-matmut-tns
+Indépendant.io
+Comparateur/ éditorial
+Guides mutuelle/prevoyance/Madelin + avis produits — aucune souscription propre
+07-
+independant-tns
+Allianz
+Assureur généraliste
+Branche « Ma protection » : santé TNS, prévoyance Madelin labellisée ANCRE, UNIM/UNICED, RC dirigeant
+10-allianz-tns
+476250117415
+Analyse par enseigne
+47625061159
+Alan (alan.com)
+49909985930/fr-fr/assurance-sante/conseils-
+/fr-fr/assurance-sante/conseils-
+Architecture web - Entrée TNS via un hub éditorial unique :
+47625050934mutuelle-tns-auto-entrepreneur
+mutuelle-tns-auto-entrepreneur
+476250466441/fr-fr/assurance-sante
+/fr-fr/assurance-sante
+1400154660521/garanties-et-remboursements-sante
+/garanties-et-remboursements-sante
+, qui regroupe les articles auto-entrepreneur, freelance, entreprise individuelle, comparateur 2026 et guides métier (architecte…). - Le produit vit sous le hub santé avec une section dédiée « assurance santé des indépendants » et un tableau
+de garanties
+article TNS renvoie vers le devis (
+. - Maillage court et orienté conversion : chaque
+271457456443/fr-company-discovery-dispatch
+/fr-company-discovery-dispatch
+).
+SEO & contenus - Forte couverture des requêtes longue traîne : « mutuelle auto-entrepreneur », « mutuelle freelance », « meilleure assurance santé TNS 2026 », « mutuelle entreprise individuelle »,
+« mutuelle architecte ». - Le comparateur éditorial annuel (« comparateur 2026 ») capte la requête transactionnelle de benchmark concurrentiel… tout en restant une page Alan (auto-positionnement). - Contenus Madelin détaillés (plafonds 7 % PASS + 3,75 %, exclusion micro-BIC/BNC) : c'est l'argument fiscal qui fait convertir le TNS réel.
+UX/UI & conversion - Design sobre, 100 % digital : devis en 2 min, sans carence, résiliation de l'ancienne mutuelle prise en charge — friction quasi nulle. - Preuve sociale immédiate (1,1 M de membres, 4,9/5, 41 000 entreprises) sur l'accueil. - Point faible : pas de page produit TNS autonome très structurée (pas de hub « /tns » produit), l'offre se découvre via les contenus ; pas de simulateur tarifaire TNS explicite (prix annoncés dans les articles).
+Points forts : contenu SEO de très haute qualité, parcours devis minimal, clarté tarifaire (formules Rubis/Émeraude/Saphir avec prix dans le contenu). Points faibles : prévoyance TNS absente (opportunité de gamme), dépendance au seul canal contenu pour l'acquisition TNS.
+Matmut Pro (matmut.fr/pro)
+50957705795/pro/protection-tns
+/pro/protection-tns
+Architecture web - Le modèle de référence du marché : brancheavec page
+racine hybride « Mutuelle TNS et prévoyance » intégrant directement le formulaire de devis santé (nombre d'adultes/enfants, CP → « Obtenir votre devis en ligne »). - Sous-branches produit :
+476250645622478596456/mutuelle-auto-entrepreneur
+/mutuelle-auto-entrepreneur
+49433746456/prevoyance
+/prevoyance
+59244266454/maintien-revenus
+/maintien-revenus
+666745200535/capital-deces
+/capital-deces
+4590956206476/mutuelle/garantie/*
+/mutuelle/garantie/*
+/mutuelle (offre Madelin),(6 niveaux),→
++
+. - Hub garanties : 8 pages profondes
+(hospitalisation,
+optique, dentaire, pharmacie, radiologie, aides auditives, médecines douces, 100 % Santé) — cocon
+308604156509/mutuelle/services/*
+/mutuelle/services/*
+SEO exhaustif. - Services : 7 pages(téléconsultation, réseau opticiens, e-
+services, 2e avis, coaching, premiers secours, accompagnement cancer). - Outils de conversion :
+Simulateur Loi Madelin (application dédiée), devis en 2 min, page conseils TNS.
+SEO & contenus - Maillage interne dense : hub → garanties → services → conseils, avec ancres descriptives. - Couvre toutes les requêtes du cahier des charges : mutuelle TNS, Madelin, auto-entrepreneur, maintien de revenus, capital décès, protections par garantie. - Les pages garanties répondent à la longue traîne « garantie optique mutuelle TNS », etc.
+UX/UI & conversion - Devis intégré au hub (pas de clic vers une autre page) : capture du lead au premier écran. - Réassurance mutualiste (ISO 9001, label RSE, tarifs négociés opticiens, tiers payant 48 h). - Point faible : arborescence profonde (URLs longues) ; le simulateur Madelin ouvre une application séparée (rupture de parcours).
+Points forts : complétude produit (santé + prévoyance + garanties + services + outils), devis embarqué, SEO de longue traîne par garantie. Points faibles : interface vieillissante perçue (design legacy Matmut), simulation Madelin hors-domaine principal.
+47625044537
+Indépendant.io
+64197165442866766205465/mutuelle-tns-haut-de-gamme/
+/mutuelle-tns-haut-de-gamme/
+2866970199524/prevoyance-tns/
+/prevoyance-tns/
+4076618199524/loi-madelin/
+/loi-madelin/
+5095770199524/assurance-auto-entrepreneur/
+/assurance-auto-entrepreneur/
+Architecture web - Pas de rubrique TNS dans le menu : les pages vivent en racine ( /mutuelle-
+47625053301tns/ ,
+,
+,
+,)
+— structure « hub de contenus » sans hub visible. - Rôle réel : comparateur & média affilié. Les guides intègrent des tableaux comparatifs (acteurs, tarifs d'appel, garanties) et des CTA « Voir
+131443115954go.independant.io/{partenaire}
+go.independant.io/{partenaire}
+l'offre » →(Alan, Aésio, Stello, Simplis, Coover, Wemind, April,
+Allianz, AXA…). - Parcours : requête Google → guide/comparatif → clic affilié → site assureur. La souscription n'a jamais lieu sur independant.io.
+SEO & contenus - Stratégie de requêtes « meilleures/top » : « meilleure mutuelle TNS », « mutuelle TNS haut de gamme », « prévoyance TNS comparatif » — captation de l'intention de comparaison, très rentable en affiliation. - Richesse des tableaux (prix, garanties, acteurs) : les pages se positionnent aussi en extraits enrichis. - Fraîcheur éditoriale affichée (« Mis à jour 2026 », dates de publication).
+UX/UI & conversion - Pages « guide » longues, avec bannière de transparence (commission) — confiance préservée. - Conversion = clic sortant : pas de formulaire propriétaire, mais la newsletter (10 000+ inscrits) rétient l'audience. - Point faible : zéro profondeur produit maison (aucun calculateur, aucun devis) ; dépendance Google et aux programmes d'affiliation.
+Points forts : SEO d'intention comparatiste, contenu riche et daté, transparence. Points faibles : pas d'actif produit, maillage interne entre guides TNS faible (silos), expérience mobile typiquement
+« blog long ».
+47625094223
+Allianz (allianz.fr)
+2152612205571/ma-protection/proteger-ma-sante.html
+/ma-protection/proteger-ma-sante.html
+4924324205571/mes-garanties-sante.html
+/mes-garanties-sante.html
+Architecture web - Branche « Ma protection » du site Professionnels, avec trois sous-axes : 1.
+Santé du dirigeant :
+→
+(devis
+1000113256660/m-assurer-en-cas-de-coup-dur.html
+/m-assurer-en-cas-de-coup-dur.html
+3562280256660/mes-garanties-prevoyance.html
+/mes-garanties-prevoyance.html
+PD1) + partenariats UNIM (professionnels de santé) et UNICED (chiffre & droit) ; 2. Prévoyance
+TNS :
+→
+(IJ, invalidité, décès,
+option maladies redoutées, label ANCRE, offre 2 mois offerts) ; 3. Dirigeant & auto-entrepreneur : RC mandataire social + pages obligations (entreprise individuelle, auto-
+380039969/conseils-pratiques/loi-madelin-et-fiscalite.html
+/conseils-pratiques/loi-madelin-et-fiscalite.html
+entrepreneur). - Conseils pratiques imbriqués :,
+47625056319contrat-sante-tns.html
+contrat-sante-tns.html
+206688950378contrat-prevoyance-tns.html
+contrat-prevoyance-tns.html
+398137050378artisan-accident-du-travail.html
+artisan-accident-du-travail.html
+,,.
+SEO & contenus - Couverture fiscale complète (loi Madelin : plafonds santé/prévoyance/retraite) et juridique (obligations auto-entrepreneur, EI). - Contenus de preuve : label ANCRE, partenariats UNIM/UNICED — différenciation par la légitimité professionnelle. - Les pages produit embarquent devis paramétré (PD1) + FAQ : cocon SEO + conversion sur la même URL.
+UX/UI & conversion - Double canal : devis en ligne (tarif-professionnels) ET conseiller de proximité (2 500 agences, 6 500 conseillers) — rassure le TNS âgé ou patrimonial. - Promotions temporaires affichées (2 mois de cotisation offerts jusqu'au 31/12/2026) : urgence commerciale. - Point faible : site verrouillé aux robots et dense (pages longues, onglets) ; l'arborescence « Ma protection » est moins lisible qu'un hub unique type Matmut ; pas de simulateur tarifaire TNS visible (devis puis rappel).
+Points forts : gamme complète santé + prévoyance + RC dirigeant, label ANCRE, réseau humain, promos. Points faibles : parcours plus длинный (devis → conseiller), lisibilité d'arborescence, expérimentation bloquée pour les crawlers (risque SEO technique à surveiller).
+47625043951
+Tableau comparatif synthétique — Marché TNS
+47625061263
+Critère
+Alan
+Matmut Pro
+Indépendant.io
+Allianz
+Hub produit TNS dédié
+Partiel (hub éditorial)
+✔ Complet avec devis embarqué
+✘ (pages racine)
+✔ « Ma protection » (2 sous-branches)
+Mutuelle TNS
+✔ 3 formules
+✔ + auto-entrepreneur 6 niveaux
+✔ (guides)
+✔ (+ UNIM/UNICED)
+Prévoyance TNS
+✘ non identifiée
+✔ maintien revenus + capital décès
+✔ (guides)
+✔ labellisée ANCRE
+Loi Madelin
+✔ contenus
+✔ contenus +
+simulateur
+✔ guide
+✔ contenus détaillés
+Pages garanties profondes
+✔ tableau unique
+✔ 8 pages /garantie/*
+✘
+✔ pages produit + FAQ
+Devis en ligne
+✔ 2 min
+✔ intégré au hub
+✘ (liens externes)
+✔ paramétré (PD1)
+Outil/simulateur
+✘
+✔ Simulateur Madelin
+✘
+✘ (bilan conseiller)
+Réassurance
+Digitale (notes, membres)
+Mutualiste (ISO, agences)
+Transparence affiliée
+Réseau (agences, label, promos)
+Force clé
+Contenu & friction zéro
+Complétude & devis embarqué
+SEO intention comparatiste
+Gamme & légitimité métier
+Faiblesse clé
+Pas de prévoyance TNS
+Design legacy
+Aucun actif produit
+Parcours plus long
+476250121179
+Conclusions & opportunités (marché TNS)
+47625061066
+Le hub produit avec devis embarqué (Matmut) est le standard à battre : il combine SEO, clarté et capture de lead sur la même page.
+La prévoyance TNS est l'angle mort d'Alan : opportunité d'extension de gamme ou de contenus comparatifs pour capter « prévoyance Madelin ».
+Le simulateur ﬁscal (Madelin) est l'outil d'acquisition n°1 du TNS réel : Matmut l'a, les autres contournent (contenus ou conseiller).
+Indépendant.io capte la phase de comparaison en amont : toute marque qui n'est pas présente dans ses tableaux perd de la visibilité sur l'intention « meilleure mutuelle TNS ».
+Les pages « garantie par garantie » (Matmut, Allianz) font la différence en longue traîne
+: un TNS qui cherche « garantie dentaire mutuelle TNS » atterrit sur une page dédiée, pas sur un hub générique.
+Voir : cartographies 01, 04, 07, 10 — comparatif détaillé : 03-comparatifs/comparatif-tns.md
+Relevé du 11/12/2026 — sources : 05-sources/repertoire-sources.md
+Dimension
+Alan
+Matmut Pro
+Indépendant.io
+Allianz
+Architecture
+Hub éditorial TNS unique + hub produit santé ; maillage article → devis
+Branche /pro/protection-tns : hub racine avec devis + 2 sous-branches (mutuelle, prévoyance) + hub garanties + services
+Pages en racine, sans hub visible (silos SEO par requête)
+Branche « Ma protection »
+: santé / prévoyance / dirigeant + conseils pratiques
+Organisation des offres
+1 produit (mutuelle
+TNS 3 formules)
+3 produits (mutuelle, auto-entrepreneur, prévoyance) + 8 garanties + 7 services
+Aucun produit propre : classement de tiers
+3 produits (santé TNS, prévoyance Madelin, RC dirigeant) + 2 partenariats (UNIM/UNICED)
+Contenus
+Guides Madelin, comparateur annuel, guides métier (architecte…)
+Conseils de Pro + articles par garantie
+Comparatifs, tarifs d'appel, avis produits
+Conseils pratiques (Madelin, santé TNS, prévoyance TNS), FAQ
+SEO
+Longue traîne métier + intention
+« meilleure mutuelle TNS »
+Longue traîne par garantie (8 pages) + hub dédié
+Intention comparatiste (« top », « meilleur »)
+Requêtes fiscales/juridiques + produit, cocon FAQ
+UX/UI
+Minimal, 100 % app, sans carence
+Devis intégré au hub ; design legacy
+Blog long + tableaux ; bannière transparence
+Pages denses, devis → conseiller ; anti-bot
+Navigation
+3 clics max vers le devis
+Menu Protection TNS explicite
+Menu sans TNS (contenus en racine)
+Menu Ma protection explicite
+Conversion
+Devis 2 min + résiliation offerte
+Devis embarqué + simulateur Madelin + 2e devis santé
+Clic affilié (go.independant.io) + newsletter
+Devis PD1 + conseiller + promo 2 mois offerts
+Réassurance
+1,1 M membres, 4,9/5, 93 % fidélité
+ISO 9001, label RSE, 480
+agences, tarifs opticiens
+Transparence commission, notes maison
+Label ANCRE, UNIM/UNICED, 2 500
+agences, eKomi 4,9/5
+Points forts
+Contenu & friction zéro ; prix annoncés
+Complétude, devis embarqué, garanties en pages profondes
+SEO intention comparatiste
+Gamme santé+prévoyance, label, réseau humain
+Points faibles
+Pas de prévoyance TNS ; pas d'outil
+Design legacy ; simulateur hors domaine
+Aucun actif produit ; silos
+Parcours long ; lisibilité d'arborescence
+Meilleure pratique à reprendre
+Articles → devis en 1 clic
+Hub avec formulaire intégré + pages garanties
+Tableaux comparatifs datés + transparence
+Segmentation produit par statut + label de preuve
+Verdict marché TNS : Matmut Pro possède l'architecture la plus complète et la plus convertissante ; Allianz rivalise par la gamme et la preuve ; Alan domine le contenu SEO mais sans prévoyance ; Indépendant.io capte la phase de comparaison en amont.
+476250263491Cartographies — TNS
+Cartographies — TNS
+47625045969Cartographie
+Cartographie
+Alan · TNS — 01-alan-tns.svg / .html / .png
+476250111955ALAN — Santé des indépendants & TNS
+alan.com/fr-fr/assurance-sante
+Assureur 100 % en ligne · Mutuelle TNS sans délai de carence
+Offre mutuelle TNS
+alan.com/fr-fr/assurance-sante
+Hub conseils TNS
+/fr-fr/assurance-sante/conseils-mutuelle-tns-auto-entrepreneur
+Parcours & ressources
+alan.com
+↳ Formules Rubis / Émeraude / Saphir
+↳ Souscription en 5 min, sans carence
+↳ Contrat éligible loi Madelin (hors micro-BIC/BNC)
+↳ Gestion 100 % dans l'app Alan
+Hub garanties & services
+/fr-fr/assurance-sante/garanties-et-remboursements-sante
+↳ Consultations généralistes & spécialistes
+↳ Optique & dentaire (100 % santé)
+↳ Hospitalisation & forfaits journaliers
+↳ Médecines douces
+↳ Clinique Alan & téléconsultation
+↳ Remboursements traités en < 24 h (90 %)
+↳ Mutuelle auto-entrepreneur
+↳ Mutuelle freelance
+↳ Mutuelle entreprise individuelle
+↳ Meilleure assurance santé TNS — comparateur 2026
+↳ Mutuelle architecte (guide métier)
+↳ Mutuelle TNS : avantages & fiscalité
+Conversion
+↳ Devis en 2 min — fr-company-discovery-dispatch
+↳ Demander une démo — fr-fr/contact
+↳ Résiliation de l'ancienne mutuelle prise en charge
+Guides & éditorial
+/fr-fr/assurance-sante/guides
+↳ Guides santé — /fr-fr/assurance-sante/guides
+↳ Guides pratiques — /fr-fr/ressources/guides-pratiques
+↳ Blog Alan Décrypte — /fr-fr/blog/alan-decrypte
+DESTINATIONS COMPLÉMENTAIRES
+Loi Madelin & fiscalité
+contenus hub TNS
+Prévention & services inclus
+alan.com/fr-fr/assurance-sante
+↳ Éligibilité Madelin : conditions & plafonds (7 % PASS + 3,75 %)
+↳ Contrat responsable & 100 % santé
+↳ Auto-entrepreneur : exclusion du dispositif Madelin
+↳ Bilan de prévention à l'inscription
+↳ Défils collectifs & programmes bien-être
+↳ Chat médical & service client 7j/7
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir du hub santé Alan, du hub TNS et des pages liées (menu & maillage interne). URLs vérifiées le 11/12/2026.
+ALAN — Santé des indépendants & TNS
+alan.com/fr-fr/assurance-sante
+Assureur 100 % en ligne · Mutuelle TNS sans délai de carence
+Offre mutuelle TNS
+alan.com/fr-fr/assurance-sante
+Hub conseils TNS
+/fr-fr/assurance-sante/conseils-mutuelle-tns-auto-entrepreneur
+Parcours & ressources
+alan.com
+↳ Formules Rubis / Émeraude / Saphir
+↳ Souscription en 5 min, sans carence
+↳ Contrat éligible loi Madelin (hors micro-BIC/BNC)
+↳ Gestion 100 % dans l'app Alan
+Hub garanties & services
+/fr-fr/assurance-sante/garanties-et-remboursements-sante
+↳ Consultations généralistes & spécialistes
+↳ Optique & dentaire (100 % santé)
+↳ Hospitalisation & forfaits journaliers
+↳ Médecines douces
+↳ Clinique Alan & téléconsultation
+↳ Remboursements traités en < 24 h (90 %)
+↳ Mutuelle auto-entrepreneur
+↳ Mutuelle freelance
+↳ Mutuelle entreprise individuelle
+↳ Meilleure assurance santé TNS — comparateur 2026
+↳ Mutuelle architecte (guide métier)
+↳ Mutuelle TNS : avantages & fiscalité
+Conversion
+↳ Devis en 2 min — fr-company-discovery-dispatch
+↳ Demander une démo — fr-fr/contact
+↳ Résiliation de l'ancienne mutuelle prise en charge
+Guides & éditorial
+/fr-fr/assurance-sante/guides
+↳ Guides santé — /fr-fr/assurance-sante/guides
+↳ Guides pratiques — /fr-fr/ressources/guides-pratiques
+↳ Blog Alan Décrypte — /fr-fr/blog/alan-decrypte
+DESTINATIONS COMPLÉMENTAIRES
+Loi Madelin & fiscalité
+contenus hub TNS
+Prévention & services inclus
+alan.com/fr-fr/assurance-sante
+↳ Éligibilité Madelin : conditions & plafonds (7 % PASS + 3,75 %)
+↳ Contrat responsable & 100 % santé
+↳ Auto-entrepreneur : exclusion du dispositif Madelin
+↳ Bilan de prévention à l'inscription
+↳ Défils collectifs & programmes bien-être
+↳ Chat médical & service client 7j/7
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir du hub santé Alan, du hub TNS et des pages liées (menu & maillage interne). URLs vérifiées le 11/12/2026.
+47625045965Cartographie
+Cartographie
+Matmut Pro · TNS — 04-matmut-tns.svg / .html / .png
+476250111955MATMUT PRO — Mutuelle TNS et prévoyance
+matmut.fr/pro/protection-tns/mutuelle-sante-prevoyance
+Hub hybride avec formulaire de devis santé intégré
+Mutuelle TNS
+/pro/protection-tns/mutuelle
+Prévoyance TNS
+/pro/protection-tns/prevoyance
+Devis, outils & conseils
+matmut.fr/pro
+Hub garanties santé
+/pro/protection-tns/mutuelle/garantie
+↳ Hospitalisation
+↳ Optique
+↳ Dentaire
+↳ Pharmacie
+↳ Radiologie & analyses
+↳ Aides auditives
+↳ Médecines douces
+↳ Garantie 100 % Santé
+Maintien de revenus
+/pro/protection-tns/prevoyance/maintien-revenus
+↳ Arrêt de travail : indemnités journalières
+↳ Invalidité : rente complémentaire
+Devis & simulateurs
+↳ Simulateur Loi Madelin (app/SimulateurMadelinInternetRSP)
+↳ Devis mutuelle TNS en ligne (2 min)
+↳ Tous les devis pros — /pro/liste-devis
+Capital décès
+/pro/protection-tns/prevoyance/capital-deces
+↳ Capital décès & PTIA
+↳ Protection des proches
+Conseils pour les TNS
+/pro/protection-tns/conseils
+↳ Articles « Conseils de Pro » protection du dirigeant
+↳ Guides arrêt de travail, Madelin, garanties
+Services santé inclus
+/pro/protection-tns/mutuelle/services
+↳ Téléconsultation médicale 24/7
+↳ Réseau d'opticiens partenaires
+↳ e-services santé (suivi, justificatifs)
+↳ 2e avis médical · Coaching · Premiers secours
+↳ Accompagnement lutte contre le cancer
+Offres complémentaires
+↳ Mutuelle auto-entrepreneur (6 niveaux)
+↳ Mutuelle TNS — formule éligible Madelin
+↳ Détail des garanties mutuelle TNS
+DESTINATIONS COMPLÉMENTAIRES
+Éditorial & ressources
+/pro/protection-tns/conseils
+Destinations transverses
+matmut.fr/pro
+↳ Conseils de Pro — protection du dirigeant
+↳ Articles mutuelle & prévoyance TNS
+↳ FAQ & pages services (ociane.matmut.fr)
+↳ Espace pro — /pro (hub racine)
+↳ Assurances par métiers — /pro/metiers
+↳ Épargne & financement — /pro/epargne-et-finances
+↳ Espace sociétaire & application Ma Matmut
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir du hub Mutuelle TNS & prévoyance et du menu Protection TNS. URLs vérifiées le 11/12/2026.
+MATMUT PRO — Mutuelle TNS et prévoyance
+matmut.fr/pro/protection-tns/mutuelle-sante-prevoyance
+Hub hybride avec formulaire de devis santé intégré
+Mutuelle TNS
+/pro/protection-tns/mutuelle
+Prévoyance TNS
+/pro/protection-tns/prevoyance
+Devis, outils & conseils
+matmut.fr/pro
+Hub garanties santé
+/pro/protection-tns/mutuelle/garantie
+↳ Hospitalisation
+↳ Optique
+↳ Dentaire
+↳ Pharmacie
+↳ Radiologie & analyses
+↳ Aides auditives
+↳ Médecines douces
+↳ Garantie 100 % Santé
+Maintien de revenus
+/pro/protection-tns/prevoyance/maintien-revenus
+↳ Arrêt de travail : indemnités journalières
+↳ Invalidité : rente complémentaire
+Devis & simulateurs
+↳ Simulateur Loi Madelin (app/SimulateurMadelinInternetRSP)
+↳ Devis mutuelle TNS en ligne (2 min)
+↳ Tous les devis pros — /pro/liste-devis
+Capital décès
+/pro/protection-tns/prevoyance/capital-deces
+↳ Capital décès & PTIA
+↳ Protection des proches
+Conseils pour les TNS
+/pro/protection-tns/conseils
+↳ Articles « Conseils de Pro » protection du dirigeant
+↳ Guides arrêt de travail, Madelin, garanties
+Services santé inclus
+/pro/protection-tns/mutuelle/services
+↳ Téléconsultation médicale 24/7
+↳ Réseau d'opticiens partenaires
+↳ e-services santé (suivi, justificatifs)
+↳ 2e avis médical · Coaching · Premiers secours
+↳ Accompagnement lutte contre le cancer
+Offres complémentaires
+↳ Mutuelle auto-entrepreneur (6 niveaux)
+↳ Mutuelle TNS — formule éligible Madelin
+↳ Détail des garanties mutuelle TNS
+DESTINATIONS COMPLÉMENTAIRES
+Éditorial & ressources
+/pro/protection-tns/conseils
+Destinations transverses
+matmut.fr/pro
+↳ Conseils de Pro — protection du dirigeant
+↳ Articles mutuelle & prévoyance TNS
+↳ FAQ & pages services (ociane.matmut.fr)
+↳ Espace pro — /pro (hub racine)
+↳ Assurances par métiers — /pro/metiers
+↳ Épargne & financement — /pro/epargne-et-finances
+↳ Espace sociétaire & application Ma Matmut
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir du hub Mutuelle TNS & prévoyance et du menu Protection TNS. URLs vérifiées le 11/12/2026.
+47625045964Cartographie
+Cartographie
+Indépendant.io · TNS — 07-independant-tns.svg / .html / .png
+476250111955INDEPENDANT.IO — TNS : mutuelle, prévoyance, Madelin
+independant.io
+Comparateur & média B2B · liens affiliés vers les partenaires (go.independant.io)
+Guides produits TNS
+independant.io
+Avis produits & comparatifs
+independant.io/avis
+Parcours & média
+independant.io
+↳ Mutuelle TNS : quel contrat choisir en 2026 — /mutuelle-tns/
+↳ Mutuelle TNS haut de gamme — /mutuelle-tns-haut-de-gamme/
+↳ Prévoyance TNS : comparatif & obligations — /prevoyance-tns/
+↳ Mutuelle Loi Madelin — /loi-madelin/
+↳ 9 assurances auto-entrepreneur — /assurance-auto-entrepreneur/
+↳ Avis Alan — /avis/alan/
+↳ Avis Aésio Mutuelle — /avis/aesio-mutuelle/
+↳ Avis Stello — /avis/stello/
+↳ Avis Simplis — /avis/simplis/
+↳ Avis Coover — /avis/coover/
+↳ Avis Wemind — /avis/wemind/
+Conversion
+↳ Liens « Voir l'offre » — go.independant.io/{partenaire}
+↳ Newsletter — 10 000+ entrepreneurs
+↳ Tous les comparateurs — /comparateur/
+Tableaux comparatifs intégrés
+↳ Comparatif mutuelle TNS (Aésio, Alan, Stello, Wemind…)
+↳ Comparatif prévoyance TNS (Coover, Allianz, AXA, April…)
+↳ Tarifs d'appel & niveaux de garanties
+Éditorial
+/articles
+↳ Articles — /articles/
+↳ À propos & méthodologie — /a-propos/
+↳ Catégories : banque, comptabilité, juridique…
+DESTINATIONS COMPLÉMENTAIRES
+Contenus connexes
+independant.io
+Transparence & confiance
+/a-propos
+↳ Assurance auto-entrepreneur (9 assurances)
+↳ Guides métier : mutuelle pharmacien…
+↳ Prévoyance : résiliation, contrats sans exclusion
+↳ Bannière de commission sur les liens partenaires
+↳ Veille quotidienne, grilles tarifaires, CGV
+↳ Notes « independant.io » sur chaque produit
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée depuis l'accueil, /comparateur/ et les pages de guides TNS. independant.io n'est PAS un assureur : aucune souscription propre. URLs vérifiées le 11/12/2026.
+INDEPENDANT.IO — TNS : mutuelle, prévoyance, Madelin
+independant.io
+Comparateur & média B2B · liens affiliés vers les partenaires (go.independant.io)
+Guides produits TNS
+independant.io
+Avis produits & comparatifs
+independant.io/avis
+Parcours & média
+independant.io
+↳ Mutuelle TNS : quel contrat choisir en 2026 — /mutuelle-tns/
+↳ Mutuelle TNS haut de gamme — /mutuelle-tns-haut-de-gamme/
+↳ Prévoyance TNS : comparatif & obligations — /prevoyance-tns/
+↳ Mutuelle Loi Madelin — /loi-madelin/
+↳ 9 assurances auto-entrepreneur — /assurance-auto-entrepreneur/
+↳ Avis Alan — /avis/alan/
+↳ Avis Aésio Mutuelle — /avis/aesio-mutuelle/
+↳ Avis Stello — /avis/stello/
+↳ Avis Simplis — /avis/simplis/
+↳ Avis Coover — /avis/coover/
+↳ Avis Wemind — /avis/wemind/
+Conversion
+↳ Liens « Voir l'offre » — go.independant.io/{partenaire}
+↳ Newsletter — 10 000+ entrepreneurs
+↳ Tous les comparateurs — /comparateur/
+Tableaux comparatifs intégrés
+↳ Comparatif mutuelle TNS (Aésio, Alan, Stello, Wemind…)
+↳ Comparatif prévoyance TNS (Coover, Allianz, AXA, April…)
+↳ Tarifs d'appel & niveaux de garanties
+Éditorial
+/articles
+↳ Articles — /articles/
+↳ À propos & méthodologie — /a-propos/
+↳ Catégories : banque, comptabilité, juridique…
+DESTINATIONS COMPLÉMENTAIRES
+Contenus connexes
+independant.io
+Transparence & confiance
+/a-propos
+↳ Assurance auto-entrepreneur (9 assurances)
+↳ Guides métier : mutuelle pharmacien…
+↳ Prévoyance : résiliation, contrats sans exclusion
+↳ Bannière de commission sur les liens partenaires
+↳ Veille quotidienne, grilles tarifaires, CGV
+↳ Notes « independant.io » sur chaque produit
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée depuis l'accueil, /comparateur/ et les pages de guides TNS. independant.io n'est PAS un assureur : aucune souscription propre. URLs vérifiées le 11/12/2026.
+47625045969Cartographie
+Cartographie
+Allianz · TNS — 10-allianz-tns.svg / .html / .png
+476250112301ALLIANZ — Protection des travailleurs non salariés
+allianz.fr → Professionnels → Ma protection
+Santé individuelle, prévoyance Madelin, RC dirigeant — offres avec conseiller & devis en ligne
+Santé du dirigeant & TNS
+/ma-protection/proteger-ma-sante.html
+Prévoyance TNS (Madelin)
+/ma-protection/m-assurer-en-cas-de-coup-dur.html
+Dirigeant & auto-entrepreneur
+/ma-protection
+Garanties santé TNS
+/ma-protection/proteger-ma-sante/mes-garanties-sante.html
+↳ Complémentaire santé travailleurs indépendants
+↳ Niveaux de remboursement au choix (devis PD1)
+↳ Professionnels de santé — gamme UNIM
+↳ Chiffre & droit — gamme UNICED
+Partenariats professionnels
+↳ UNIM — Union Nationale pour les Intérêts de la Médecine
+↳ UNICED — avocats, notaires, experts-comptables…
+Contrat Prévoyance TNS
+/ma-protection/m-assurer-en-cas-de-coup-dur/mes-garanties-prevoyance.html
+↳ Arrêt de travail : IJ forfaitaires (1 ou 3 ans)
+↳ Invalidité : rente (seuil 15 % ou 33 %)
+↳ Décès : capital, rente éducation, rente conjoint
+↳ Option maladies redoutées
+↳ Label ANCRE (contrat Madelin labellisé)
+↳ Offre : 2 mois de cotisation offerts (09-12/2026)
+Responsabilité du dirigeant
+↳ RC mandataire social (RC des dirigeants)
+Auto-entrepreneur & EI
+↳ Assurance entreprise individuelle (obligations)
+↳ FAQ : RC pro & multirisque recommandées
+↳ Guides pratiques par statut
+Conseils Madelin
+↳ Loi Madelin & fiscalité (plafonds, déductions)
+↳ Pourquoi une complémentaire santé TNS ?
+↳ Comment choisir sa prévoyance TNS ?
+DESTINATIONS COMPLÉMENTAIRES
+Devis & accompagnement
+allianz.fr/tarif-professionnels
+Métiers & secteurs associés
+/metiers.html
+↳ Devis santé TNS en ligne (produit PD1)
+↳ Devis & simulateurs — devis-simulateurs-allianz.html
+↳ Bilan social / prévoyance avec un conseiller
+↳ Professions libérales de la santé
+↳ Professions du chiffre & du droit
+↳ Start-ups, associations, acteurs du sport
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de la branche « Ma protection » du site Professionnels (pages & liens internes). URLs vérifiées le 11/12/2026 (fetch_page).
+ALLIANZ — Protection des travailleurs non salariés
+allianz.fr → Professionnels → Ma protection
+Santé individuelle, prévoyance Madelin, RC dirigeant — offres avec conseiller & devis en ligne
+Santé du dirigeant & TNS
+/ma-protection/proteger-ma-sante.html
+Prévoyance TNS (Madelin)
+/ma-protection/m-assurer-en-cas-de-coup-dur.html
+Dirigeant & auto-entrepreneur
+/ma-protection
+Garanties santé TNS
+/ma-protection/proteger-ma-sante/mes-garanties-sante.html
+↳ Complémentaire santé travailleurs indépendants
+↳ Niveaux de remboursement au choix (devis PD1)
+↳ Professionnels de santé — gamme UNIM
+↳ Chiffre & droit — gamme UNICED
+Partenariats professionnels
+↳ UNIM — Union Nationale pour les Intérêts de la Médecine
+↳ UNICED — avocats, notaires, experts-comptables…
+Contrat Prévoyance TNS
+/ma-protection/m-assurer-en-cas-de-coup-dur/mes-garanties-prevoyance.html
+↳ Arrêt de travail : IJ forfaitaires (1 ou 3 ans)
+↳ Invalidité : rente (seuil 15 % ou 33 %)
+↳ Décès : capital, rente éducation, rente conjoint
+↳ Option maladies redoutées
+↳ Label ANCRE (contrat Madelin labellisé)
+↳ Offre : 2 mois de cotisation offerts (09-12/2026)
+Responsabilité du dirigeant
+↳ RC mandataire social (RC des dirigeants)
+Auto-entrepreneur & EI
+↳ Assurance entreprise individuelle (obligations)
+↳ FAQ : RC pro & multirisque recommandées
+↳ Guides pratiques par statut
+Conseils Madelin
+↳ Loi Madelin & fiscalité (plafonds, déductions)
+↳ Pourquoi une complémentaire santé TNS ?
+↳ Comment choisir sa prévoyance TNS ?
+DESTINATIONS COMPLÉMENTAIRES
+Devis & accompagnement
+allianz.fr/tarif-professionnels
+Métiers & secteurs associés
+/metiers.html
+↳ Devis santé TNS en ligne (produit PD1)
+↳ Devis & simulateurs — devis-simulateurs-allianz.html
+↳ Bilan social / prévoyance avec un conseiller
+↳ Professions libérales de la santé
+↳ Professions du chiffre & du droit
+↳ Start-ups, associations, acteurs du sport
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de la branche « Ma protection » du site Professionnels (pages & liens internes). URLs vérifiées le 11/12/2026 (fetch_page).
+4. Marché IARD
+47625061004
+Enseignes : Alan · Matmut Pro · Indépendant.io · Allianz — Relevé du 11/12/2026
+476250150369
+Vue d'ensemble du marché IARD professionnel
+47625060801
+Le marché IARD professionnel regroupe la responsabilité civile professionnelle, la multirisque professionnelle, les locaux & biens, les véhicules (dont flottes), la protection juridique, le cyber, la décennale et les assurances par métier. Sur ce marché, une seule des quatre enseignes étudiées ne propose rien : Alan (fiche de constat). Matmut Pro et Allianz sont deux assureurs complets ; Indépendant.io couvre le marché en tant que comparateur.
+Enseigne
+Nature de l'offre IARD
+Périmètre observé
+Cartographie
+Alan
+Offre non identifiée
+Aucun produit IARD — contenus éditoriaux seulement
+02-alan-iard (fiche de constat)
+Matmut Pro
+Assureur complet
+RC, MRP, locaux, cyber, juridique, copropriété, décennale, véhicules + flotte, 8 métiers
+05-matmut-iard
+Indépendant.io
+Comparateur + guides
+Hub « Assurance professionnelle » (Orus, Hiscox, Stello, Simplis…) + guides RC/décennale/AE
+08-independant-iard
+Allianz
+Assureur complet
+MRP, RC, locaux, véhicules/flotte, décennale BTP, juridique, événements, cyber + métiers + secteurs
+11-allianz-iard
+476250117219
+Analyse par enseigne
+47625061258
+Alan — Fiche de constat (offre non identifiée)
+Constat - Aucune page produit IARD localisée sur alan.com après recherche ciblée (menu, hubs, contenus) : ni RC pro, ni multirisque, ni locaux, ni véhicules, ni cyber, ni protection juridique, ni décennale. - Périmètre confirmé d'Alan : mutuelle collective + mutuelle TNS + prévoyance d'entreprise (confirmé par l'avis Indépendant.io sur Alan). - Les guides Alan (auto-entrepreneur, ouverture de cabinet comptable, mutuelle architecte) mentionnent la RC pro et la décennale comme des assurances obligatoires… souscrites auprès d'autres acteurs.
+Lecture stratégique - Ce n'est pas une faille d'arborescence : c'est un choix de positionnement (assureur santé/p prévoyance, digital, B2B & TNS). Alan n'entre pas en concurrence sur l'IARD et le laisse aux néo-assureurs (Orus, Stello, Simplis) et aux généralistes. - Opportunité pour un acteur du marché : la requête « assurance auto-entrepreneur RC pro + mutuelle » est partiellement captée par Alan (contenu) sans qu'il vende le volet IARD — un partenaire/courtier peut y être référencé.
+Cartographie correspondante : 02-alan-iard (fiche de constat, aucune arborescence fabriquée).
+47625093103
+Matmut Pro (matmut.fr/pro)
+53624645856/pro/assurance-activite
+/pro/assurance-activite
+Architecture web - Trois entrées produit cohérentes avec le menu : 1.—
+RC Pro, Multirisques, Locaux & biens, Cyber-risques, Protection juridique, Copropriété, Décennale
+265742556310/pro/vehicules
+/pro/vehicules
+(Pro-Construction/Proxia) ; 2.— véhicules professionnels, flotte, types (utilitaires,
+595300156454/pro/metiers
+/pro/metiers
+food-trucks), garanties (assistance, aménagement, véhicule de remplacement) ; 3.8
+pages  métiers  (auto-entrepreneur,  profession  libérale,  santé,  association,  coiffeur,  fleuriste,
+517196950803/assurance-activite/conseils
+/assurance-activite/conseils
+photographe, restaurateur). - Conseilsdédiésparbranche  (,
+47625050947/vehicules/conseils
+/vehicules/conseils
+): articlesRCexploitation,pertesd'exploitation,protectionjuridique, restauration,VTC.-Devispartout:Devis MPRO(RCPro,juridique),devisflotte
+369562729/pro/liste-devis
+/pro/liste-devis
+(contratflotte.matmut.fr), devis auto, tous devis ().
+6772132122938/pro
+/pro
+SEO & contenus - Architecture en « hubs par risque » idéale pour le maillage : la page racine pointe vers les 3 entrées, chaque entrée vers ses produits, chaque produit vers son article de
+40670939579/garantie-decennale
+/garantie-decennale
+conseil. - La décennale vit en page dédiée hors menu () : capture de la requête «
+assurance décennale Matmut » sans polluer le menu principal. - Articles de conseil indexés sous
+47625056447/conseils/…
+/conseils/…
+: longue traîne métier (« assurance chauffeur VTC », « assurances restauration »).
+UX/UI & conversion - Devis RC Pro accessible en 1 clic depuis la page produit ; promos et tarifs affichés dans le hub. - Réassurance mutualiste : 480 agences, app Ma Matmut, espace sociétaire. -
+31050901637/pro/protection-tns/...
+/pro/protection-tns/...
+Point faible : URLs parfois profondes (), design hérité, pas de tarif indicatif
+affiché sur les pages produits IARD (contrairement au MRP Allianz).
+Points forts : complétude garanties, segmentation activité/véhicules/métiers, conseils par branche, devis multiples. Points faibles : pas de prix affiché, profondeur d'URL, interface datée.
+47625043926
+Indépendant.io
+35908545690/comparateur/assurance-professionnelle/
+/comparateur/assurance-professionnelle/
+Architecture  web -  Hub  comparateur :— sélection
+d'acteurs (Orus, Hiscox, Stello, Simplis, Aésio, Alan, Coover, Wemind…), note independant.io, guide,
+305746652323/assurance-professionnelle/
+/assurance-professionnelle/
+1066786252344/rc-pro/
+/rc-pro/
+3019367252344/assurance-decennale/
+/assurance-decennale/
+5143394252336/assurance-auto-entrepreneur/
+/assurance-auto-entrepreneur/
+FAQ, CTA affiliés. - Guides racine :(RC pro bien-être & médecines
+douces),
+(agent immobilier),
+(artisan),
+222881056422/comparateur/
+/comparateur/
+(9 assurances). - Le menu
+parmi banque, logiciels, juridique…
+(25 catégories) montre que l'assurance n'est qu'un vertical
+SEO & contenus - Double stratégie : (1) requêtes obligations (« RC pro agent immobilier obligatoire », « décennale artisan ») via des guides ; (2) requêtes transactionnelles (« meilleur assureur pro », « comparer RC pro ») via le comparateur. - Les guides intègrent des tableaux de
+4438560745/avis/...
+/avis/...
+garanties/tarifs et renvoient vers les pages d'avis produits ( Fraîcheur affichée (« Mis à jour 2026 »).
+) — maillage interne maison. -
+UX/UI & conversion - Bannière de transparence sur les liens partenaires ; conversion = clic vers go.independant.io puis site assureur. - Point faible : aucune profondeur d'expertise produit (pas de simulateur de prime, pas de comparateur de garanties interactif) ; la page /multirisque-professionnelle/ n'a pas pu être confirmée (protection anti-robot).
+Points forts : couverture des requêtes d'obligation légale, avis produits structurés, transparence.
+Points faibles : pas d'actif produit, silos entre guides, dépendance affiliée.
+47625094956
+Allianz (allianz.fr)
+59053775690/mon-activite/…
+/mon-activite/…
+1209658205710assurer-mon-entreprise
+assurer-mon-entreprise
+3447982199771assurer-mes-responsabilites
+assurer-mes-responsabilites
+Architecture web - Triple entrée sur le hub Professionnels : 1. Par activité () :
+MRP (hub
+4762505968mes-biens/mes-locaux
+mes-biens/mes-locaux
+), véhicules (
+), RC pro (
++
+), locaux & biens (
+6543538-149181assurer-
+assurer-
+380992450839flotte-automobile
+flotte-automobile
+621969550839je-travaille-
+je-travaille-
+), décennale BTP (
+2676475-143732mes-vehicules
+mes-vehicules
+47625056278dans-le-btp
+dans-le-btp
+621969550348proteger-mon-
+proteger-mon-
+),protectionjuridique,événementsd'entreprise,cyber-risques(
+47625050493entreprise-des-cyberattaques
+entreprise-des-cyberattaques
+357180550493/metiers.html
+/metiers.html
+) ; 2. Par métier () : commerçants, professions du chiffre
+& du droit, professions de la santé + toutes les solutions ; 3. Par secteur/proﬁl : secteurs, start-
+164779850781je-suis-une-start-up
+je-suis-une-start-up
+ups (page dédiée), associations, acteurs du sport, franchises & groupements. -
+667688556853tarif-
+tarif-
+Devis paramétré par produit : ACT4 (RC pro), ACT5 (MRP), ACT2 (flotte)… sur
+47625056364professionnels
+professionnels
+. - Conseils pratiques et FAQ intégrés à chaque landing ; portail de services professionnels ; prévention (risques climatiques, cyber ANSSI).
+SEO & contenus - Couverture exhaustive des requêtes IARD : produit × métier × secteur (matrice de landing pages). - Contenus d'autorité : définitions MRP, obligations RC pro par profession, décennale (loi Spinetta), cyber (référencement ANSSI, 13e baromètre des risques). - Prix affiché en réassurance (« MRP dès 21,95 €/mois ») — différenciation tarifaire visible.
+UX/UI & conversion - Chaque page = promesse + devis + FAQ + conseils : pattern de conversion homogène. - Réassurance forte : avis eKomi 4,9/5 (85 663 avis), promo « jusqu'à 3 mois gratuits », réseau d'agences. - Point faible : protections anti-bot agressives (403 pour les crawlers — risque SEO à maîtriser), pages très denses, design « catalogue » moins fluide que les néo-assureurs.
+Points forts : matrice de pages produit×métier, devis paramétré, prix affiché, preuve sociale.
+Points faibles : lourdeur d'interface, accessibilité technique aux robots, parcours multi-étapes.
+47625094878
+Tableau comparatif synthétique — Marché IARD
+47625061269
+Critère
+Alan
+Matmut Pro
+Indépendant.io
+Allianz
+RC Pro
+✘ non offerte
+✔ page + devis
+✔ guides + comparateur
+✔ page + devis ACT4
+Multirisque pro
+✘
+✔
+✔ (guides)
+✔ hub MRP + devis ACT5
+Locaux & biens
+✘
+✔
+✔ (via MRP guides)
+✔
+Véhicules pro / flotte
+✘
+✔ (flotte, types, garanties)
+✘
+✔ (Allianz Route, ACT2)
+Protection juridique
+✘
+✔
+✔ (contenus juridique)
+✔
+Cyber-risques
+✘
+✔
+✔ (contenus)
+✔ (Allianz Cyber Risks)
+Décennale
+✘
+✔ Pro-Construction
+✔ guide artisan
+✔ page BTP
+Assurance par métier
+✘
+✔ 8 métiers
+✔ guides métier
+✔ métiers + secteurs + profils
+Prix affiché
+–
+✘
+✘ (tarifs d'appel tiers)
+✔ (dès 21,95 €/mois)
+Devis
+–
+✔ multiples
+✘ (liens externes)
+✔ paramétré par produit
+Force clé
+–
+Complétude + maillage
+SEO obligations
+Matrice pages + réassurance
+Faiblesse clé
+Absence totale
+Design legacy
+Pas d'actif produit
+Poids / anti-bot
+476250122454
+Conclusions & opportunités (marché IARD)
+47625061073
+Deux modèles d'arborescence s'affrontent : Matmut (3 hubs : activité/véhicules/métiers) vs Allianz (3 axes : activité/métier/secteur). Les deux couvrent le marché ; Allianz segmente davantage (matrice landing pages), Matmut simplifie le parcours.
+Le prix affiché est l'arme d'Allianz : aucun autre acteur du panel n'affiche de tarif d'appel sur les produits IARD.
+Alan crée un vide IARD sur la cible TNS/auto-entrepreneur : ses contenus captent des requêtes IARD sans offre — angle d'attaque pour un comparateur ou un néo-assureur (présence dans les tableaux Indépendant.io).
+Les guides « obligations légales » (Indépendant.io, Allianz, Matmut) sont le point d'entrée SEO du marché : toute marque doit posséder ses pages « RC pro obligatoire pour qui
+? », « décennale : loi Spinetta ».
+Le cyber devient un produit structurant (Matmut cybercriminalité, Allianz Cyber Risks) : une page dédiée avec services (hotline 24/7) fait la différence sur la valeur perçue.
+Voir : cartographies 02, 05, 08, 11 — comparatif détaillé : 03-comparatifs/comparatif-iard.md
+Relevé du 11/12/2026 — sources : 05-sources/repertoire-sources.md
+Dimension
+Alan
+Matmut Pro
+Indépendant.io
+Allianz
+Architecture
+Aucune (fiche de constat)
+3 hubs : activité / véhicules / métiers + conseils par branche
+Hub comparateur + guides en racine
+3 axes : activité / métier
+/ secteur-profils + conseils pratiques
+Organisation des offres
+–
+RC, MRP, locaux, cyber, juridique, copropriété, décennale ; véhicules + flotte ; 8 métiers
+Aucune offre propre : Orus, Hiscox, Stello, Simplis, Aésio, Coover…
+MRP, RC, locaux, véhicules/flotte, décennale BTP, juridique, événements, cyber ; métiers + secteurs
+Contenus
+Éditorial uniquement (RC pro/décennale citées dans les guides)
+Conseils par risque (RC exploitation, pertes d'exploitation, VTC, restauration)
+Guides obligations (RC agent immobilier, décennale artisan, 9 assurances AE)
+FAQ + conseils pratiques intégrés, définitions (MRP, décennale, cyber ANSSI)
+SEO
+Captation sans produit (contenu)
+Hubs par risque + pages métiers + décennale hors-menu
+Intention « obligatoire
+/ comparer » + avis
+Matrice produit × métier × secteur + FAQ
+UX/UI
+–
+Devis multiples (MPRO, flotte) ; design legacy
+Tableaux + CTA sortants ; transparence
+Devis paramétré (ACT2/4/5) ; pages denses
+Navigation
+–
+Menu explicite par risque/véhicule/métier
+Menu /comparateur/ (25 verticales)
+Méga-menu Professionnels à 3 niveaux
+Conversion
+–
+Devis en 1 clic + contratflotte + liste devis
+Clic affilié vers assureurs
+Devis par code produit
++ prix affiché + promo
+Réassurance
+–
+480 agences, ISO 9001, app Ma Matmut
+Notes indépendantes, bannière commission
+eKomi 4,9/5 (85 663 avis), « dès 21,95
+€/mois », 3 mois gratuits
+Points forts
+–
+Complétude, maillage interne, métiers
+SEO obligations, avis produits
+Matrice de pages, prix affiché, preuve sociale
+Points faibles
+Offre absente
+Pas de tarif affiché, URLs longues
+Pas d'actif produit, silos
+Poids, anti-bot, multi-étapes
+Meilleure pratique à reprendre
+–
+Conseils branchés sous chaque hub
+Guides « obligations légales » datés
+Landing = promesse + devis + FAQ + prix
+Verdict marché IARD : Matmut et Allianz couvrent intégralement le marché avec deux modèles complémentaires (simplicité vs profondeur) ; Indépendant.io domine l'intention de comparaison et d'obligation légale ; Alan est absent — vide concurrentiel sur sa cible TNS/auto-entrepreneur.
+476250263475Cartographies — IARD
+Cartographies — IARD
+47625045971Cartographie
+Cartographie
+Alan · IARD (fiche de constat) — 02-alan-iard.svg / .html / .png
+476250112303ALAN — Assurance professionnelle (IARD)
+alan.com
+Aucune page produit IARD identifiée sur le site
+OFFRE NON IDENTIFIÉEAlan n'a pas d'offre d'assurance professionnelle IARD identifiée sur alan.com.
+Le périmètre produit observé d'Alan se limite à la complémentaire santé (mutuelle collective et mutuelle TNS) et à la prévoyance d'entreprise.
+Aucune page de produit responsabilité civile professionnelle, multirisque professionnelle, locaux & biens, véhicules professionnels, cyber-risques, protection juridique ou décennale n'a été localisée sur alan.com après recherche ciblée.
+Les contenus éditoriaux Alan (guides auto-entrepreneur, ouverture de cabinet, mutuelle architecte) mentionnent la RC Pro et la décennale comme des assurances de tiers — sans offre de souscription Alan.
+Conformément à la règle de non-invention, aucune arborescence IARD n'est produite pour cette enseigne.
+Source produit confirmée : avis Alan sur independant.io — « une mutuelle (collective et TNS) et une prévoyance pour les entreprises ».
+Recherches site:alan.com « responsabilité civile / multirisque / décennale » : aucun résultat page-produit.
+Aucune entrée de menu IARD détectée sur l'accueil ni sur le hub /fr-fr/assurance-sante.
+DESTINATIONS COMPLÉMENTAIRES
+Périmètre identifié — Marché TNS
+voir cartographie 01
+Périmètre identifié — Protection sociale collective
+voir cartographie 03
+↳ Hub conseils-mutuelle-tns-auto-entrepreneur
+↳ Produit mutuelle TNS (Rubis / Émeraude / Saphir)
+↳ Guides Madelin & comparateur éditorial TNS
+↳ Mutuelle entreprise (produit + garanties)
+↳ Prévoyance d'entreprise (produit + guides)
+↳ Devis 2 min / démo RH
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Fiche de constat — relevé du 11/12/2026. En l'absence de page pertinente, aucune arborescence n'est fabriquée (règle de non-invention).
+ALAN — Assurance professionnelle (IARD)
+alan.com
+Aucune page produit IARD identifiée sur le site
+OFFRE NON IDENTIFIÉEAlan n'a pas d'offre d'assurance professionnelle IARD identifiée sur alan.com.
+Le périmètre produit observé d'Alan se limite à la complémentaire santé (mutuelle collective et mutuelle TNS) et à la prévoyance d'entreprise.
+Aucune page de produit responsabilité civile professionnelle, multirisque professionnelle, locaux & biens, véhicules professionnels, cyber-risques, protection juridique ou décennale n'a été localisée sur alan.com après recherche ciblée.
+Les contenus éditoriaux Alan (guides auto-entrepreneur, ouverture de cabinet, mutuelle architecte) mentionnent la RC Pro et la décennale comme des assurances de tiers — sans offre de souscription Alan.
+Conformément à la règle de non-invention, aucune arborescence IARD n'est produite pour cette enseigne.
+Source produit confirmée : avis Alan sur independant.io — « une mutuelle (collective et TNS) et une prévoyance pour les entreprises ».
+Recherches site:alan.com « responsabilité civile / multirisque / décennale » : aucun résultat page-produit.
+Aucune entrée de menu IARD détectée sur l'accueil ni sur le hub /fr-fr/assurance-sante.
+DESTINATIONS COMPLÉMENTAIRES
+Périmètre identifié — Marché TNS
+voir cartographie 01
+Périmètre identifié — Protection sociale collective
+voir cartographie 03
+↳ Hub conseils-mutuelle-tns-auto-entrepreneur
+↳ Produit mutuelle TNS (Rubis / Émeraude / Saphir)
+↳ Guides Madelin & comparateur éditorial TNS
+↳ Mutuelle entreprise (produit + garanties)
+↳ Prévoyance d'entreprise (produit + guides)
+↳ Devis 2 min / démo RH
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Fiche de constat — relevé du 11/12/2026. En l'absence de page pertinente, aucune arborescence n'est fabriquée (règle de non-invention).
+47625045958Cartographie
+Cartographie
+Matmut Pro · IARD — 05-matmut-iard.svg / .html / .png
+476250111955MATMUT PRO — Assurances professionnelles
+matmut.fr/pro
+Devis en ligne · RC Pro, multirisque, locaux, véhicules, métiers
+Assurances de l'activité
+/pro/assurance-activite
+Véhicules professionnels
+/pro/vehicules
+Assurances par métiers
+/pro/metiers
+↳ RC professionnelle
+↳ Multirisques professionnelle
+↳ Locaux et biens professionnels
+↳ Cyber-risques (cybercriminalité)
+↳ Protection juridique professionnelle
+↳ Assurance copropriété
+↳ Décennale — contrat Pro-Construction
+↳ Véhicules professionnels
+↳ Flotte de véhicules
+↳ Utilitaires
+↳ Food-trucks
+↳ Assistance
+↳ Aménagement du véhicule
+↳ Véhicule de remplacement
+↳ Auto-entrepreneur (contrat Matmut Pro global)
+↳ Profession libérale
+↳ Profession de santé
+↳ Association
+↳ Coiffeur
+↳ Fleuriste
+↳ Photographe
+↳ Restaurateur
+Conseils de pro
+/pro/assurance-activite/conseils
+↳ RC exploitation : définition
+↳ Pertes d'exploitation
+↳ Protection juridique de l'entreprise
+↳ Assurances en restauration · Chauffeur VTC
+Conseils véhicules
+/pro/vehicules/conseils
+↳ Véhicule pro : est-il bien assuré ?
+↳ Déplacements professionnels
+Devis & accès directs
+↳ Devis RC Pro — app/DevisMPROInternet
+↳ Flotte — contratflotte.matmut.fr
+↳ Tous nos devis — /pro/liste-devis
+DESTINATIONS COMPLÉMENTAIRES
+Accès transversaux
+matmut.fr/pro
+Ressources & preuve
+groupe-matmut.fr
+↳ Hub Pros & Entreprises — /pro
+↳ Espace sociétaire (gestion des contrats)
+↳ Nous contacter — /pro/nous-contacter
+↳ Conseils & articles SEO par garantie
+↳ 480 agences · mutuelle certifiée ISO 9001
+↳ Application Ma Matmut (4,5/5)
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de /pro, /pro/assurance-activite, /pro/vehicules et /pro/metiers (menu & pages relevées). URLs vérifiées le 11/12/2026.
+MATMUT PRO — Assurances professionnelles
+matmut.fr/pro
+Devis en ligne · RC Pro, multirisque, locaux, véhicules, métiers
+Assurances de l'activité
+/pro/assurance-activite
+Véhicules professionnels
+/pro/vehicules
+Assurances par métiers
+/pro/metiers
+↳ RC professionnelle
+↳ Multirisques professionnelle
+↳ Locaux et biens professionnels
+↳ Cyber-risques (cybercriminalité)
+↳ Protection juridique professionnelle
+↳ Assurance copropriété
+↳ Décennale — contrat Pro-Construction
+↳ Véhicules professionnels
+↳ Flotte de véhicules
+↳ Utilitaires
+↳ Food-trucks
+↳ Assistance
+↳ Aménagement du véhicule
+↳ Véhicule de remplacement
+↳ Auto-entrepreneur (contrat Matmut Pro global)
+↳ Profession libérale
+↳ Profession de santé
+↳ Association
+↳ Coiffeur
+↳ Fleuriste
+↳ Photographe
+↳ Restaurateur
+Conseils de pro
+/pro/assurance-activite/conseils
+↳ RC exploitation : définition
+↳ Pertes d'exploitation
+↳ Protection juridique de l'entreprise
+↳ Assurances en restauration · Chauffeur VTC
+Conseils véhicules
+/pro/vehicules/conseils
+↳ Véhicule pro : est-il bien assuré ?
+↳ Déplacements professionnels
+Devis & accès directs
+↳ Devis RC Pro — app/DevisMPROInternet
+↳ Flotte — contratflotte.matmut.fr
+↳ Tous nos devis — /pro/liste-devis
+DESTINATIONS COMPLÉMENTAIRES
+Accès transversaux
+matmut.fr/pro
+Ressources & preuve
+groupe-matmut.fr
+↳ Hub Pros & Entreprises — /pro
+↳ Espace sociétaire (gestion des contrats)
+↳ Nous contacter — /pro/nous-contacter
+↳ Conseils & articles SEO par garantie
+↳ 480 agences · mutuelle certifiée ISO 9001
+↳ Application Ma Matmut (4,5/5)
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de /pro, /pro/assurance-activite, /pro/vehicules et /pro/metiers (menu & pages relevées). URLs vérifiées le 11/12/2026.
+47625045960Cartographie
+Cartographie
+Indépendant.io · IARD — 08-independant-iard.svg / .html / .png
+476250111955INDEPENDANT.IO — Assurance professionnelle (IARD)
+independant.io/comparateur/assurance-professionnelle
+Comparateur d'assurance professionnelle · sélection d'assureurs & courtiers
+Comparateur Assurance pro
+/comparateur/assurance-professionnelle
+Guides IARD
+independant.io
+Navigation & conversion
+/comparateur
+↳ Sélection : Orus, Hiscox, Stello, Simplis…
+↳ Aésio Mutuelle, Alan, Coover, Wemind…
+↳ Note independant.io par produit
+↳ Guide d'achat & FAQ intégrés
+↳ CTA « Voir l'offre » → go.independant.io
+↳ Assurance professionnelle (RC pro bien-être) —
+/assurance-professionnelle/
+↳ RC Pro agent immobilier — /rc-pro/
+↳ Assurance décennale artisan — /assurance-decennale/
+↳ 9 assurances auto-entrepreneur — /assurance-auto-entrepreneur/
+Accès
+↳ Tous les comparateurs — /comparateur/ (25 catégories)
+↳ Avis Orus — /avis/orus/ · Avis Hiscox — /avis/hiscox/
+↳ Derniers avis & produits — /comparateur/
+Média
+Obligations par métier
+↳ Professions réglementées : RC pro obligatoire
+↳ Bâtiment : décennale (loi Spinetta)
+↳ Auto-entrepreneur : RC pro, multirisque…
+↳ Articles — /articles/
+↳ Newsletter mensuelle
+↳ Méthodologie — /a-propos/
+DESTINATIONS COMPLÉMENTAIRES
+Contenus associés
+independant.io
+Confiance & transparence
+/a-propos
+↳ Banque pro, juridique, comptable : comparateurs voisins
+↳ Guides création d'entreprise & obligations
+↳ Black Friday & offres B2B (actualités)
+↳ Avertissement : liens partenaires = commission
+↳ Équipe d'experts indépendants
+↳ Veille & décryptage des CGV
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée depuis /comparateur/ et les pages de guides. Page /multirisque-professionnelle/ non confirmée (protection anti-robot) — non représentée. URLs vérifiées le 11/12/2026.
+INDEPENDANT.IO — Assurance professionnelle (IARD)
+independant.io/comparateur/assurance-professionnelle
+Comparateur d'assurance professionnelle · sélection d'assureurs & courtiers
+Comparateur Assurance pro
+/comparateur/assurance-professionnelle
+Guides IARD
+independant.io
+Navigation & conversion
+/comparateur
+↳ Sélection : Orus, Hiscox, Stello, Simplis…
+↳ Aésio Mutuelle, Alan, Coover, Wemind…
+↳ Note independant.io par produit
+↳ Guide d'achat & FAQ intégrés
+↳ CTA « Voir l'offre » → go.independant.io
+↳ Assurance professionnelle (RC pro bien-être) —
+/assurance-professionnelle/
+↳ RC Pro agent immobilier — /rc-pro/
+↳ Assurance décennale artisan — /assurance-decennale/
+↳ 9 assurances auto-entrepreneur — /assurance-auto-entrepreneur/
+Accès
+↳ Tous les comparateurs — /comparateur/ (25 catégories)
+↳ Avis Orus — /avis/orus/ · Avis Hiscox — /avis/hiscox/
+↳ Derniers avis & produits — /comparateur/
+Média
+Obligations par métier
+↳ Professions réglementées : RC pro obligatoire
+↳ Bâtiment : décennale (loi Spinetta)
+↳ Auto-entrepreneur : RC pro, multirisque…
+↳ Articles — /articles/
+↳ Newsletter mensuelle
+↳ Méthodologie — /a-propos/
+DESTINATIONS COMPLÉMENTAIRES
+Contenus associés
+independant.io
+Confiance & transparence
+/a-propos
+↳ Banque pro, juridique, comptable : comparateurs voisins
+↳ Guides création d'entreprise & obligations
+↳ Black Friday & offres B2B (actualités)
+↳ Avertissement : liens partenaires = commission
+↳ Équipe d'experts indépendants
+↳ Veille & décryptage des CGV
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée depuis /comparateur/ et les pages de guides. Page /multirisque-professionnelle/ non confirmée (protection anti-robot) — non représentée. URLs vérifiées le 11/12/2026.
+47625045959Cartographie
+Cartographie
+Allianz · IARD — 11-allianz-iard.svg / .html / .png
+476250112291ALLIANZ — Assurances professionnelles & entreprise
+allianz.fr/assurances-professionnels-entreprises.html
+MRP, RC pro, locaux, véhicules, décennale, cyber · devis tarif-professionnels
+Mon activité
+/mon-activite/assurer-mon-entreprise.html
+Par métier & secteur
+/metiers.html
+Devis, conseils & services
+/devis-simulateurs-allianz.html
+↳ Multirisque professionnelle (hub MRP)
+↳ RC professionnelle — assurer-mes-responsabilites
+↳ Locaux & biens — assurer-mes-biens/mes-locaux
+↳ Véhicules professionnels — mes-vehicules
+↳ Flotte automobile (Allianz Route, dès 5 véhicules)
+↳ Décennale / BTP — je-travaille-dans-le-btp
+↳ Protection juridique professionnelle
+↳ Événements d'entreprise
+↳ Cyber-risques — proteger-mon-entreprise-des-cyberattaques
+Métiers
+↳ Commerçants
+↳ Professions du chiffre & du droit
+↳ Professions de la santé
+↳ Toutes les solutions par métier — /metiers.html
+Conversion
+↳ Devis pro — allianz.fr/tarif-professionnels
+↳ RC pro (ACT4) · MRP (ACT5) · santé (PS1/PD1)
+↳ Devis & simulateurs — devis-simulateurs-allianz.html
+Profils & organisations
+↳ Secteurs d'activité — /secteurs.html
+↳ Start-ups — /startups.html (+ page dédiée)
+↳ Associations — /associations.html
+↳ Acteurs du sport — /acteurs-du-sport.html
+↳ Franchises & groupements — /franchises-et-groupements.html
+Conseils & FAQ
+↳ Pertes d'exploitation (conseils pratiques)
+↳ Assurance entreprise individuelle
+↳ FAQ assurance professionnelle intégrée
+Services pro
+↳ Portail de services professionnels
+↳ Prévention risques climatiques
+DESTINATIONS COMPLÉMENTAIRES
+Preuve & réassurance
+allianz.fr
+Destinations transverses
+allianz.fr
+↳ Avis clients eKomi 4,9/5 (85 663 avis)
+↳ 2 500 agences · 6 500 conseillers
+↳ Promo MRP : jusqu'à 3 mois gratuits
+↳ Prix affiché : MRP dès 21,95 €/mois
+↳ Espace client entreprise — espace-client.allianz.fr/entreprise
+↳ Trouver une agence — agences.allianz.fr
+↳ Allianz Trade (assurance-crédit)
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de la page Professionnels et de ses branches Mon activité / Métiers / Secteurs (menus & liens internes). URLs vérifiées le 11/12/2026 (fetch_page).
+ALLIANZ — Assurances professionnelles & entreprise
+allianz.fr/assurances-professionnels-entreprises.html
+MRP, RC pro, locaux, véhicules, décennale, cyber · devis tarif-professionnels
+Mon activité
+/mon-activite/assurer-mon-entreprise.html
+Par métier & secteur
+/metiers.html
+Devis, conseils & services
+/devis-simulateurs-allianz.html
+↳ Multirisque professionnelle (hub MRP)
+↳ RC professionnelle — assurer-mes-responsabilites
+↳ Locaux & biens — assurer-mes-biens/mes-locaux
+↳ Véhicules professionnels — mes-vehicules
+↳ Flotte automobile (Allianz Route, dès 5 véhicules)
+↳ Décennale / BTP — je-travaille-dans-le-btp
+↳ Protection juridique professionnelle
+↳ Événements d'entreprise
+↳ Cyber-risques — proteger-mon-entreprise-des-cyberattaques
+Métiers
+↳ Commerçants
+↳ Professions du chiffre & du droit
+↳ Professions de la santé
+↳ Toutes les solutions par métier — /metiers.html
+Conversion
+↳ Devis pro — allianz.fr/tarif-professionnels
+↳ RC pro (ACT4) · MRP (ACT5) · santé (PS1/PD1)
+↳ Devis & simulateurs — devis-simulateurs-allianz.html
+Profils & organisations
+↳ Secteurs d'activité — /secteurs.html
+↳ Start-ups — /startups.html (+ page dédiée)
+↳ Associations — /associations.html
+↳ Acteurs du sport — /acteurs-du-sport.html
+↳ Franchises & groupements — /franchises-et-groupements.html
+Conseils & FAQ
+↳ Pertes d'exploitation (conseils pratiques)
+↳ Assurance entreprise individuelle
+↳ FAQ assurance professionnelle intégrée
+Services pro
+↳ Portail de services professionnels
+↳ Prévention risques climatiques
+DESTINATIONS COMPLÉMENTAIRES
+Preuve & réassurance
+allianz.fr
+Destinations transverses
+allianz.fr
+↳ Avis clients eKomi 4,9/5 (85 663 avis)
+↳ 2 500 agences · 6 500 conseillers
+↳ Promo MRP : jusqu'à 3 mois gratuits
+↳ Prix affiché : MRP dès 21,95 €/mois
+↳ Espace client entreprise — espace-client.allianz.fr/entreprise
+↳ Trouver une agence — agences.allianz.fr
+↳ Allianz Trade (assurance-crédit)
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de la page Professionnels et de ses branches Mon activité / Métiers / Secteurs (menus & liens internes). URLs vérifiées le 11/12/2026 (fetch_page).
+Marché Protection Sociale Collective
+47625060993
+Enseignes : Alan · Matmut Pro · Indépendant.io · Allianz — Relevé du 11/12/2026
+476250150369
+Vue d'ensemble du marché Protection Sociale Collective
+47625060790
+Le marché couvre la mutuelle santé collective (obligation ANI 2016, part employeur ≥ 50 %), la prévoyance collective (maintien de salaire, décès cadres 1,50 % tranche A, invalidité), la retraite supplémentaire (PER obligatoire/collectif, épargne salariale) et l'accompagnement employeur (obligations, conventions collectives, prévention).
+Enseigne
+Nature de l'offre collective
+Périmètre observé
+Cartographie
+Alan
+Assureur santé/p prévoyance B2B
+Mutuelle entreprise + prévoyance d'entreprise + guides —
+pas de retraite collective
+03-alan-psc
+Matmut Pro
+Assureur complet (Ociane)
+Mutuelle entreprise (TPE/PME/GE, CCN, experts-comptables, prévention) + prévoyance collective — pas de retraite collective identifiée sur /pro
+06-matmut-psc
+Indépendant.io
+Éditorial/comparateur
+Guides obligations mutuelle/prévoyance + comparatif « 5 meilleures mutuelles d'entreprise » — pas d'offre propre
+09-
+independant-psc
+Allianz
+Assureur complet
+Santé collective (Composio/sur-mesure) + prévoyance + retraite/épargne (PEE, PER Entreprise)
+12-allianz-psc
+476250128450
+Analyse par enseigne
+47625060913
+Alan (alan.com)
+350513171195/fr-fr/assurance-sante/mutuelle-entreprise
+/fr-fr/assurance-sante/mutuelle-entreprise
+1285856280740/fr-fr/assurance-sante/prevoyance-entreprise
+/fr-fr/assurance-sante/prevoyance-entreprise
+Architecture web - Deux hubs produits : notions) et
+(toutes les (produit + guides). - Le hub prévoyance
+6876905206406fr-
+fr-
+embarque un maillage de guides : contrats de prévoyance, décès, régime social & fiscal,
+401947050762fr-company-discovery-dispatch
+fr-company-discovery-dispatch
+conventions collectives. - Conversion : devis 2 min (
+47625056837fr/contact
+fr/contact
+), guide à télécharger (gated content).
+), démo RH (
+SEO & contenus - Contenus fortement orientés obligations employeur : loi ANI, obligation cadre 1,50 %, portabilité, dispenses, exonérations sociales (6 % PASS + 1,5 %). - Les guides répondent aux requêtes RH/comptables : « convention collective prévoyance obligatoire », « régime fiscal prévoyance ». - Preuve sociale B2B intégrée : 41 000+ entreprises, 93 % de fidélité, < 2 h/an de gestion RH.
+UX/UI & conversion - Argumentaire digital : zéro paperasse, gestion entrées/sorties/dispenses/arrêts dans l'app, remboursements < 24 h. - Le tarif n'est pas affiché : devis personnalisé (modèle Alan). - Point faibles : pas de segmentation par taille d'entreprise visible dans l'arborescence (contrairement à Matmut TPE/PME/GE et Allianz <150/>150), pas de retraite collective, pas d'espace « obligations par convention collective » autonome (contenu inclus dans les guides).
+476250521459Points forts : clarté du produit, gestion RH 100 % digitale, contenu obligations. Points faibles : gamme incomplète (retraite), segmentation fine absente.
+Matmut Pro (matmut.fr/pro)
+26098015444Architecture web - Branche  /pro/protection-salaries : - Mutuelle entreprise (Ociane) avec
+276219853304329558653304382897453304/sur-mesure
+/sur-mesure
+2066889247386/convention-collective
+/convention-collective
+3733726253324/expert-comptable
+/expert-comptable
+5086246253324/prevention
+/prevention
+segmentationpartaille:/tpe ,/pme ,(grandesentreprises);-Par
+besoin/partenaire:
+,
+,
+(+webinaires),
+47625056857/service
+/service
+35908542568781219183450960/devis-mutuelle-entreprise/rappel-conseiller
+/devis-mutuelle-entreprise/rappel-conseiller
+(téléconsultation) ; - Prévoyance collective : page produit unique riche en garanties. - Conversion:devismutuelleentreprise( /devis-mutuelle-entreprise/infos-entreprise ),rappel
+conseiller (
+118108450400/pro/liste-devis
+/pro/liste-devis
+tous devis.
+), espace dédié entreprise.ociane.matmut.fr,
+SEO & contenus - Pages ciblées par persona : « mutuelle entreprise TPE », « mutuelle experts-comptables », « conventions collectives mutuelle obligatoire » — capture de la longue traîne professionnelle. - Page prévoyance : contenu complet (maintien de salaire jusqu'à 100 %, capital décès doublé si décès accidentel, rente éducation/conjoint, avantages fiscaux, CCN) — autonome et rassurant. - Prévention & webinaires : entrée de gamme content marketing B2B.
+UX/UI & conversion - Double canal : devis en ligne + rappel conseiller gratuit + 480 agences — couvre digital et humain. - Réassurance mutualiste (ISO 9001, label RSE, 60 ans d'accompagnement). - Point faible : pas de retraite supplémentaire collective sur /pro (l'épargne salariale existe mais pas de PER/PERCo identifié), pas de tarif indicatif, arborescence profonde.
+Points forts : segmentation TPE/PME/GE, page prévoyance complète, accompagnement humain.
+Points faibles : gamme retraite absente, devis multi-étapes.
+47625094420
+Indépendant.io
+56672575444/mutuelle-entreprise/
+/mutuelle-entreprise/
+Architecture web - Pas de rubrique collective au menu : pages racine
+180971956387/prevoyance-entreprise/
+/prevoyance-entreprise/
+501957256389/meilleure-mutuelle-entreprise/
+/meilleure-mutuelle-entreprise/
+(obligations 2026),(utilité & obligations),
+510529550593/resilier-contrat-prevoyance/
+/resilier-contrat-prevoyance/
+(comparatif 5 acteurs : Aésio, Alan, Gan, AXA…). - Pages connexes :,
+47625050737/contrat-prevoyance-sans-exclusion/
+/contrat-prevoyance-sans-exclusion/
+295269356675/mutuelle-pharmacien/
+/mutuelle-pharmacien/
+,. - Rôle : prescripteur — les tableaux
+432426350881/avis/alan/
+/avis/alan/
+520054356820/avis/aesio-mutuelle/
+/avis/aesio-mutuelle/
+renvoient vers les assureurs (liens affiliés) ; avis produits (,).
+SEO & contenus - Positionnement sur la requête « obligation mutuelle entreprise » et « prévoyance entreprise obligations » : contenus de référence très bien fichus (loi ANI, 1,50 %, dispenses, portabilité). - Le comparatif « 5 meilleures mutuelles d'entreprise » capte l'intention de choix — le cœur du monétisation. - Maillage : guides → avis → comparateur assurance pro (silos relatifs).
+UX/UI & conversion - Transparence (commission), notes maison, datation des contenus. - Conversion = clic sortant + newsletter. Pas de formulaire de devis collectif. - Point faible : la page comparatif classe des acteurs sans profondeur de simulation (pas d'estimation selon l'effectif).
+Points forts : contenu obligations de référence, comparatif structuré, confiance. Points faibles : pas d'outil, maillage collectif limité, monétisation 100 % affiliée.
+47625044303
+Allianz (allianz.fr)
+Architecture web - Branche « La protection de mes salariés » structurée en 3 blocs : 1. Santé
+126680756387assurer-la-sante-de-mes-salaries.html
+assurer-la-sante-de-mes-salaries.html
+collective () : Allianz Composio Entreprise (< 150 salariés,
+5181493256546476250450634salaries.html
+salaries.html
+5 modules/7 niveaux, tiers payant, réseau Santéclair) vs Allianz Santé collective (> 150 salariés, sur-mesure) + ADPS (aide sociale) ; 2. Prévoyance collective ( assurer-la-prevoyance-de-mes-
+6095873203184/preparer-leur-
+/preparer-leur-
+) : maintien de salaire dès le 8e jour, décès cadres 1,50 % tranche A, portabilité, mise en place (accord/référendum/DUE), bilan avec conseiller ; 3. Retraite & épargne (
+4762503677retraite/…
+retraite/…
+) : PEE / épargne salariale (partenaires Arkéa, Federal Finance) et contrats collectifs Allianz PER Entreprise, Planeo 5, Tellus (notices produits). - Conseils employeur : obligations légales ANI, obligations conventionnelles, exonérations sociales — dans les pages produits. -
+17239964455tarif-professionnels?product=PS1
+tarif-professionnels?product=PS1
+Conversion : devis, espace client entreprise, 2 500 agences.
+SEO & contenus - Couverture complète du marché (santé + prévoyance + retraite) — seule enseigne du panel à posséder les trois briques. - Contenus d'obligations intégrés aux pages
+produit (réglementation ANI, portabilité, DUE) : le même pattern que Matmut mais avec plus de profondeur juridique. - Preuve : eKomi 4,9/5, offre nommée et segmentée (clarté commerciale).
+UX/UI & conversion - Nommer et segmenter les offres (< 150 / > 150) réduit l'effort de décision du RH. - Double canal devis en ligne + conseiller. - Point faible : arborescence profonde et site dense ; protections anti-bot (risque SEO) ; page racine de branche moins robuste que des hubs dédiés.
+476250721234Points forts : gamme complète (3 briques), segmentation claire, accompagnement, preuve sociale. Points faibles : complexité d'interface, accessibilité technique, dépendance au conseiller pour la prévoyance.
+Tableau comparatif synthétique — Protection Sociale Collective
+47625043007
+Critère
+Alan
+Matmut Pro
+Indépendant.io
+Allianz
+Mutuelle collective
+✔ hub produit
+✔ Ociane + segmentation TPE/PME/GE
+✔ guides + comparatif
+✔ Composio (<150) / sur-mesure (>150)
+Prévoyance collective
+✔ hub + guides
+✔ page produit riche
+✔ guides obligations
+✔ page produit + bilan conseiller
+Retraite supplémentaire collective
+✘
+✘ (non identifiée sur
+/pro)
+✘
+✔ PEE + PER
+Entreprise/Planeo/Tellus
+Obligations employeur (ANI, CCN)
+✔ guides
+✔ pages CCN/TPE/PME
+✔ guides de référence
+✔ intégré aux pages produit
+Prévention / accompagnement RH
+✔ programmes in-app
+✔ prévention + webinaires
+✘
+✔ ADPS + services
+Devis / prise de contact
+✔ 2 min + démo
+✔ devis + rappel + agences
+✘ (liens externes)
+✔ devis PS1 + conseiller + agences
+Tarif indicatif
+✘
+✘
+✘ (tarifs tiers)
+✘ (sur devis, mais offres nommées)
+Force clé
+Gestion RH digitale
+Segmentation & accompagnement
+SEO obligations
+Complétude 3 briques
+Faiblesse clé
+Gamme (retraite)
+Retraite absente
+Pas d'offre
+Complexité
+476250120538
+Conclusions & opportunités (marché Protection Sociale Collective)
+47625042921
+Allianz est le seul acteur du panel à couvrir santé + prévoyance + retraite collective : avantage de gamme déterminant sur les appels d'offres TPE/PME.
+La segmentation par taille d'entreprise (Matmut TPE/PME/GE, Allianz <150/>150) est une best practice : elle oriente immédiatement le bon parcours et allège la page d'accueil de
+branche.
+Les pages « obligations » sont le vrai champ de bataille SEO du marché : Indépendant.io les possède en pages racine, les assureurs les intègrent à leurs produits — un site qui n'a pas sa page « loi ANI / obligations employeur » perd de la visibilité.
+L'accompagnement humain reste décisif : rappel conseiller (Matmut), bilan prévoyance (Allianz), démo (Alan) — le marché collectif ne se conclut pas en un clic.
+Opportunité pour Alan : étendre la gamme vers la retraite collective (PER) et créer une page de segmentation taille/CCN pour concurrencer Matmut et Allianz.
+Voir : cartographies 03, 06, 09, 12 — comparatif détaillé : 03-comparatifs/comparatif-psc.md
+Relevé du 11/12/2026 — sources : 05-sources/repertoire-sources.md
+Dimension
+Alan
+Matmut Pro
+Indépendant.io
+Allianz
+Architecture
+2 hubs produits (mutuelle-entreprise, prevoyance-entreprise) + guides
+Branche
+/pro/protection-salaries : mutuelle (segmentée) + prévoyance + devis/rappel
+Pages racine éditoriales (pas de rubrique menu)
+Branche « La protection de mes salariés » : santé / prévoyance / retraite-épargne
+Organisation des offres
+Mutuelle collective + prévoyance collective
+Ociane : TPE / PME / grandes entreprises + CCN + experts-comptables + prévention ; prévoyance collective
+Aucune offre propre
+: classements (Aésio, Alan, Gan, AXA…)
+Composio (<150 sal.) / Santé collective (>150) + ADPS ; prévoyance ; PEE + PER Entreprise/Planeo/Tellus
+Contenus
+Obligations ANI, fiscalité prévoyance, conventions collectives
+Pages CCN, prévention
++ webinaires, article prévoyance complet
+Guides obligations de référence + comparatif « 5 meilleures mutuelles »
+Obligations ANI/CCN dans les produits, exonérations, portabilité, DUE
+SEO
+Intention « obligation mutuelle entreprise »
+Persona (TPE, experts-comptables…) + obligations
+Intention « meilleur
+/ obligations » + avis
+Produit × taille + obligations juridiques
+UX/UI
+App RH, zéro paperasse
+Devis + rappel conseiller + agences
+Blog/tableaux, transparence
+Offres nommées & segmentées, devis PS1
+Navigation
+2 hubs simples
+Menu Protection salaries avec sous-menus taille
+Pas de navigation collective
+Menu 3 blocs explicite
+Conversion
+Devis 2 min + démo RH + guide PDF
+Devis infos-entreprise
++ rappel gratuit + 480 agences
+Clic affilié + newsletter
+Devis paramétré + bilan conseiller + espace client entreprise
+Réassurance
+41 000
+entreprises, 93
+% fidélité, <2 h/an
+ISO 9001, label RSE,
+60 ans, 480 agences
+Transparence, datation des contenus
+eKomi 4,9/5, ADPS, réseau 2 500 agences
+Points forts
+Gestion 100 % digitale, contenu obligations
+Segmentation taille, accompagnement humain, page prévoyance riche
+SEO obligations de référence
+Seule gamme complète (santé+prévoyance+retraite), offres nommées
+Points faibles
+Pas de retraite collective, pas de segmentation taille
+Pas de retraite collective, tarifs non affichés
+Pas d'offre, pas d'outil
+Complexité, anti-bot, profondeur
+Meilleure pratique à reprendre
+Preuve d'usage (gestion RH)
+Segmenter par taille + rappel conseiller
+Page « obligations » complète et datée
+Nommer les offres par taille d'effectif
+Verdict marché collectif : Allianz l'emporte sur la complétude (3 briques), Matmut sur l'accompagnement et la segmentation, Alan sur l'expérience digitale RH ; Indépendant.io référence le marché sans le couvrir commercialement.
+476250263376Cartographies — PSC
+Cartographies — PSC
+47625045971Cartographie
+Cartographie
+Alan · Protection sociale collective — 03-alan-psc.svg / .html / .png
+476250111955ALAN — Protection sociale collective (entreprises)
+alan.com/fr-fr/assurance-sante
+Mutuelle collective + prévoyance d'entreprise · devis en 2 min · gestion 100 % RH
+Mutuelle santé collective
+/fr-fr/assurance-sante/mutuelle-entreprise
+Prévoyance collective
+/fr-fr/assurance-sante/prevoyance-entreprise
+Parcours & contenus
+alan.com
+↳ Offre entreprise : de la startup au grand compte
+↳ Gestion RH 100 % en ligne (entrées/sorties, dispenses, arrêts)
+↳ Zéro commission, tarifs transparents
+↳ Contrats prévoyance d'entreprise (cadres & non-cadres)
+↳ Capital décès (ex. SYNTEC : 3× salaire de référence)
+↳ Rente éducation & rente conjoint
+↳ Obligations employeur (1,50 % tranche A cadres)
+Conversion
+↳ Devis en 2 min — fr-company-discovery-dispatch
+↳ Demander une démo — fr-fr/contact
+↳ Guide mutuelle à télécharger
+Garanties & services
+/fr-fr/assurance-sante/garanties-et-remboursements-sante
+↳ Consultations, optique, dentaire, hospitalisation
+↳ Clinique Alan (psys, pédiatres, kinés…)
+↳ Programmes de prévention collective
+↳ Remboursements < 24 h
+Guides prévoyance
+↳ Différents contrats de prévoyance
+↳ Prévoyance & décès : comment ça marche ?
+↳ Régime social et fiscal de la prévoyance
+↳ Prévoyance & conventions collectives
+Ressources éditoriales
+/fr-fr/assurance-sante/guides
+↳ Guides santé — /fr-fr/assurance-sante/guides
+↳ Guides pratiques — /fr-fr/ressources/guides-pratiques
+↳ Blog Alan Décrypte — /fr-fr/blog/alan-decrypte
+DESTINATIONS COMPLÉMENTAIRES
+Obligations & conformité employeur
+contenus prévoyance & mutuelle
+Services & preuve sociale
+alan.com
+↳ Loi ANI 2016 : mutuelle obligatoire, part ≥ 50 %
+↳ Prévoyance obligatoire selon CCN (cadres)
+↳ Dispenses & cas de décharge salariés
+↳ 41 000+ entreprises clientes · 93 % de fidélité
+↳ 1,1 M de membres couverts · 6 pays
+↳ App Alan : remboursements & suivi santé
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir des hubs /fr-fr/assurance-sante (mutuelle-entreprise, prevoyance-entreprise) et du maillage interne. URLs vérifiées le 11/12/2026.
+ALAN — Protection sociale collective (entreprises)
+alan.com/fr-fr/assurance-sante
+Mutuelle collective + prévoyance d'entreprise · devis en 2 min · gestion 100 % RH
+Mutuelle santé collective
+/fr-fr/assurance-sante/mutuelle-entreprise
+Prévoyance collective
+/fr-fr/assurance-sante/prevoyance-entreprise
+Parcours & contenus
+alan.com
+↳ Offre entreprise : de la startup au grand compte
+↳ Gestion RH 100 % en ligne (entrées/sorties, dispenses, arrêts)
+↳ Zéro commission, tarifs transparents
+↳ Contrats prévoyance d'entreprise (cadres & non-cadres)
+↳ Capital décès (ex. SYNTEC : 3× salaire de référence)
+↳ Rente éducation & rente conjoint
+↳ Obligations employeur (1,50 % tranche A cadres)
+Conversion
+↳ Devis en 2 min — fr-company-discovery-dispatch
+↳ Demander une démo — fr-fr/contact
+↳ Guide mutuelle à télécharger
+Garanties & services
+/fr-fr/assurance-sante/garanties-et-remboursements-sante
+↳ Consultations, optique, dentaire, hospitalisation
+↳ Clinique Alan (psys, pédiatres, kinés…)
+↳ Programmes de prévention collective
+↳ Remboursements < 24 h
+Guides prévoyance
+↳ Différents contrats de prévoyance
+↳ Prévoyance & décès : comment ça marche ?
+↳ Régime social et fiscal de la prévoyance
+↳ Prévoyance & conventions collectives
+Ressources éditoriales
+/fr-fr/assurance-sante/guides
+↳ Guides santé — /fr-fr/assurance-sante/guides
+↳ Guides pratiques — /fr-fr/ressources/guides-pratiques
+↳ Blog Alan Décrypte — /fr-fr/blog/alan-decrypte
+DESTINATIONS COMPLÉMENTAIRES
+Obligations & conformité employeur
+contenus prévoyance & mutuelle
+Services & preuve sociale
+alan.com
+↳ Loi ANI 2016 : mutuelle obligatoire, part ≥ 50 %
+↳ Prévoyance obligatoire selon CCN (cadres)
+↳ Dispenses & cas de décharge salariés
+↳ 41 000+ entreprises clientes · 93 % de fidélité
+↳ 1,1 M de membres couverts · 6 pays
+↳ App Alan : remboursements & suivi santé
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir des hubs /fr-fr/assurance-sante (mutuelle-entreprise, prevoyance-entreprise) et du maillage interne. URLs vérifiées le 11/12/2026.
+47625045949Cartographie
+Cartographie
+Matmut Pro · Protection sociale collective — 06-matmut-psc.svg / .html / .png
+476250111955MATMUT PRO — Protection sociale des salariés
+matmut.fr/pro/protection-salaries
+Mutuelle entreprise Ociane · prévoyance collective · devis en ligne
+Mutuelle entreprise (Ociane)
+/pro/protection-salaries/mutuelle-entreprise/assurance-mutuelle-entreprise
+Prévoyance collective
+/pro/protection-salaries/prevoyance-collective
+Devis & services
+matmut.fr/pro
+Par taille d'entreprise
+↳ TPE — /mutuelle-entreprise/tpe
+↳ PME — /mutuelle-entreprise/pme
+↳ Grandes entreprises (sur-mesure) —
+/mutuelle-entreprise/sur-mesure
+↳ Maintien de salaire — arrêt de travail (jusqu'à 100 %)
+↳ Invalidité : rente complémentaire
+↳ Capital décès (doublé si décès accidentel)
+↳ Rente éducation & rente conjoint (options)
+↳ Cadres & non-cadres · nombreuses CCN
+↳ Avantages fiscaux & sociaux entreprise
+Conversion
+↳ Devis mutuelle entreprise —
+devis-mutuelle-entreprise/infos-entreprise
+↳ Tous les devis pros — /pro/liste-devis
+↳ Mutuelle santé collective — entreprise.ociane.matmut.fr
+Par besoin & partenaires
+↳ Conventions collectives
+↳ Experts-comptables
+↳ Prévention entreprise (+ webinaires)
+↳ Services santé (téléconsultation)
+Accompagnement
+↳ Être rappelé gratuitement —
+devis-mutuelle-entreprise/rappel-conseiller
+↳ 480 agences Matmut · conseillers lun-ven 9h-17h
+Éditorial & obligations
+↳ Conventions collectives : obligations
+↳ Obligations employeur (loi ANI)
+↳ Articles prévention & santé au travail
+DESTINATIONS COMPLÉMENTAIRES
+Conseils & prévention
+/pro/protection-salaries/mutuelle-entreprise/prevention
+Destinations transverses
+matmut.fr/pro
+↳ Actions de prévention santé en entreprise
+↳ Webinaires pour les employeurs
+↳ Guides mutuelle par taille & CCN
+↳ Protection TNS — /pro/protection-tns
+↳ Épargne salariale — /pro/epargne-et-finances/epargne-salariale
+↳ Espace Inter Mutuelle Entreprises — imentreprises.fr
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de /pro/protection-salaries et du menu Mutuelle entreprise. Retraite supplémentaire collective : non identifiée sur /pro. URLs vérifiées le 11/12/2026.
+MATMUT PRO — Protection sociale des salariés
+matmut.fr/pro/protection-salaries
+Mutuelle entreprise Ociane · prévoyance collective · devis en ligne
+Mutuelle entreprise (Ociane)
+/pro/protection-salaries/mutuelle-entreprise/assurance-mutuelle-entreprise
+Prévoyance collective
+/pro/protection-salaries/prevoyance-collective
+Devis & services
+matmut.fr/pro
+Par taille d'entreprise
+↳ TPE — /mutuelle-entreprise/tpe
+↳ PME — /mutuelle-entreprise/pme
+↳ Grandes entreprises (sur-mesure) —
+/mutuelle-entreprise/sur-mesure
+↳ Maintien de salaire — arrêt de travail (jusqu'à 100 %)
+↳ Invalidité : rente complémentaire
+↳ Capital décès (doublé si décès accidentel)
+↳ Rente éducation & rente conjoint (options)
+↳ Cadres & non-cadres · nombreuses CCN
+↳ Avantages fiscaux & sociaux entreprise
+Conversion
+↳ Devis mutuelle entreprise —
+devis-mutuelle-entreprise/infos-entreprise
+↳ Tous les devis pros — /pro/liste-devis
+↳ Mutuelle santé collective — entreprise.ociane.matmut.fr
+Par besoin & partenaires
+↳ Conventions collectives
+↳ Experts-comptables
+↳ Prévention entreprise (+ webinaires)
+↳ Services santé (téléconsultation)
+Accompagnement
+↳ Être rappelé gratuitement —
+devis-mutuelle-entreprise/rappel-conseiller
+↳ 480 agences Matmut · conseillers lun-ven 9h-17h
+Éditorial & obligations
+↳ Conventions collectives : obligations
+↳ Obligations employeur (loi ANI)
+↳ Articles prévention & santé au travail
+DESTINATIONS COMPLÉMENTAIRES
+Conseils & prévention
+/pro/protection-salaries/mutuelle-entreprise/prevention
+Destinations transverses
+matmut.fr/pro
+↳ Actions de prévention santé en entreprise
+↳ Webinaires pour les employeurs
+↳ Guides mutuelle par taille & CCN
+↳ Protection TNS — /pro/protection-tns
+↳ Épargne salariale — /pro/epargne-et-finances/epargne-salariale
+↳ Espace Inter Mutuelle Entreprises — imentreprises.fr
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de /pro/protection-salaries et du menu Mutuelle entreprise. Retraite supplémentaire collective : non identifiée sur /pro. URLs vérifiées le 11/12/2026.
+47625045972Cartographie
+Cartographie
+Indépendant.io · Protection sociale collective — 09-independant-psc.svg / .html /
+.png
+476250106049INDEPENDANT.IO — Protection sociale collective (contenus)
+independant.io
+Guides mutuelle & prévoyance entreprise — orientation vers assureurs tiers
+Guides mutuelle & prévoyance
+independant.io
+Avis & orientation
+independant.io/avis
+Média & conversion
+independant.io
+↳ Mutuelle d'Entreprise : obligations 2026 — /mutuelle-entreprise/
+↳ Prévoyance Entreprise : utilité & obligations —
+/prevoyance-entreprise/
+↳ Les 5 meilleures mutuelles d'entreprise —
+/meilleure-mutuelle-entreprise/
+↳ Résilier un contrat de prévoyance — /resilier-contrat-prevoyance/
+↳ Prévoyance sans exclusion — /contrat-prevoyance-sans-exclusion/
+↳ Avis Alan (mutuelle collective) — /avis/alan/
+↳ Avis Aésio Mutuelle — /avis/aesio-mutuelle/
+↳ Comparatif : Aésio, Alan, Gan Prévoyance, AXA…
+Conversion
+↳ Liens « Voir l'offre » → go.independant.io
+↳ Newsletter mensuelle
+↳ Tous les comparateurs — /comparateur/
+Guides métier
+↳ Mutuelle pharmacien — /mutuelle-pharmacien/
+↳ Obligations ANI & panier de soins
+↳ Conventions collectives & prévoyance cadre
+Éditorial
+↳ Articles — /articles/
+↳ À propos — /a-propos/
+DESTINATIONS COMPLÉMENTAIRES
+Obligations employeur (contenus)
+/prevoyance-entreprise
+Transparence
+/a-propos
+↳ Mutuelle obligatoire depuis 2016 (ANI), part ≥ 50 %
+↳ Prévoyance cadre obligatoire : 1,50 % tranche A
+↳ Dispenses, portabilité, conventions collectives
+↳ Site comparateur : aucun contrat propre
+↳ Monétisation par affiliation partenaires
+↳ Notes rédigées par l'équipe éditoriale
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée depuis les guides /mutuelle-entreprise/, /prevoyance-entreprise/ et /meilleure-mutuelle-entreprise/. URLs vérifiées le 11/12/2026.
+INDEPENDANT.IO — Protection sociale collective (contenus)
+independant.io
+Guides mutuelle & prévoyance entreprise — orientation vers assureurs tiers
+Guides mutuelle & prévoyance
+independant.io
+Avis & orientation
+independant.io/avis
+Média & conversion
+independant.io
+↳ Mutuelle d'Entreprise : obligations 2026 — /mutuelle-entreprise/
+↳ Prévoyance Entreprise : utilité & obligations —
+/prevoyance-entreprise/
+↳ Les 5 meilleures mutuelles d'entreprise —
+/meilleure-mutuelle-entreprise/
+↳ Résilier un contrat de prévoyance — /resilier-contrat-prevoyance/
+↳ Prévoyance sans exclusion — /contrat-prevoyance-sans-exclusion/
+↳ Avis Alan (mutuelle collective) — /avis/alan/
+↳ Avis Aésio Mutuelle — /avis/aesio-mutuelle/
+↳ Comparatif : Aésio, Alan, Gan Prévoyance, AXA…
+Conversion
+↳ Liens « Voir l'offre » → go.independant.io
+↳ Newsletter mensuelle
+↳ Tous les comparateurs — /comparateur/
+Guides métier
+↳ Mutuelle pharmacien — /mutuelle-pharmacien/
+↳ Obligations ANI & panier de soins
+↳ Conventions collectives & prévoyance cadre
+Éditorial
+↳ Articles — /articles/
+↳ À propos — /a-propos/
+DESTINATIONS COMPLÉMENTAIRES
+Obligations employeur (contenus)
+/prevoyance-entreprise
+Transparence
+/a-propos
+↳ Mutuelle obligatoire depuis 2016 (ANI), part ≥ 50 %
+↳ Prévoyance cadre obligatoire : 1,50 % tranche A
+↳ Dispenses, portabilité, conventions collectives
+↳ Site comparateur : aucun contrat propre
+↳ Monétisation par affiliation partenaires
+↳ Notes rédigées par l'équipe éditoriale
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée depuis les guides /mutuelle-entreprise/, /prevoyance-entreprise/ et /meilleure-mutuelle-entreprise/. URLs vérifiées le 11/12/2026.
+47625045947Cartographie
+Cartographie
+Allianz · Protection sociale collective — 12-allianz-psc.svg / .html / .png
+476250111955ALLIANZ — Protection sociale collective
+allianz.fr → Professionnels → La protection de mes salariés
+Santé collective, prévoyance, retraite & épargne des salariés
+Santé collective
+/la-protection-de-mes-salaries/assurer-la-sante-de-mes-salaries.html
+Prévoyance collective
+/la-protection-de-mes-salaries/assurer-la-prevoyance-de-mes-salaries.html
+Retraite & épargne des salariés
+/la-protection-de-mes-salaries/preparer-leur-retraite/epargne-salariale/
+Offres par taille
+↳ Allianz Composio Entreprise (< 150 salariés)
+↳ 5 modules & 7 niveaux · tiers payant
+↳ Allianz Santé collective (> 150 salariés, sur-mesure)
+↳ ADPS — aide sociale & prévention (adps-sante.fr)
+↳ Maintien de salaire — arrêt de travail (dès le 8e jour)
+↳ Décès cadres : cotisation 1,50 % tranche A
+↳ Invalidité & incapacité de travail
+↳ Portabilité des droits (12 mois)
+↳ Mise en place : accord, référendum ou DUE
+↳ Bilan prévoyance avec un conseiller Allianz
+Épargne salariale
+↳ PEE — plan d'épargne entreprise
+↳ Partenaires financiers : Arkéa, Federal Finance
+↳ Abondements & supports d'investissement
+Obligations & garanties
+↳ Loi ANI 2016 : socle 100 % santé, part ≥ 50 %
+↳ Obligations conventionnelles (CCN)
+↳ Renforts de garanties à la charge du salarié
+↳ Réseau de soins Santéclair (optique, dentaire)
+Retraite collective
+↳ Allianz PER Entreprise (PER obligatoire)
+↳ Contrats Planeo 5 / Tellus (cotisations définies)
+↳ PER collectif & obligations employeur
+DESTINATIONS COMPLÉMENTAIRES
+Conseils employeur
+contenus la-protection-de-mes-salaries
+Espace & accompagnement
+allianz.fr
+↳ Obligations légales (ANI) & obligations conventionnelles
+↳ Prévoyance collective vs individuelle
+↳ Exonérations sociales & fiscales des cotisations
+↳ Espace client entreprise — espace-client.allianz.fr/entreprise
+↳ Devis — tarif-professionnels?product=PS1
+↳ 2 500 agences & conseillers dédiés
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de la branche « La protection de mes salariés » (pages enfants confirmées : santé, prévoyance, épargne salariale). URLs vérifiées le 11/12/2026 (fetch_page).
+ALLIANZ — Protection sociale collective
+allianz.fr → Professionnels → La protection de mes salariés
+Santé collective, prévoyance, retraite & épargne des salariés
+Santé collective
+/la-protection-de-mes-salaries/assurer-la-sante-de-mes-salaries.html
+Prévoyance collective
+/la-protection-de-mes-salaries/assurer-la-prevoyance-de-mes-salaries.html
+Retraite & épargne des salariés
+/la-protection-de-mes-salaries/preparer-leur-retraite/epargne-salariale/
+Offres par taille
+↳ Allianz Composio Entreprise (< 150 salariés)
+↳ 5 modules & 7 niveaux · tiers payant
+↳ Allianz Santé collective (> 150 salariés, sur-mesure)
+↳ ADPS — aide sociale & prévention (adps-sante.fr)
+↳ Maintien de salaire — arrêt de travail (dès le 8e jour)
+↳ Décès cadres : cotisation 1,50 % tranche A
+↳ Invalidité & incapacité de travail
+↳ Portabilité des droits (12 mois)
+↳ Mise en place : accord, référendum ou DUE
+↳ Bilan prévoyance avec un conseiller Allianz
+Épargne salariale
+↳ PEE — plan d'épargne entreprise
+↳ Partenaires financiers : Arkéa, Federal Finance
+↳ Abondements & supports d'investissement
+Obligations & garanties
+↳ Loi ANI 2016 : socle 100 % santé, part ≥ 50 %
+↳ Obligations conventionnelles (CCN)
+↳ Renforts de garanties à la charge du salarié
+↳ Réseau de soins Santéclair (optique, dentaire)
+Retraite collective
+↳ Allianz PER Entreprise (PER obligatoire)
+↳ Contrats Planeo 5 / Tellus (cotisations définies)
+↳ PER collectif & obligations employeur
+DESTINATIONS COMPLÉMENTAIRES
+Conseils employeur
+contenus la-protection-de-mes-salaries
+Espace & accompagnement
+allianz.fr
+↳ Obligations légales (ANI) & obligations conventionnelles
+↳ Prévoyance collective vs individuelle
+↳ Exonérations sociales & fiscales des cotisations
+↳ Espace client entreprise — espace-client.allianz.fr/entreprise
+↳ Devis — tarif-professionnels?product=PS1
+↳ 2 500 agences & conseillers dédiés
+LégendePages produits & offres
+Hubs & pages piliers
+Conseils & ressources associées
+Outils, offres spécifiques & transverses
+Arborescence fonctionnelle observée à partir de la branche « La protection de mes salariés » (pages enfants confirmées : santé, prévoyance, épargne salariale). URLs vérifiées le 11/12/2026 (fetch_page).
+Synthèse & recommandations
+47625061263
+Enseignes : Alan · Matmut Pro · Indépendant.io · Allianz — 11/12/2026
+476250164885
+Synthèse transversale (les 3 marchés)
+47625060805
+Enseigne
+ADN observé
+Marché le plus fort
+Marché le plus faible
+Message clé
+Alan
+Assureur santé digital B2B & TNS
+TNS & collectif (contenu
++ UX)
+IARD : offre non identifiée
+Leader du contenu santé, gamme étroite
+Matmut Pro
+Mutuelle + assurances pro, réseau physique
+IARD & TNS
+(complétude)
+Retraite collective absente
+L'architecture de référence par hub
+Indépendant.io
+Comparateur/éditorial affilié
+TNS & IARD en intention de comparaison
+Aucun actif produit
+Capte la demande en amont
+Allianz
+Généraliste, réseau + digital
+Collectif & IARD
+(matrice + gamme)
+Poids/lisibilité du site
+Seul actif sur les 3 briques collectives
+Les 5 learnings majeurs
+Le hub produit avec devis intégré (Matmut Protection TNS) est le pattern gagnant : SEO + conversion sur la même URL.
+La segmentation par proﬁl (Matmut TPE/PME/GE, Allianz <150/>150, métiers) réduit l'effort de décision et structure le maillage.
+Les pages « obligations légales » (ANI, Madelin, décennale, RC pro) sont le point d'entrée SEO commun aux 3 marchés.
+La preuve différencie : labels (ANCRE, ISO 9001), avis (eKomi), réseau (agences), transparence (Indépendant.io).
+Le contenu sans produit (Alan en IARD, Indépendant.io partout) capte de la visibilité mais monétise faiblement — à surveiller comme menace ou opportunité de partenariat.
+47625044020
+Par marché — meilleures architectures observées
+47625061157
+Marché
+Architecture de référence
+Pourquoi
+TNS
+Matmut Pro — /pro/protection-tns
+Racine = hub + devis embarqué ; sous-branches produit claires ; 8 pages garanties ; services ; simulateur Madelin
+IARD
+Allianz — matrice activité × métier × secteur (avec Matmut en alternative simple)
+Couvre chaque requête par une landing dédiée + devis paramétré + FAQ
+Collectif
+Allianz — « La protection de mes salariés
+» (3 blocs)
+Santé/Prévoyance/Retraite : les 3 briques en un seul menu, offres nommées par taille
+476250116800
+Meilleures pratiques de contenu (par marché)
+47625061223
+Marché
+Bonnes pratiques identifiées
+Exemple source
+TNS
+Articles par statut (auto-entrepreneur, freelance, EI) ; comparateur annuel daté ; plafonds Madelin chiffrés
+Alan hub TNS ; Allianz conseils-pratiques
+TNS
+Pages « garantie par garantie » (hospitalisation, optique…)
+Matmut /mutuelle/garantie/*
+IARD
+Guides obligations par profession (RC pro agent immobilier, décennale artisan)
+Indépendant.io ; Allianz BTP
+IARD
+FAQ intégrée à chaque landing produit
+Allianz (FAQ MRP, RC pro)
+Collectif
+Page obligations employeur exhaustive (ANI, 1,50 %, portabilité, dispenses)
+Indépendant.io /prevoyance-entreprise ; Allianz
+Collectif
+Article prévoyance complet (garanties, options, avantages fiscaux)
+Matmut /prevoyance-collective
+Transverse
+Datation & mises à jour affichées (« Mis à jour 2026 »)
+Indépendant.io ; Alan
+476250119292
+Opportunités SEO par marché
+47625061048
+Marché
+Opportunités
+Cible
+TNS
+« simulateur Madelin » (outil réel), « prévoyance Madelin comparatif
+», pages métiers restants (kiné, infirmier, avocat…)
+Alan (prévoyance), Matmut (outils), tous (métiers)
+IARD
+« assurance cyber TPE », « RC pro [métier] tarif », « flotte véhicule pro obligations », « décennale sous-traitant »
+Matmut/Allianz (landings métiers), Indépendant.io (guides)
+Collectif
+« mutuelle entreprise [taille/CCN] », « PER entreprise obligations », « dispense mutuelle collective »
+Alan (segmentation), Matmut/Allianz (retraite)
+Transverse
+Pages comparatives « Matmut vs Allianz », extraits FAQ, contenus vidéo/simulateurs
+Tous — le format tableau domine déjà
+476250117401
+Bonnes pratiques UX/UI
+47625061269
+Pratique
+Où observée
+À reproduire ?
+Formulaire de devis dans le hub (pas de page séparée)
+Matmut Protection TNS
+✔ Oui — pattern n°1
+Offres nommées et segmentées par taille
+Allianz Composio / Matmut TPE-PME-GE
+✔ Oui
+Prix d'appel affiché (dès X €/mois)
+Allianz MRP 21,95 €
+✔ Oui (rare : avantage concurrentiel)
+Parcours 100 % digital sans carence + résiliation offerte
+Alan
+✔ Oui pour la cible jeune
+Double canal devis en ligne + rappel/agence
+Matmut, Allianz
+✔ Oui pour le collectif
+Bannière de transparence sur les liens monétisés
+Indépendant.io
+✔ Si modèle affilié
+Pages très denses / onglets multiples / anti-bot
+Allianz
+✘ À éviter (friction & risque SEO)
+Devis dans une application externe (rupture)
+Simulateur Madelin Matmut
+✘ À internaliser
+476250119940
+Stratégies de conversion intéressantes
+47625061071
+Stratégie
+Acteur
+Mécanique
+Impact estimé
+Devis 2 min + résiliation prise en charge
+Alan
+Zéro friction, suppression du coût de changement
+Élevé (TNS, collectif)
+Devis paramétré par code produit (ACT4/ACT5/PS1/PD1)
+Allianz
+Bon lead qualifié + personnalisation
+Élevé (IARD, TNS)
+Simulateur fiscal Madelin
+Matmut
+Outil utilitaire = trafic + lead
+Élevé (TNS réel)
+Rappel conseiller gratuit + 480 agences
+Matmut
+Humain pour décision à fort enjeu
+Élevé (collectif)
+Promo à durée limitée (2 mois offerts, 3 mois gratuits)
+Allianz
+Urgence commerciale
+Moyen
+Clic affilié après comparatif
+Indépendant.io
+Monétisation sans friction produit
+Moyen (modèle éditeur)
+Guide PDF en échange d'email
+Alan
+Gated content B2B
+Moyen (collectif)
+476250118969
+Recommandations concrètes par marché
+47625061266
+TNS
+#
+Recommandation
+Priorité
+Bénéfice attendu
+1
+Créer un hub produit unique type Matmut : racine = promesse + devis intégré + 2 sous-branches santé/prévoyance
+Haute
++ conversion, + SEO hub
+2
+Publier un simulateur Madelin en interne (outil d'acquisition n°1 du TNS réel)
+Haute
+Trafic qualifié, leads
+3
+Décliner les pages « par statut » (auto-entrepreneur, freelance, EI, gérant) et « par garantie »
+Haute
+Longue traîne
+4
+Compléter la gamme : prévoyance TNS (si absent) ou contenus prévoyance pour capter l'intention
+Moyenne
+Panier élargi
+5
+Étre présent dans les comparatifs tiers (Indépendant.io, guides « meilleure mutuelle TNS »)
+Moyenne
+Visibilité en phase de choix
+IARD
+#
+Recommandation
+Priorité
+Bénéfice attendu
+1
+Construire la matrice produit × métier × secteur (landings dédiées avec devis + FAQ)
+Haute
+SEO + conversion
+2
+Pages « obligations » par profession (RC pro obligatoire, décennale, cyber)
+Haute
+Trafic d'entrée
+3
+Afficher un prix d'appel sur au moins un produit phare (effet différenciant Allianz)
+Moyenne
+Confiance, CTR
+4
+Internaliser les formulaires (pas d'outil externe) et limiter les ruptures de parcours
+Moyenne
+Taux de complétion
+5
+Développer la page cyber avec services visibles (hotline, prévention ANSSI)
+Moyenne
+Différenciation valeur
+Protection Sociale Collective
+#
+Recommandation
+Priorité
+Bénéfice attendu
+1
+Segmenter l'offre par taille (TPE/PME/GE ou <150/>150) dès la racine de branche
+Haute
+Orientation rapide, SEO persona
+2
+Publier la page « obligations employeur » (ANI, 1,50 %, dispenses, portabilité) en page pilier
+Haute
+SEO + autorité
+3
+Couvrir les 3 briques (santé, prévoyance, retraite) — combler l'absence de PER/retraite collective
+Haute
+Avantage gamme (cf. Allianz)
+4
+Combiner devis en ligne + rappel conseiller + espace RH dédié
+Moyenne
+Conversion à fort enjeu
+5
+Contenus prévention/webinaires pour la rétention et le SEO continu
+Basse
+Marque employeur, trafic
+476250118054
+Matrice de recommandations prioritaires (transverse)
+47625061220
+Enseigne
+Recommandation n°1
+Recommandation n°2
+Alan
+Étendre la gamme (prévoyance TNS, retraite collective)
+Créer hubs produit + segmentation taille (à la Matmut/Allianz)
+Matmut Pro
+Moderniser l'UX et internaliser les outils (simulateur)
+Ajouter la retraite collective ; afficher des tarifs d'appel
+Indépendant.io
+Renforcer le maillage interne entre guides (casser les silos)
+Ajouter des outils (simulateur d'effectif, estimation de prime)
+Allianz
+Alléger l'interface & corriger l'accessibilité anti-bot (SEO technique)
+Simplifier l'arborescence en hubs plus lisibles
+476250117413
+Synthèse établie à partir des 12 cartographies (01-cartographies), des 3 analyses (02-analyses), des
+3 comparatifs (03-comparatifs) et du répertoire des sources (05-sources), tous vérifiés le 11/12/2026.
+Répertoire des sources & URLs vérifiées
+47625061245
+Benchmark concurrentiel TNS · IARD · Protection Sociale Collective — Alan, Matmut Pro, Indépendant.io, Allianz
+Date de dernière vériﬁcation : 11/12/2026 — Vérification fraîche relancée le même jour.
+47625094630
+Méthode de vérification
+47625061160
+Méthode
+Usage
+Limite
+Requêtes HTTP automatisées (Chromium headless)
+Statut + titre des pages
+Allianz.fr (Akamai) et certains formulaires renvoient 403 aux robots
+Lecture de page (fetch_page)
+Contenu réel des pages Allianz & hubs clés
+Nécessite une requête par page
+Extraction de menus (Playwright)
+Arborescence Matmut Pro (102 liens)
+Bannières de consentement à traiter
+Moteur de recherche (site:)
+Découverte + confirmation d'existence
+Un résultat de recherche confirme l'indexation, pas toujours le statut live
+Règle appliquée : aucune URL ni page n'est inventée. Les 5 URLs en erreur 404 ont été écartées des cartographies ; les URLs sous protection anti-bot sont confirmées par lecture de contenu.
+47625044540
+Statuts de la vérification automatisée du 11/12/2026 (90 URLs testées)
+47625043016
+200 OK : 53 — toutes les URLs produit/hub Matmut, Alan et Indépendant.io utilisées dans les cartographies.
+403 (protection anti-bot) : 32 — 31 URLs Allianz + simulateur Madelin Matmut +
+/comparateur/ Indépendant.io : confirmées par lecture de page (fetch_page) ou par résultat de recherche.
+404 : 5 — candidates écartées (voir §6).
+47625094223
+URLs vérifiées 200 OK — utilisées dans les cartographies
+47625061214
+Matmut Pro — TNS
+URL
+Titre observé
+matmut.fr/pro/protection-tns/mutuelle-sante-prevoyance
+Mutuelle TNS & prévoyance pour travailleurs non salariés
+matmut.fr/pro/protection-tns/mutuelle
+Mutuelle TNS pour indépendants
+matmut.fr/pro/protection-tns/mutuelle-auto-entrepreneur
+Mutuelle auto-entrepreneur
+matmut.fr/pro/protection-tns/prevoyance
+Prévoyance indépendant
+: Assurance santé TNS
+matmut.fr/pro/protection-tns/prevoyance/maintien-revenus
+Prévoyance arrêt de travail et indemnisation TNS
+matmut.fr/pro/protection-tns/prevoyance/capital-deces
+Prévoyance TNS - Protection en cas de décès
+matmut.fr/pro/protection-tns/mutuelle/garantie (+ /hospitalisation, /optique, /dentaire,
+/pharmacie, /aides-auditives, /medecines-douces, /radiologie-analyses-medicales, /garantie-100-sante)
+pages garanties (8/8 en 200)
+matmut.fr/pro/protection-tns/mutuelle/services (+ /teleconsultation)
+services santé
+matmut.fr/pro/protection-tns/conseils
+Conseils de Pro — protection du dirigeant
+matmut.fr/app/SimulateurMadelinInternetRSP/Simulateur/Index
+lien menu confirmé (403 robots : formulaire protégé)
+Matmut Pro — IARD
+URL
+Titre observé
+matmut.fr/pro/assurance-activite
+Nos assurances professionnelles
+…/responsabilite-civile
+Assurance Responsabilité civile professionnelle
+…/multirisques-professionnelle
+Assurance Multirisques professionnelle
+…/locaux
+Assurance Locaux et biens professionnels
+…/cyber-risques
+Assurance cybercriminalité
+…/protection-juridique-professionnelle
+Assurance Protection Juridique Professionnelle
+…/assurance-copropriete
+Assurance copropriété
+…/garantie-decennale
+Garantie décennale (Contrat Pro-Construction / Proxia) — relecture le 11/12/2026
+…/conseils
+Les conseils de Pros
+matmut.fr/pro/vehicules/assurance-vehicules-professionnels
+Assurance des véhicules professionnels
+matmut.fr/pro/vehicules/assurance-flotte-vehicules
+Assurance Flotte de Véhicules
+matmut.fr/pro/metiers/ (autoentrepreneur, profession-liberale, profession-de-sante, association, coiffeur, fleuriste, photographe, restauration)
+8 pages métiers en 200
+Matmut Pro — Protection sociale collective
+URL
+Titre observé
+…/protection-salaries/mutuelle-entreprise/assurance-mutuelle-entreprise
+Mutuelle entreprise Matmut
+…/mutuelle-entreprise/tpe · /pme · /sur-mesure ·
+/convention-collective · /expert-comptable · /prevention ·
+/service
+segmentation & partenaires
+…/protection-salaries/prevoyance-collective
+Prévoyance collective pour les entreprises (contenu relu : maintien salaire 100 %, capital décès, rente éducation/conjoint)
+matmut.fr/devis-mutuelle-entreprise/infos-entreprise
+Devis mutuelle santé entreprise
+matmut.fr/devis-mutuelle-entreprise/rappel-conseiller
+Être rappelé gratuitement (lien page prévoyance)
+matmut.fr/pro/liste-devis
+Devis disponibles pour les Pros
+Alan
+URL
+Titre observé
+alan.com/fr-fr/assurance-sante
+Mutuelle santé : trouvez la couverture santé au prix juste
+…/assurance-sante/mutuelle-entreprise
+Mutuelle entreprise : toutes les notions à comprendre
+…/assurance-sante/prevoyance-entreprise (+ /a/prevoyance-et-deces, /a/differents-contrats-prevoyance)
+Prévoyance d'entreprise
+…/assurance-sante/conseils-mutuelle-tns-auto-entrepreneur (+ /a/mutuelle-auto-entrepreneur, /a/mutuelle-freelance, /a/quelle-est-la-meilleure-assurance-sante-pour-les-tns-comparateur-2026)
+hub TNS & articles
+…/assurance-sante/garanties-et-remboursements-sante
+tableau des garanties (lien hub)
+alan.com/fr-company-discovery-dispatch · /fr-fr/contact
+devis 2 min · contact/démo
+Indépendant.io
+URL
+Titre observé
+independant.io/
+Comparateur de logiciels & services
+/comparateur/
+Tous les comparateurs (25 catégories, dont Assurance pro) — 200 après challenge bot
+/comparateur/assurance-professionnelle/
+Assurance Professionnelle — Comparateur 2026
+/mutuelle-tns/ · /mutuelle-tns-haut-de-gamme/ · /prevoyance-tns/ · /loi-madelin/
+guides TNS
+/assurance-auto-entrepreneur/ · /assurance-professionnelle/ · /rc-pro/ ·
+/assurance-decennale/
+guides IARD
+/mutuelle-entreprise/ · /prevoyance-entreprise/ · /meilleure-mutuelle-entreprise/ · /resilier-contrat-prevoyance/ · /contrat-prevoyance-sans-exclusion/
+guides collectif
+/avis/alan/ · /avis/orus/ · /avis/aesio-mutuelle/ (+ stello, simplis, coover, wemind, hiscox : liens présents dans le comparateur)
+avis produits
+/articles/ · /a-propos/
+éditorial & méthodologie
+476250119931
+URLs Allianz confirmées par LECTURE DE PAGE (fetch_page) le 11/12/2026
+47625042663
+(allianz.fr bloque les robots — 403 headless — le contenu réel a été lu à la place)
+URL
+Titre / contenu observé
+allianz.fr/assurances-professionnels-entreprises.html
+Assurance professionnelle (hub racine pro)
+…/mon-activite/assurer-mon-entreprise.html
+Assurance Multirisque Professionnelle, MR Pro
+…/mon-activite/proteger-mon-entreprise-des-cyberattaques.html
+Assurance cyber risques
+— relecture le 11/12/2026
+…/mon-activite/mes-vehicules/flotte-automobile.html
+Assurance des flottes automobiles — relecture le 11/12/2026
+…/la-protection-de-mes-salaries/assurer-la-sante-de-mes-salaries.html
+Mutuelle santé d'entreprise obligatoire (Composio <150 sal.)
+…/ma-protection/proteger-ma-sante.html
+Assurance complémentaire santé des professionnels (UNIM/UNICED)
+…/mon-activite/assurer-mes-responsabilites.html · assurer-mes-biens/mes-locaux.html · mes-vehicules.html · je-travaille-dans-le-btp.html · protection-juridique.html · assurer-mes-evenements.html · metiers.html · secteurs.html · startups.html · associations.html · acteurs-du-sport.html · franchises-et-groupements.html · ma-protection/.html · la-protection-de-mes-salaries/assurer-la-prevoyance… · devis-simulateurs… · tarif-professionnels
+liens internes des pages lues + résultats de recherche
+URLs Allianz confirmées par résultat de recherche (indexées, contenu publié)
+…/ma-protection/m-assurer-en-cas-de-coup-dur/mes-garanties-prevoyance.html — Prévoyance TNS (label ANCRE)
+…/m-assurer-en-cas-de-coup-dur/conseils-pratiques/loi-madelin-et-fiscalite.html · contrat-sante-tns.html · contrat-prevoyance-tns.html
+…/mon-activite/mes-vehicules/flotte-automobile.html ; …/assurer-mes-responsabilites/conseils-pratiques/assurance-entreprise-individuelle.html ; …/je-suis-une-start-up.html
+…/la-protection-de-mes-salaries/preparer-leur-retraite/epargne-salariale/ (+ /partenaires-financiers-epargne-salariale.html)
+Contrats retraite collective : notices Allianz PER Entreprise, Planeo 5, Tellus (espaceclient.allianz.fr / client-entreprise.allianz.fr)
+47625044035
+Éléments de contexte / preuve sociale cités
+47625061123
+Allianz : avis eKomi 4,9/5 — 85 663 avis (12 mois), 2 500 agences, 6 500 conseillers, promo MRP
+« jusqu'à 3 mois gratuits », MRP « dès 21,95 €/mois » (page pro Allianz lue le 11/12/2026).
+Matmut : 480 agences, ISO 9001 / label RSE Ociane, app Ma Matmut 4,5/5 (pages /pro lues le 11/12/2026).
+Alan : 1,1 M de membres, 6 pays, 41 000+ entreprises, 93 % fidélité, remboursements < 24 h à 90 % (accueil alan.com lu le 11/12/2026).
+Indépendant.io : newsletter « 10 000+ entrepreneurs », bannière de commission affiliée (pages lues le 11/12/2026).
+47625044410
+URLs testées en 404 — EXCLUES des cartographies (candidates écartées)
+47625042981
+URL testée
+Correction utilisée le cas échéant
+matmut.fr/pro/protection-tns/prevoyance/maintien-de-revenus
+→ …/prevoyance/maintien-revenus (200)
+matmut.fr/pro/assurance-activite/assurance-locaux-professionnels
+→ …/assurance-activite/locaux (200)
+matmut.fr/pro/assurance-activite/assurance-decennale
+→ …/assurance-activite/garantie-decennale (200)
+matmut.fr/pro/metiers/restaurateur
+→ …/metiers/restauration (200)
+matmut.fr/pro/protection-salaries/retraite-collective
+page inexistante : retraite collective Matmut NON retenue comme offre
+Pages non confirmées (ne sont pas dans les cartographies)
+47625042865
+Page
+Raison
+independant.io/multirisque-professionnelle/
+protection anti-robot persistante (challenge « Un instant… ») — non confirmée, non représentée
+allianz.fr/…/la-protection-de-mes-salaries.html (page racine de branche)
+403 robots — les pages enfants de la branche sont confirmées ; la branche est citée en texte, pas en URL vérifiée
+allianz.fr/…/assurer-la-retraite-de-mes-salaries.html
+403 robots et non confirmée autrement — NON utilisée (la carte retraite collective s'appuie sur /preparer-leur-retraite/epargne-salariale/ et les notices de contrats)
+alan.com : toute page IARD
+offre inexistante : fiche de constat produite à la place
+476250117409
+Enseignes & périmètres étudiés
+47625061039
+Alan — alan.com (assureur santé en ligne : mutuelle TNS, mutuelle & prévoyance collective ; pas d'IARD).
+Matmut Pro — matmut.fr/pro (mutuelle + assurances professionnelles + protection salariés).
+Indépendant.io — independant.io (comparateur/éditorial B2B affilié — pas un assureur).
+Allianz — allianz.fr, branche Professionnels & Entreprises (IARD, TNS « Ma protection », « La protection de mes salariés »).
+Rapport généré le 11/12/2026. Formats disponibles : HTML (ce fichier), PDF (rapport-benchmark.pdf), 12 cartographies SVG/HTML/PNG + PDF combiné de présentation. Fin du rapport.
+Rapport généré le 11/12/2026. Formats disponibles : HTML (ce fichier), PDF (rapport-benchmark.pdf), 12 cartographies SVG/HTML/PNG + PDF combiné de présentation. Fin du rapport.

@@ -1,0 +1,112 @@
+﻿ligne,niveau_1,niveau_2,niveau_3,niveau_4,url_proposee,fichier_cible_propose,type_page,priorite,indexation_proposee,statut
+2,Accueil,,,,/,index.html,Accueil,P1,indexable,proposé — à valider
+3,Assurances à comparer,,,,/assurances,assurances.html,Page rubrique,P1,indexable,proposé — à valider
+4,Assurances à comparer,Assurances de l’activité professionnelle,,,/assurances/activite-professionnelle,protection-activite.html,Page univers,P1,indexable,proposé — à valider
+5,Assurances à comparer,Assurances de l’activité professionnelle,Responsabilité civile professionnelle,,/assurances/rc-pro,responsabilite-civile-professionnelle.html,Page catégorie / LP de lead,P1,indexable après validation contenu,proposé — à valider
+6,Assurances à comparer,Assurances de l’activité professionnelle,Responsabilité civile professionnelle,RC exploitation,/assurances/rc-pro/rc-exploitation,rc-exploitation.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+7,Assurances à comparer,Assurances de l’activité professionnelle,Responsabilité civile professionnelle,RC des dirigeants,/assurances/rc-pro/rc-dirigeants,rc-dirigeants.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+8,Assurances à comparer,Assurances de l’activité professionnelle,Responsabilité civile professionnelle,Responsabilité civile médicale,/assurances/rc-pro/rc-medicale,rc-medicale.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+9,Assurances à comparer,Assurances de l’activité professionnelle,Multirisque professionnelle,,/assurances/multirisque-pro,assurance-multirisque-professionnelle.html,Page catégorie / LP de lead,P1,indexable après validation contenu,proposé — à valider
+10,Assurances à comparer,Assurances de l’activité professionnelle,Multirisque professionnelle,Perte d’exploitation,/assurances/multirisque-pro/perte-exploitation,perte-exploitation.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+11,Assurances à comparer,Assurances de l’activité professionnelle,Multirisque professionnelle,Matériel et marchandises,/assurances/multirisque-pro/materiel-marchandises,materiel-marchandises.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+12,Assurances à comparer,Assurances de l’activité professionnelle,Assurance des locaux professionnels,,/assurances/multirisque-pro/locaux-professionnels,locaux-biens-professionnels.html,Page catégorie / LP de lead,P1,indexable après validation contenu,proposé — à valider
+13,Assurances à comparer,Assurances de l’activité professionnelle,Assurance des locaux professionnels,Assurance local commercial,/assurances/multirisque-pro/locaux-professionnels/local-commercial,local-commercial.html,Page offre / LP de lead,P1,indexable après validation contenu,proposé — à valider
+14,Assurances à comparer,Assurances de l’activité professionnelle,Assurance des locaux professionnels,Assurance entrepôt,/assurances/multirisque-pro/locaux-professionnels/entrepot,entrepot.html,Page offre / LP de lead,P1,indexable après validation contenu,proposé — à valider
+15,Assurances à comparer,Assurances de l’activité professionnelle,Assurance des locaux professionnels,Assurance usine et locaux industriels,/assurances/multirisque-pro/locaux-professionnels/usine-locaux-industriels,usine-locaux-industriels.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+16,Assurances à comparer,Assurances de l’activité professionnelle,Assurance des locaux professionnels,Assurance bureaux,/assurances/multirisque-pro/locaux-professionnels/bureaux,bureaux.html,Page offre / LP de lead,P1,indexable après validation contenu,proposé — à valider
+17,Assurances à comparer,Assurances de l’activité professionnelle,Assurance des locaux professionnels,Assurance propriétaire non occupant (PNO professionnel),/assurances/multirisque-pro/locaux-professionnels/pno-professionnel,pno-professionnel.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+18,Assurances à comparer,Assurances de l’activité professionnelle,Assurance construction,,/assurances/construction,construction.html,Page catégorie / LP de lead,P1,indexable après validation contenu,proposé — à valider
+19,Assurances à comparer,Assurances de l’activité professionnelle,Assurance construction,Assurance décennale,/assurances/construction/decennale,decennale.html,Page offre / LP de lead,P1,indexable après validation contenu,proposé — à valider
+20,Assurances à comparer,Assurances de l’activité professionnelle,Assurance construction,Tous risques chantier,/assurances/construction/tous-risques-chantier,tous-risques-chantier.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+21,Assurances à comparer,Assurances de l’activité professionnelle,Assurance construction,Dommages-ouvrage,/assurances/construction/dommages-ouvrage,dommages-ouvrage.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+22,Assurances à comparer,Assurances de l’activité professionnelle,Assurance véhicules professionnels,,/assurances/vehicules-pro,vehicules-professionnels-flotte.html,Page catégorie / LP de lead,P1,indexable après validation contenu,proposé — à valider
+23,Assurances à comparer,Assurances de l’activité professionnelle,Assurance véhicules professionnels,Auto et utilitaire professionnel,/assurances/vehicules-pro/auto-utilitaire,auto-utilitaire.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+24,Assurances à comparer,Assurances de l’activité professionnelle,Assurance véhicules professionnels,Flotte automobile,/assurances/vehicules-pro/flotte-automobile,flotte-automobile.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+25,Assurances à comparer,Assurances de l’activité professionnelle,Assurance véhicules professionnels,Marchandises transportées,/assurances/vehicules-pro/marchandises-transportees,marchandises-transportees.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+26,Assurances à comparer,Assurances de l’activité professionnelle,Cyberassurance,,/assurances/cyber,cyber-risques-professionnels.html,Page catégorie / LP de lead,P1,indexable après validation contenu,proposé — à valider
+27,Assurances à comparer,Assurances de l’activité professionnelle,Protection juridique professionnelle,,/assurances/protection-juridique,protection-juridique.html,Page catégorie / LP de lead,P1,indexable après validation contenu,proposé — à valider
+28,Assurances à comparer,Protection sociale,,,/assurances/protection-sociale,protection-sociale.html,Page univers,P1,indexable,proposé — à valider
+29,Assurances à comparer,Protection sociale,Protection sociale individuelle (TNS),,/assurances/sante-prevoyance,protection-sociale-tns.html,Page catégorie / LP de lead,P1,indexable,proposé — à valider
+30,Assurances à comparer,Protection sociale,Protection sociale individuelle (TNS),Loi Madelin – protection sociale des TNS,/assurances/sante-prevoyance/loi-madelin,loi-madelin.html,Guide,P1,à arbitrer (LP SEA / conversion),proposé — à valider
+31,Assurances à comparer,Protection sociale,Protection sociale individuelle (TNS),Santé des indépendants,/assurances/sante-prevoyance/sante-independants,complementaire-sante-dirigeant.html,Page offre / LP de lead,P2,indexable,proposé — à valider
+32,Assurances à comparer,Protection sociale,Protection sociale individuelle (TNS),Prévoyance des indépendants,/assurances/sante-prevoyance/prevoyance-independants,maintien-revenus-independant.html,Page offre / LP de lead,P2,indexable,proposé — à valider
+33,Assurances à comparer,Protection sociale,Protection sociale individuelle (TNS),Prévoyance du dirigeant,/assurances/sante-prevoyance/prevoyance-dirigeant,prevoyance-dirigeant.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+34,Assurances à comparer,Protection sociale,Protection sociale collective,,/assurances/sante-prevoyance/protection-sociale-collective,assurance-salaries.html,Page catégorie / LP de lead,P1,à arbitrer (LP SEA / conversion),proposé — à valider
+35,Assurances à comparer,Protection sociale,Protection sociale collective,Mutuelle collective,/assurances/sante-prevoyance/mutuelle-collective,complementaire-sante-collective.html,Page offre / LP de lead,P1,indexable,proposé — à valider
+36,Assurances à comparer,Protection sociale,Protection sociale collective,Prévoyance collective,/assurances/sante-prevoyance/prevoyance-collective,prevoyance-collective.html,Page offre / LP de lead,P2,indexable,proposé — à valider
+37,Assurances à comparer,"Épargne, retraite et patrimoine",,,/assurances/epargne-retraite,epargne-retraite.html,Page univers,P1,indexable,proposé — à valider
+38,Assurances à comparer,"Épargne, retraite et patrimoine",Retraite du dirigeant,,/assurances/epargne-retraite/retraite-dirigeant,retraite-dirigeant.html,Guide,P2,indexable,proposé — à valider
+39,Assurances à comparer,"Épargne, retraite et patrimoine",Retraite individuelle (PERin),,/assurances/epargne-retraite/per-individuel,per-individuel.html,Page offre / LP de lead,P1,indexable après validation contenu,proposé — à valider
+40,Assurances à comparer,"Épargne, retraite et patrimoine",Gestion de patrimoine des dirigeants,,/assurances/epargne-retraite/gestion-patrimoine-dirigeants,gestion-patrimoine-dirigeants.html,Page offre / mise en relation,P1,indexable après validation contenu,proposé — à valider
+41,Assurances à comparer,"Épargne, retraite et patrimoine",Épargne salariale,,/assurances/epargne-retraite/epargne-salariale,epargne-salariale.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+42,Assurances à comparer,"Épargne, retraite et patrimoine",Retraite collective,,/assurances/epargne-retraite/retraite-collective,retraite-collective.html,Page offre / LP de lead,P2,indexable après validation contenu,proposé — à valider
+43,Votre métier,,,,/metiers,assurance-professionnels.html,Page rubrique,P1,indexable,proposé — à valider
+44,Votre métier,Bâtiment et travaux publics,,,/metiers/btp,btp.html,Page secteur,P1,indexable après validation contenu,proposé — à valider
+45,Votre métier,Bâtiment et travaux publics,Plombier-chauffagiste,,/metiers/btp/plombier,plombier.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+46,Votre métier,Bâtiment et travaux publics,Électricien,,/metiers/btp/electricien,electricien.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+47,Votre métier,Bâtiment et travaux publics,Maçon,,/metiers/btp/macon,macon.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+48,Votre métier,Bâtiment et travaux publics,Peintre,,/metiers/btp/peintre,peintre.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+49,Votre métier,Commerce de proximité,,,/metiers/commerces,commerces.html,Page secteur,P1,indexable après validation contenu,proposé — à valider
+50,Votre métier,Commerce de proximité,Boulangerie-pâtisserie,,/metiers/commerces/boulangerie,boulangerie.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+51,Votre métier,Commerce de proximité,Commerce alimentaire,,/metiers/commerces/commerce-alimentaire,commerce-alimentaire.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+52,Votre métier,Commerce de gros et distribution B2B,,,/metiers/commerce-de-gros,commerce-de-gros.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+53,Votre métier,Hôtellerie et restauration,,,/metiers/hotellerie-restauration,hotellerie-restauration.html,Page secteur,P1,indexable après validation contenu,proposé — à valider
+54,Votre métier,Hôtellerie et restauration,Restaurant,,/metiers/hotellerie-restauration/restaurant,restaurant.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+55,Votre métier,Hôtellerie et restauration,Hôtel,,/metiers/hotellerie-restauration/hotel,hotel.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+56,Votre métier,Artisanat,,,/metiers/artisanat,assurance-artisan-independant.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+57,Votre métier,Artisanat,Coiffure et esthétique,,/metiers/artisanat/coiffure-esthetique,coiffure-esthetique.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+58,Votre métier,Industrie,,,/metiers/industrie,industrie.html,Page secteur,P1,indexable après validation contenu,proposé — à valider
+59,Votre métier,"Services, conseil et numérique",,,/metiers/services-conseil,services-conseil.html,Page secteur,P1,indexable après validation contenu,proposé — à valider
+60,Votre métier,"Services, conseil et numérique",Consultant,,/metiers/services-conseil/consultant,consultant.html,Page métier,P1,à arbitrer (LP SEA / conversion),proposé — à valider
+61,Votre métier,"Services, conseil et numérique",Freelance informatique,,/metiers/services-conseil/freelance-informatique,freelance-informatique.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+62,Votre métier,"Services, conseil et numérique",Agence de communication,,/metiers/services-conseil/agence-communication,agence-communication.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+63,Votre métier,Santé et professions libérales,,,/metiers/sante-professions-liberales,assurance-profession-liberale.html,Page secteur,P1,indexable après validation contenu,proposé — à valider
+64,Votre métier,Santé et professions libérales,Professionnels de santé,,/metiers/sante-professions-liberales/professionnels-sante,assurance-infirmier-liberal.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+65,Votre métier,Santé et professions libérales,Professions du droit et du chiffre,,/metiers/sante-professions-liberales/droit-chiffre,assurance-notaire-liberal.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+66,Votre métier,Immobilier,,,/metiers/immobilier,immobilier.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+67,Votre métier,Immobilier,Syndics et gestionnaires immobiliers,,/metiers/immobilier/syndics-gestionnaires,syndics-gestionnaires.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+68,Votre métier,Transport et logistique,,,/metiers/transport-logistique,transport-logistique.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+69,Votre métier,Transport et logistique,Taxi et VTC,,/metiers/transport-logistique/taxi-vtc,taxi-vtc.html,Page métier,P2,indexable après validation contenu,proposé — à valider
+70,Votre métier,Associations,,,/metiers/associations,assurance-associations.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+71,Votre métier,Agriculture,,,/metiers/agriculture,agriculture.html,Page secteur,P1,à arbitrer (LP SEA / conversion),proposé — à valider
+72,Votre métier,Garages et professionnels de l’automobile,,,/metiers/garages-automobile,garages-automobile.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+73,Votre métier,E-commerce,,,/metiers/e-commerce,e-commerce.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+74,Votre métier,Franchisés,,,/metiers/franchises,assurance-franchises.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+75,Votre métier,Entreprises de nettoyage,,,/metiers/nettoyage,nettoyage.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+76,Votre métier,Entreprises de sécurité,,,/metiers/securite,securite.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+77,Votre métier,Organismes de formation,,,/metiers/formation,formation.html,Page secteur,P2,indexable après validation contenu,proposé — à valider
+78,Votre entreprise,,,,/entreprises,assurance-entreprise.html,Page rubrique,P1,indexable,proposé — à valider
+79,Votre entreprise,Micro-entrepreneurs et freelances,,,/entreprises/micro-entrepreneurs,micro-entrepreneurs.html,Page profil,P1,indexable après validation contenu,proposé — à valider
+80,Votre entreprise,Créateurs d’entreprise,,,/entreprises/creation-entreprise,creation-entreprise.html,Page profil,P1,indexable après validation contenu,proposé — à valider
+81,Votre entreprise,TPE et PME,,,/entreprises/tpe-pme,tpe-pme.html,Page profil,P1,indexable après validation contenu,proposé — à valider
+82,Votre entreprise,ETI et grandes entreprises,,,/entreprises/eti-grandes-entreprises,eti-grandes-entreprises.html,Page profil,P2,indexable après validation contenu,proposé — à valider
+83,Votre besoin,,,,/besoins,besoins.html,Page rubrique,P1,indexable,proposé — à valider
+84,Votre besoin,Changer d’assurance professionnelle,,,/besoins/changer-assurance-professionnelle,changer-assurance-professionnelle.html,Page intention / LP de lead,P1,indexable après validation contenu,proposé — à valider
+85,Votre besoin,Renouveler mon assurance professionnelle,,,/besoins/renouvellement-assurance-professionnelle,renouvellement-assurance-professionnelle.html,Page intention / LP de lead,P1,indexable après validation contenu,proposé — à valider
+86,Votre besoin,Assurance professionnelle après résiliation,,,/besoins/assurance-apres-resiliation,assurance-apres-resiliation.html,Page intention / LP de lead,P2,indexable après validation contenu,proposé — à valider
+87,Votre besoin,Assurer plusieurs établissements,,,/besoins/assurance-multi-etablissements,assurance-multi-etablissements.html,Page intention / LP de lead,P2,indexable après validation contenu,proposé — à valider
+88,Conseils et ressources,,,,/conseils,comparatifs.html,Page rubrique,P1,indexable,proposé — à valider
+89,Conseils et ressources,Assurances obligatoires,,,/conseils/assurances-obligatoires,assurances-obligatoires.html,Guide,P1,indexable,proposé — à valider
+90,Conseils et ressources,Combien coûte une assurance pro ?,,,/conseils/prix-assurance-pro,prix-assurance-pro.html,Guide,P1,indexable,proposé — à valider
+91,Conseils et ressources,RC pro ou multirisque ?,,,/conseils/rc-pro-ou-multirisque,rc-pro-ou-multirisque.html,Guide,P1,indexable,proposé — à valider
+92,Conseils et ressources,Prévention des risques,,,/conseils/prevention-risques,prevention-risques.html,Guide,P2,indexable,proposé — à valider
+93,Conseils et ressources,FAQ assurance professionnelle,,,/conseils/faq,faq.html,Guide,P1,indexable,proposé — à valider
+94,Conseils et ressources,Glossaire,,,/conseils/glossaire,glossaire.html,Guide,P2,indexable,proposé — à valider
+95,Devis et mise en relation,,,,/contact,contact.html,Page rubrique,P1,indexable,proposé — à valider
+96,Devis et mise en relation,Demander des devis,,,/contact/devis,devis.html,Conversion,P1,à arbitrer (LP SEA / conversion),proposé — à valider
+97,Devis et mise en relation,Être rappelé,,,/contact/rappel,rappel.html,Conversion,P1,à arbitrer (LP SEA / conversion),proposé — à valider
+98,Devis et mise en relation,Diagnostic des besoins en assurance,,,/contact/diagnostic-assurances,diagnostic-assurances.html,Conversion,P1,à arbitrer (LP SEA / conversion),proposé — à valider
+99,Aide et contact,,,,/assistance,assistance.html,Page rubrique,P2,indexable,proposé — à valider
+100,Aide et contact,Suivre ma demande,,,/assistance/suivi-demande,suivi-demande.html,Service,P2,indexable,proposé — à valider
+101,Aide et contact,À qui déclarer un sinistre ?,,,/assistance/qui-contacter-sinistre,qui-contacter-sinistre.html,Guide,P2,indexable,proposé — à valider
+102,Aide et contact,Où obtenir mes attestations et contrats ?,,,/assistance/attestations-contrats,attestations-contrats.html,Guide,P2,indexable,proposé — à valider
+103,Aide et contact,Nous contacter,,,/assistance/nous-contacter,nous-contacter.html,Service,P1,indexable,proposé — à valider
+104,À propos et informations légales,,,,/informations,informations.html,Page rubrique,P1,indexable,proposé — à valider
+105,À propos et informations légales,Qui sommes-nous ?,,,/informations/qui-sommes-nous,qui-sommes-nous.html,Information,P1,indexable,proposé — à valider
+106,À propos et informations légales,Comment fonctionne Comparateur Pro ?,,,/informations/fonctionnement,fonctionnement.html,Information,P1,indexable,proposé — à valider
+107,À propos et informations légales,Partenaires et transparence,,,/informations/partenaires-transparence,partenaires-transparence.html,Information,P1,indexable,proposé — à valider
+108,À propos et informations légales,Mentions légales,,,/informations/mentions-legales,mentions-legales.html,Information,P1,indexable,proposé — à valider
+109,À propos et informations légales,Politique de confidentialité,,,/informations/confidentialite,confidentialite.html,Information,P1,indexable,proposé — à valider
+110,À propos et informations légales,Gestion des cookies,,,/informations/cookies,cookies.html,Information,P1,indexable,proposé — à valider
+111,À propos et informations légales,Réclamations et médiation,,,/informations/reclamations,reclamations.html,Information,P1,indexable,proposé — à valider
+112,À propos et informations légales,Accessibilité,,,/informations/accessibilite,accessibilite.html,Information,P2,indexable,proposé — à valider
