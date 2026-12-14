@@ -50,3 +50,7 @@ D1 paramètres de tracking avant consentement (tranché) • D2 mode de collecte
 - 13 pages existantes fines (189–224 mots) enrichies par `tools/enrich_p2_pages.py` (marqueur `data-enrichi="v2"`, idempotent) : contenu général uniquement, aucune garantie, aucun tarif ni partenaire affirmé.
 - Revue éditoriale automatique : `tools/review_content.py` → rapport `07_QA/03_REVUE_EDITORIALE_AUTO.md` (0 page indexable < 300 mots, 0 description > 180 caractères, 3 occurrences de « gratuit » à relire, 21 paragraphes transverses partagés).
 - Manifeste de fichiers régénéré : 158 fichiers (ajout `Manrope.woff2`).
+
+## Analyse CSS et spécification GTM (14/12/2026)
+- `tools/analyze_css_coverage.py` → `03_DESIGN/02_ANALYSE_COUVERTURE_LAYOUT_CSS.md` + candidat non branché `03_DESIGN/proposition_layout-lite.css` (118,8 Ko contre 1,14 Mo, gzip 17,4 Ko contre 137,3 Ko ; 589 règles conservées sur 9 402 ; gain potentiel 89,6 %). Bascule de `index.html` non faite : comparaison visuelle navigateur requise (aucun navigateur dans cet environnement).
+- `06_TRACKING_CRM/02_SPECIFICATION_GTM_GA4.md` : variables, déclencheurs, balises GA4, mapping D11 et recette G1–G11 pour `GTM-53SH7D7F` (création dans GTM par un humain ; identifiant GA4 à fournir).

@@ -92,6 +92,9 @@ Règles : jamais de nom, e-mail, téléphone, entreprise dans les événements a
 - Transmission : CRM (`nocors` — succès non confirmable) et Google Sheets (CORS, `{status:"ok"}`) en `Promise.any`, donc le succès exige au moins une réponse confirmée ; aucun événement `formulaire_lead` sans confirmation.
 - Aucun nom, e-mail, téléphone ou entreprise dans les événements analytics (vérifié dans le code).
 
+### Spécification opérationnelle GTM / GA4
+- `06_TRACKING_CRM/02_SPECIFICATION_GTM_GA4.md` (14/12/2026) : variables, déclencheurs, balises GA4, mapping vers la convention cible (D11), dimensions personnalisées et recette GTM G1–G11. Rien n'est créé dans GTM par le dépôt : la configuration se fait dans `GTM-53SH7D7F` par un humain, l'identifiant GA4 (`G-…`) reste à fournir.
+
 ### Points ouverts
 - **D6** : contrat d’API CRM (schéma, codes de réponse, mode CORS) — le mode `nocors` ne permet pas de confirmer la livraison ; à documenter.
 - **D11** : validation de la convention d’événements cible (les noms existants sont conservés ; les alias `form_start`/`form_submit_attempt`/`form_submit_success`/`click_cta` ne sont pas émis en double pour ne pas casser les tableaux de bord GTM).

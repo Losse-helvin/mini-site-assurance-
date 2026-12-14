@@ -55,7 +55,7 @@ Incohérence mineure à harmoniser : deux jaunes (`#ffda25` et `#ffd735`), deux 
 | Termes à risque (« garanti », « 100 % ») | Recherche automatique sur les 127 pages | Une seule occurrence « 100 % » dans `complementaire-sante-dirigeant.html` (page existante) et le mot « garanti » provient des formulations prudentes « aucune proposition n'est garantie ». Aucune promesse de tarif ou de garantie | Relire l'occurrence « 100 % » dans `complementaire-sante-dirigeant.html` |
 
 ## 4. Recommandations de performance (non bloquantes, à décider)
-- `assets/layout.css` : mesurer la couverture CSS réelle de `index.html` en navigateur ; extraire uniquement les règles utilisées dans `assets/layout-lite.css` et basculer `index.html` dessus après comparaison visuelle. Gain potentiel ~1 Mo et suppression d'une dépendance héritée.
+- `assets/layout.css` : **analyse de couverture faite le 14/12/2026** (`tools/analyze_css_coverage.py` → rapport `03_DESIGN/02_ANALYSE_COUVERTURE_LAYOUT_CSS.md`, candidat `03_DESIGN/proposition_layout-lite.css` : 118 837 octets, gzip 17,4 Ko, 589 règles sur 9 402, 8 `@keyframes` conservés). **Bascule non faite** : elle exige une comparaison visuelle en navigateur (desktop/tablette/mobile) avant remplacement de `layout.css` dans `index.html`.
 - Police locale Manrope : **fait le 14/12/2026** — `Manrope.woff2` 53 840 octets (32,7 % du TTF), `@font-face` avec WOFF2 prioritaire + repli TTF, `<link rel="preload">` sur les 127 pages ; TTF conservé en repli.
 - Les 5 JPG non référencés peuvent être retirés du dossier servi après validation (ou déplacés dans `00_BACKUP/`).
 - Les 43 styles en ligne de `index.html` (héritage d'archive) : à migrer progressivement vers `pages.css`, sans changer le rendu.
