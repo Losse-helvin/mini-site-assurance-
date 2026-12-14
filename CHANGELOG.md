@@ -102,6 +102,21 @@
 - `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement (avec les nouveaux contrôles).
 - `node --check site-assurances_02/script.js site-assurances_02/sms-verification.js` : OK.
 
+## 2026-12-14 — Analyse de couverture CSS et spécification GTM/GA4
+
+### Ajouté
+- `tools/analyze_css_coverage.py` : analyse de `assets/layout.css` (1,14 Mo) par rapport aux classes/ids utilisés par `index.html` et `script.js` ; produit un rapport et un candidat CSS non branché.
+- `03_DESIGN/02_ANALYSE_COUVERTURE_LAYOUT_CSS.md` : rapport (9 402 règles feuilles, 589 retenues, 342 classes utilisées ; 1 142 689 → 118 837 octets, gain potentiel 89,6 % ; 8 `@keyframes` conservés) et conditions de bascule (comparaison visuelle obligatoire).
+- `03_DESIGN/proposition_layout-lite.css` : candidat non servi, à valider en navigateur avant toute bascule. **`layout.css` et `index.html` restent inchangés.**
+- `06_TRACKING_CRM/02_SPECIFICATION_GTM_GA4.md` : spécification opérationnelle du conteneur `GTM-53SH7D7F` (variables, déclencheurs, balises GA4, mapping vers la convention D11, dimensions personnalisées, recette G1–G11, liste des validations humaines dont l'identifiant GA4).
+
+### Modifié
+- `06_TRACKING_CRM/01_PLAN_MARQUAGE.md` § 6 (renvoi à la spécification GTM), `03_DESIGN/01_DIRECTION_ARTISTIQUE_ETAT.md` (recommandation `layout.css` mise à jour), `PROJECT_STATUS.md`.
+
+### Tests
+- `python3 tools/analyze_css_coverage.py` : candidat généré ; accolades équilibrées (745/745), 0 erreur de parse, 8 `@keyframes` présents.
+- `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement (aucune modification de `site-assurances_02/`).
+
 ## 2026-12-14 — Lot non bloquant : police WOFF2, 13 pages enrichies, revue éditoriale automatique
 
 ### Ajouté
