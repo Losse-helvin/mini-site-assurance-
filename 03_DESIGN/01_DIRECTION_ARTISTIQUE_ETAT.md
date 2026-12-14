@@ -41,3 +41,21 @@ Incohérence mineure à harmoniser : deux jaunes (`#ffda25` et `#ffd735`), deux 
 - Wireframes et maquettes haute fidélité à produire après validation de l’architecture (Phase 3) ; captures desktop/mobile après intégration (Phase 5/9).
 - Accessibilité : contraste ≥ 4,5:1, focus visible, lien d’évitement sur toutes les pages, labels explicites.
 - Performance : extraire de `layout.css` les règles réellement utilisées par `index.html` (analyse de couverture à faire en navigateur) avant toute suppression — décision réversible à valider.
+
+## 3. Corrections appliquées au 14/12/2026 (site isolé, non publié)
+
+| Point | Avant | Après | Reste à faire |
+|---|---|---|---|
+| Dimensions d'image (CLS) | 0/394 images avec `width`/`height` | 394/394 images avec dimensions déclarées (déduites des fichiers réels : 1600×800, 1200×800, 1200×579, 1200×658, 1600×801, 600×600, logo 632×158) | — |
+| Attributs HTML invalides sur `index.html` | 14 balises `<img …/> width=…>` mal formées (attributs hors balise) | 14 balises corrigées en `<img … width=… height=…>` valides | — |
+| Chargement différé | 13 images `loading="lazy"` sur 394 | 13 images conservées ; les autres images sont soit le logo (en-tête/pied), soit l'image de hero (`fetchpriority="high"`), soit l'accueil (teasers gérés par `layout.css`/archive) | Aucun autre gain sans refonte de l'accueil |
+| `assets/layout.css` | 1,14 Mo, 10 943 lignes (archive CSS + commentaire Wayback en fin de fichier) | Tentative d'allègement testée puis **annulée** : le fichier contient du CSS imbriqué (syntaxe moderne) et des calculs `calc()` sensibles aux espaces ; un reformatage risquait de casser l'accueil. Fichier laissé strictement inchangé | Extraction des règles utiles à faire en navigateur avec mesure de couverture CSS (outil type Coverage DevTools), ou remplacement de l'accueil par un gabarit léger |
+| Images JPG non référencées | 5 JPG (895 Ko : business, commercant, droit, hero, sante) | **Conservés** (référencés dans l'archive de sauvegarde ; aucune page ne les charge, donc aucun impact performance) | À supprimer uniquement après validation humaine (règle « ne rien supprimer sans validation ») |
+| Doublons de paragraphes | 11 paragraphes présents sur plus de 2 pages | Constat : ce sont des mentions transverses intentionnelles (note de hero, disclaimer, invitation à préparer son dossier) | Aucune action requise ; elles ne créent pas de duplication de contenu principal |
+| Termes à risque (« garanti », « 100 % ») | Recherche automatique sur les 127 pages | Une seule occurrence « 100 % » dans `complementaire-sante-dirigeant.html` (page existante) et le mot « garanti » provient des formulations prudentes « aucune proposition n'est garantie ». Aucune promesse de tarif ou de garantie | Relire l'occurrence « 100 % » dans `complementaire-sante-dirigeant.html` |
+
+## 4. Recommandations de performance (non bloquantes, à décider)
+- `assets/layout.css` : mesurer la couverture CSS réelle de `index.html` en navigateur ; extraire uniquement les règles utilisées dans `assets/layout-lite.css` et basculer `index.html` dessus après comparaison visuelle. Gain potentiel ~1 Mo et suppression d'une dépendance héritée.
+- Police locale Manrope TTF (165 Ko) : générer un WOFF2 (~70-90 Ko) et ajouter `preload` du fichier de police sur les pages de contenu.
+- Les 5 JPG non référencés peuvent être retirés du dossier servi après validation (ou déplacés dans `00_BACKUP/`).
+- Les 43 styles en ligne de `index.html` (héritage d'archive) : à migrer progressivement vers `pages.css`, sans changer le rendu.

@@ -101,3 +101,30 @@
 ### Tests
 - `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement (avec les nouveaux contrôles).
 - `node --check site-assurances_02/script.js site-assurances_02/sms-verification.js` : OK.
+
+## 2026-12-14 — Non bloqués : scripts de recette, corrections HTML/accessibilité, revue éditoriale automatique
+
+### Ajouté
+- `07_QA/02_SCRIPTS_RECETTE.md` : scripts de recette préproduction (blocs A–H, jeu de données fictif, grille de résultats, conditions go/no-go).
+- `03_DESIGN/01_DIRECTION_ARTISTIQUE_ETAT.md` § 3–4 : tableau des corrections appliquées et recommandations de performance.
+
+### Modifié
+- `site-assurances_02/index.html` : 14 balises `<img …/> width=… height=…>` mal formées (attributs hors balise) corrigées en balises valides, sans changement de rendu.
+- `03_DESIGN/01_DIRECTION_ARTISTIQUE_ETAT.md` mis à jour (dimensions d'image 394/394, constat `layout.css`, JPG non référencés conservés, revue des termes à risque).
+- `07_QA/01_PLAN_TESTS.md` § 8 : renvoi aux scripts de recette.
+
+### Constats de la revue éditoriale automatique
+- Aucune allégation commerciale interdite détectée (pas de « jusqu'à 35 % », « meilleur prix ») ; le mot « garanti » n'apparaît que dans les mentions négatives « aucune proposition n'est garantie ».
+- Une seule occurrence « 100 % » dans `complementaire-sante-dirigeant.html` (page existante antérieure) — à relire.
+- 11 paragraphes répétés sur plusieurs pages : uniquement des mentions transverses intentionnelles (note de hero, disclaimer, invitation à préparer son dossier).
+
+### Testé puis annulé (prudence)
+- Allègement/reformatage de `assets/layout.css` (1,14 Mo) : abandonné, le fichier utilise du CSS imbriqué et des `calc()` sensibles aux espaces ; fichier laissé strictement inchangé (`git checkout`).
+
+- `99_ANNEXES/SMOKE_TEST_PREPROD/smoke.sh`, `check_jsonld.py`, `README.md` : smoke tests préproduction en lecture seule (sitemap 124 URL, robots, 12 pages clés, noindex, en-têtes, assets, absence de secrets, absence de endpoints locaux). Testés en local sur serveur HTTP temporaire : 0 échec bloquant, 3 avertissements attendus (en-têtes serveur de développement).
+- `tools/build_sitemap_state.py` : rôle des `.txt` corrigé (`OFL.txt` n'est plus classé « robots.txt »).
+
+### Tests
+- `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement.
+- `node --check site-assurances_02/script.js site-assurances_02/sms-verification.js` : OK.
+- `bash -n 99_ANNEXES/SMOKE_TEST_PREPROD/smoke.sh` : OK ; exécution locale (serveur HTTP statique temporaire) : 0 échec bloquant.

@@ -67,8 +67,10 @@ def main():
             role = {
                 ".html": "page HTML", ".css": "feuille de style", ".js": "script",
                 ".webp": "image WebP", ".jpg": "image JPG", ".png": "image PNG",
-                ".xml": "sitemap", ".txt": "robots.txt",
+                ".xml": "sitemap", ".txt": "texte",
             }.get(ext, "autre")
+            if fn == "robots.txt":
+                role = "robots.txt"
             manifest.append({"chemin": rel, "role": role, "octets": os.path.getsize(p)})
     man_csv = os.path.join(ROOT, "08_DEPLOYMENT", "02_MANIFESTE_FICHIERS.csv")
     with open(man_csv, "w", encoding="utf-8-sig", newline="") as fh:

@@ -57,3 +57,8 @@ Autonomie sans Webflow • code maintenable • 111 pages inventoriées avec sta
 | T10 | QA visuelle desktop/mobile (menus mega-menu, hero avec formulaire, pages légales) | À réaliser dans un navigateur | **En attente** |
 | T11 | LP SEA fournies : disponibilité et formulaires | Lecture des pages publiques le 14/12/2026 (`01_AUDIT/06_RAPPORT_VERIFICATION_LP_SEA.md`) | OK côté public ; backend/CRM **à valider** |
 | T12 | Soumissions de formulaires : aucun envoi réel effectué | — | Conforme à la consigne |
+
+## 8. Contacts des scripts de recette
+
+- `07_QA/02_SCRIPTS_RECETTE.md` : scripts pas à pas en préproduction (blocs A à H : structure/navigation, formulaire, pages sans formulaire, paramètres D1, consentement, SEO technique, assets, rollback), jeu de données fictif et conditions go/no-go.
+- Statut : **rédigés, prêts à exécuter** dès que l'URL de préproduction (D10) et un endpoint de test (D6) seront disponibles.
