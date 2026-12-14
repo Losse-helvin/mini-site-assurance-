@@ -64,7 +64,7 @@ def main():
             if href.startswith(("http://", "https://", "mailto:", "tel:", "#")):
                 continue
             target = href.split("#")[0].split("?")[0]
-            if not target or target.endswith(".css"):
+            if not target or target.endswith((".css", ".woff2", ".woff", ".ttf", ".png", ".jpg", ".webp", ".svg", ".ico")):
                 continue
             if target not in targets:
                 errors.append(f"{file}: lien interne cassé → {href}")

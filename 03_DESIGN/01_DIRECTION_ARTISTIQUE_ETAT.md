@@ -56,6 +56,6 @@ Incohérence mineure à harmoniser : deux jaunes (`#ffda25` et `#ffd735`), deux 
 
 ## 4. Recommandations de performance (non bloquantes, à décider)
 - `assets/layout.css` : mesurer la couverture CSS réelle de `index.html` en navigateur ; extraire uniquement les règles utilisées dans `assets/layout-lite.css` et basculer `index.html` dessus après comparaison visuelle. Gain potentiel ~1 Mo et suppression d'une dépendance héritée.
-- Police locale Manrope TTF (165 Ko) : générer un WOFF2 (~70-90 Ko) et ajouter `preload` du fichier de police sur les pages de contenu.
+- Police locale Manrope : **fait le 14/12/2026** — `Manrope.woff2` 53 840 octets (32,7 % du TTF), `@font-face` avec WOFF2 prioritaire + repli TTF, `<link rel="preload">` sur les 127 pages ; TTF conservé en repli.
 - Les 5 JPG non référencés peuvent être retirés du dossier servi après validation (ou déplacés dans `00_BACKUP/`).
 - Les 43 styles en ligne de `index.html` (héritage d'archive) : à migrer progressivement vers `pages.css`, sans changer le rendu.

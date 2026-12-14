@@ -102,6 +102,32 @@
 - `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement (avec les nouveaux contrôles).
 - `node --check site-assurances_02/script.js site-assurances_02/sms-verification.js` : OK.
 
+## 2026-12-14 — Lot non bloquant : police WOFF2, 13 pages enrichies, revue éditoriale automatique
+
+### Ajouté
+- `tools/build_font_woff2.py` + `site-assurances_02/assets/fonts/Manrope.woff2` (53 840 octets, 32,7 % du TTF source, même famille et mêmes glyphes ; TTF conservé en repli).
+- `tools/review_content.py` + rapport `07_QA/03_REVUE_EDITORIALE_AUTO.md` : revue éditoriale automatique des 127 pages (allégations, textes de remplissage, longueurs, doublons de paragraphes, typographie, champs « À VALIDER »). Aucune correction automatique de contenu.
+- `tools/enrich_p2_pages.py` : enrichissement idempotent (`data-enrichi="v2"`) de 13 pages existantes fines (189–224 mots) — contenu général, sans garantie, tarif ni partenaire affirmé.
+
+### Modifié
+- `site-assurances_02/style.css` : `@font-face` avec `Manrope.woff2` prioritaire et repli `Manrope.ttf`.
+- 127 pages HTML : `<link rel="preload" href="assets/fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin>` ajouté avant la feuille de style (dont `index.html`).
+- `tools/site_common.py` (preload dans `head()`), `tools/generate_pages.py` (contrôle des liens internes : fichiers d'assets ignorés comme `.css`), `tools/build_sitemap_state.py` (rôle `police WOFF2`).
+- 13 pages enrichies : assurance-credit-export, assurance-credit-impayes, cautions-garanties-professionnelles, fraude-cyberfraude-entreprise, sante-prevoyance-outre-mer, assurance-outre-mer-territoires, protection-activite-outre-mer, protection-personnes-collective, responsabilite-dirigeant, risques-climatiques-outre-mer, responsabilite-environnementale, assurance-acteurs-sport, assurance-startups → 683 à 767 mots visibles.
+- `08_DEPLOYMENT/02_MANIFESTE_FICHIERS.csv` régénéré (158 fichiers), `PROJECT_STATUS.md`, `03_DESIGN/01_DIRECTION_ARTISTIQUE_ETAT.md`.
+
+### Constats de la revue éditoriale automatique
+- 0 page indexable de moins de 300 mots visibles (14 avant enrichissement).
+- 0 description > 180 caractères ; 3 occurrences de « gratuit » à relire (devis.html, faq.html, rappel.html) ; 21 paragraphes transverses partagés (mentions légales de service, disclaimers) ; champs « À VALIDER » : mentions-legales.html (5), partenaires-transparence.html (3), reclamations.html (1).
+- « à compléter » et « null » relevés au premier passage étaient des faux positifs (formulation « couverture sociale à compléter », terme juridique « nullité »).
+
+### Tests
+- `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement.
+- `python3 tools/generate_pages.py --check` : 84 pages générées, 43 conservées, 0 erreur.
+- `python3 tools/review_content.py` : rapport généré (0 page < 300 mots).
+- `node --check site-assurances_02/script.js` et `sms-verification.js` : OK.
+- `Manrope.woff2` relu par fontTools après écriture (flavor woff2, familles/glyphes identiques au TTF source).
+
 ## 2026-12-14 — Non bloqués : scripts de recette, corrections HTML/accessibilité, revue éditoriale automatique
 
 ### Ajouté
