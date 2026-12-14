@@ -54,3 +54,8 @@ D1 paramètres de tracking avant consentement (tranché) • D2 mode de collecte
 ## Analyse CSS et spécification GTM (14/12/2026)
 - `tools/analyze_css_coverage.py` → `03_DESIGN/02_ANALYSE_COUVERTURE_LAYOUT_CSS.md` + candidat non branché `03_DESIGN/proposition_layout-lite.css` (118,8 Ko contre 1,14 Mo, gzip 17,4 Ko contre 137,3 Ko ; 589 règles conservées sur 9 402 ; gain potentiel 89,6 %). Bascule de `index.html` non faite : comparaison visuelle navigateur requise (aucun navigateur dans cet environnement).
 - `06_TRACKING_CRM/02_SPECIFICATION_GTM_GA4.md` : variables, déclencheurs, balises GA4, mapping D11 et recette G1–G11 pour `GTM-53SH7D7F` (création dans GTM par un humain ; identifiant GA4 à fournir).
+
+## Contrôles qualité complémentaires (14/12/2026)
+- `tools/check_similarity.py` → `07_QA/04_CONTROLE_SIMILARITE.md` : aucune paire de pages au-dessus du seuil bloquant 0,50 (indice max 0,30 entre electricien.html et plombier.html ; 228 paires ≥ 0,20 sur le socle de mentions transverses).
+- `tools/audit_accessibilite.py` → `07_QA/05_AUDIT_ACCESSIBILITE_STATIQUE.md` : 28 contrôles statiques sur 127 pages ; seules occurrences : 63 `<title>` de plus de 65 caractères (indicatif SEO, non bloquant). Points hors portée statique (contrastes, focus réel, lecteurs d'écran) → T10 en navigateur.
+- `08_DEPLOYMENT/01_GUIDE_DEPLOIEMENT_ROLLBACK.md` § 7 bis : calendrier de contrôles récurrents (avant mise en ligne, après modification de contenu, trimestriel, semestriel, continu).

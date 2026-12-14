@@ -43,7 +43,7 @@ Délai cible de rollback : < 15 minutes (copie statique).
 
 ## 6 bis. État prêt-à-déployer au 14/12/2026
 - Dossier `site-assurances_02/` : 127 pages HTML (111 du classeur + 16 hors matrice), 4 feuilles CSS, 2 scripts JS, 15 images WebP + 5 JPG, logo PNG, `sitemap.xml` (124 URL), `robots.txt`.
-- Manifeste complet des fichiers : `08_DEPLOYMENT/02_MANIFESTE_FICHIERS.csv` (157 fichiers, tailles).
+- Manifeste complet des fichiers : `08_DEPLOYMENT/02_MANIFESTE_FICHIERS.csv` (158 fichiers, tailles ; ajout de `assets/fonts/Manrope.woff2` le 14/12/2026).
 - État d’indexation des 127 pages : `02_ARCHITECTURE/04B_SITEMAP_CIBLE_ETAT_MISE_EN_OEUVRE.csv` (124 indexables, 3 conversion en `noindex, follow` : `devis.html`, `rappel.html`, `diagnostic-assurances.html`).
 - Vérifications automatisées avant envoi : `python3 tools/check_site.py` (0 erreur, 0 avertissement), `node --check`.
 - Sauvegarde de référence : `00_BACKUP/site-assurances_02_origine_2026-12-14.tar.gz`.
@@ -60,3 +60,17 @@ Délai cible de rollback : < 15 minutes (copie statique).
 - Mettre à jour `sitemap.xml` à chaque nouvelle page indexable.
 - Relire les sources réglementaires (LOI Madelin, ANI, portabilité…) et afficher une date de mise à jour.
 - Surveiller les erreurs de formulaire et les taux de succès par page.
+
+### 7 bis. Contrôles récurrents (à planifier côté exploitation)
+| Fréquence | Contrôle | Outil / méthode |
+|---|---|---|
+| Avant chaque mise en ligne | Contrôle statique complet | `python3 tools/check_site.py` (attendu : 0 erreur, 0 avertissement) puis `python3 tools/generate_pages.py --check` |
+| Avant chaque mise en ligne | Cohérence du site après publication | `BASE=<url de préproduction> bash 99_ANNEXES/SMOKE_TEST_PREPROD/smoke.sh` (0 échec bloquant) |
+| Après toute modification de contenu | Revue éditoriale automatique | `python3 tools/review_content.py` → `07_QA/03_REVUE_EDITORIALE_AUTO.md` (relire les allégations et les champs « À VALIDER ») |
+| Après toute modification du site | Régénération des états | `python3 tools/build_sitemap_state.py` (état d'indexation + manifeste des fichiers) |
+| Trimestriel | Relecture des textes réglementaires et des mentions légales | relecture humaine, comparaison avec les pages officielles ComparateurPro |
+| Trimestriel | Relecture des fiches LP SEA et de leurs parcours | `01_AUDIT/05_FICHES_LP_SEA_VERIFIEES.csv` puis mise à jour datée |
+| À chaque changement de domaine ou de chemin (D10) | Vérifier canonical, `sitemap.xml`, `robots.txt`, OG `og:url`/`og:image` | `python3 tools/check_site.py` + contrôle manuel de 3 pages |
+| À chaque ajout de page | Ajout au sitemap, lien entrant depuis au moins une page, `data-enrichi` non dupliqué | `python3 tools/generate_pages.py --check` |
+| Semestriel | Vérifier l'empreinte SHA-256 de l'archive de sauvegarde de référence | `cat 00_BACKUP/sha256.txt` puis `sha256sum 00_BACKUP/site-assurances_02_origine_2026-12-14.tar.gz` |
+| En continu (production) | Alertes sur taux d'échec de formulaire | à mettre en place via GA4 / GTM (`form_submit_failure`, `form_error`, voir `06_TRACKING_CRM/02_SPECIFICATION_GTM_GA4.md`) |

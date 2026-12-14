@@ -57,6 +57,8 @@ Autonomie sans Webflow • code maintenable • 111 pages inventoriées avec sta
 | T10 | QA visuelle desktop/mobile (menus mega-menu, hero avec formulaire, pages légales) | À réaliser dans un navigateur | **En attente** |
 | T11 | LP SEA fournies : disponibilité et formulaires | Lecture des pages publiques le 14/12/2026 (`01_AUDIT/06_RAPPORT_VERIFICATION_LP_SEA.md`) | OK côté public ; backend/CRM **à valider** |
 | T12 | Soumissions de formulaires : aucun envoi réel effectué | — | Conforme à la consigne |
+| T13 | Similarité du contenu principal entre pages (Jaccard 4-grammes, seuil bloquant 0,50) | `python3 tools/check_similarity.py` → `07_QA/04_CONTROLE_SIMILARITE.md` | 0 paire > 0,50 ; max 0,30 (electricien/plombier) |
+| T14 | Audit statique d'accessibilité (lang, viewport, repères, titres, alt, noms accessibles, ARIA, tableaux) | `python3 tools/audit_accessibilite.py` → `07_QA/05_AUDIT_ACCESSIBILITE_STATIQUE.md` | 0 non-conformité bloquante ; 63 `<title>` > 65 car. (indicatif SEO) |
 
 ## 8. Contacts des scripts de recette
 

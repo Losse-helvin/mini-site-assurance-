@@ -102,6 +102,29 @@
 - `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement (avec les nouveaux contrôles).
 - `node --check site-assurances_02/script.js site-assurances_02/sms-verification.js` : OK.
 
+## 2026-12-14 — Contrôles qualité complémentaires : similarité, accessibilité statique, calendrier de maintenance
+
+### Ajouté
+- `tools/check_similarity.py` + `07_QA/04_CONTROLE_SIMILARITE.md` : indice de similarité (Jaccard 4-grammes) du contenu principal entre les 127 pages ; 0 paire > 0,50 (seuil bloquant T4/S4), maximum 0,30 (electricien/plombier), 228 paires ≥ 0,20 (socle de mentions transverses).
+- `tools/audit_accessibilite.py` + `07_QA/05_AUDIT_ACCESSIBILITE_STATIQUE.md` : audit statique en 28 contrôles (lang, viewport, points de repère, h1/hiérarchie, alt, dimensions d'image, noms accessibles des liens et boutons, type de bouton, ids, références ARIA, en-têtes de tableaux) + liste des points hors portée statique à tester en navigateur (T10).
+- `08_DEPLOYMENT/01_GUIDE_DEPLOIEMENT_ROLLBACK.md` § 7 bis : calendrier de contrôles récurrents (avant chaque mise en ligne, après modification de contenu, trimestriel, semestriel, continu).
+
+### Modifié
+- `07_QA/01_PLAN_TESTS.md` § 7 : ajout des contrôles T13 (similarité) et T14 (accessibilité statique).
+- `08_DEPLOYMENT/01_GUIDE_DEPLOIEMENT_ROLLBACK.md` § 6 bis : manifeste 158 fichiers (ajout `Manrope.woff2`).
+- `PROJECT_STATUS.md`.
+
+### Constats
+- Aucun `<form>`, `<input>` ou `<select>` dans le HTML statique (formulaire injecté par `script.js`) : les contrôles de libellés de formulaire restent à faire en navigateur.
+- 0 image sans alt ou sans dimensions ; 0 lien sans nom accessible ; 0 saut de niveau de titre ; 0 id dupliqué ; 0 référence ARIA vers un id inexistant.
+- 266 ancres `#demande` pointent vers un élément injecté par `script.js` : comportement normal (vérifié en T6/T10).
+- 63 balises `<title>` dépassent 65 caractères (recommandation SEO indicative, non bloquante).
+
+### Tests
+- `python3 tools/check_similarity.py` : 0 paire > 0,50.
+- `python3 tools/audit_accessibilite.py` : 0 non-conformité bloquante.
+- `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement (aucune modification de `site-assurances_02/`).
+
 ## 2026-12-14 — Analyse de couverture CSS et spécification GTM/GA4
 
 ### Ajouté
