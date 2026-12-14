@@ -6,7 +6,7 @@
 - Clés « marketing » (soumises au consentement marketing) : `gclid`, `gbraid`, `wbraid`, `fbclid`, `msclkid`, `ttclid`.
 - Clés « analytics » (soumises au consentement analytics) : les autres.
 - Stockage : sessionStorage `comparateurpro_attribution_v1` (filtré selon consentement) ; consentement : localStorage `comparateurpro_cookie_choice_v1`.
-- **Écart critique à arbitrer (D1)** : sans consentement, les paramètres sont **supprimés** des liens internes (fonction `decorateInternalLinks`) → perte d’attribution pendant le parcours avant conversion.
+- **Écart résorbé (D1 — arbitré le 14/12/2026)** : les paramètres de campagne sont désormais conservés dans les liens internes et la session avec ou sans consentement (aucune suppression, aucune valeur existante écrasée). La transmission au CRM/Sheets et les événements analytics restent filtrés par le consentement au moment de l’envoi.
 
 ### Analytics
 - `dataLayer`/`gtag` initialisés dans `script.js` ; consentement par défaut `denied` ; GTM `GTM-53SH7D7F` chargé dynamiquement après consentement (`ensureGtmLoaded`).
@@ -22,7 +22,9 @@
 | `referral_cta_click` | Clic sur un lien `#demande` | `cta_location` | `click_cta` |
 | `formulaire_lead` | Succès confirmé | `form_id`, `form_name`, `lead_type`, `telephone_verifie`, `categorie`, `submission_duration_ms` | `form_submit_success` / `lead_confirmation` |
 | `sms_verification_success` | Numéro vérifié | `verification_duration_ms` | — (ajout) |
-| — | Échec de validation / réseau | — | `form_error`, `form_submit_failure` (manquants) |
+| `form_step` | Passage d’étape (1→2) | `form_id`, `step_number`, `step_name` | `form_step` (ajouté) |
+| `form_error` | Erreur de validation d’un champ | `form_id`, `field_name`, `error_type` | `form_error` (ajouté) |
+| `form_submit_failure` | Échec réseau / réponse non confirmée | `form_id`, `failure_reason` | `form_submit_failure` (ajouté) |
 
 ### Endpoints
 | Usage | URL | Mode | Confirmation |
@@ -68,14 +70,30 @@ Règles : jamais de nom, e-mail, téléphone, entreprise dans les événements a
 | Test | Résultat attendu | État |
 |---|---|---|
 | Accès direct sans paramètre | Page fonctionnelle, valeurs non renseignées propres | À tester |
-| Accès avec `ltm_source`/`ltm_category`/`ltm_typ` | Paramètres conservés pendant le parcours et envoyés au formulaire | À tester — bloqué par D1 |
-| Accès avec `gclid`/`msclkid` | Identifiants préservés selon la logique existante | À tester — bloqué par D1 |
-| Navigation interne | Paramètres non perdus avant conversion | À tester — bloqué par D1 |
-| Soumission réussie (endpoint réel) | Événement de succès unique après réponse positive | À tester — bloqué par D6 |
-| Erreur de validation / réseau | Aucun événement de succès ; erreur visible | À tester |
+| Accès avec `ltm_source`/`ltm_category`/`ltm_typ` | Paramètres conservés pendant le parcours et envoyés au formulaire | Code réalisé (D1 tranché) — À tester en navigateur |
+| Accès avec `gclid`/`msclkid` | Identifiants préservés, transmis au CRM uniquement avec consentement marketing | Code réalisé (D1 tranché) — À tester en navigateur |
+| Navigation interne | Paramètres non perdus avant conversion | Code réalisé (D1 tranché) — À tester en navigateur |
+| Soumission réussie (endpoint réel) | Événement de succès unique après réponse positive | À tester — D6 (endpoint réel non vérifiable) |
+| Erreur de validation / réseau | Aucun événement de succès ; `form_error`/`form_submit_failure` émis si consentement analytics ; erreur visible | Code réalisé — À tester |
 
 ## 5. Blocages et limites
 - Aucun endpoint réel n’a été appelé depuis cet environnement (pas de test réel, aucune donnée personnelle réelle utilisée).
 - Le contrat d’API CRM (schéma attendu, règles de routage, codes de réponse) n’est pas documenté dans le dépôt → à obtenir (D6).
 - La conformité RGPD des mentions, du consentement et des durées de conservation doit être validée juridiquement (D8).
 - Le DPO `dpo@hellolead.pro` cité dans le cahier des charges doit être confirmé avant publication.
+
+## 6. État de mise en œuvre au 14/12/2026
+
+### Ce qui est en place dans `site-assurances_02/script.js`
+- Conservation de tous les paramètres de campagne dans les liens internes et la session (`comparateurpro_attribution_v1`), avec ou sans consentement, sans écrasement d’une valeur existante (D1).
+- Consentement `denied` par défaut ; GTM `GTM-53SH7D7F` chargé uniquement après consentement analytics ; `gtag('consent','update')` pour analytics et marketing.
+- Événements émis uniquement si consentement analytics : `referral_form_view`, `referral_form_start`, `referral_form_submit_attempt`, `form_step`, `form_error`, `form_submit_failure`, `referral_cta_click`, `formulaire_lead`, `sms_verification_success`.
+- Pages sans formulaire (`data-lead-form="off"`, 14 pages) : aucun événement de formulaire, aucun CTA sticky.
+- Transmission : CRM (`nocors` — succès non confirmable) et Google Sheets (CORS, `{status:"ok"}`) en `Promise.any`, donc le succès exige au moins une réponse confirmée ; aucun événement `formulaire_lead` sans confirmation.
+- Aucun nom, e-mail, téléphone ou entreprise dans les événements analytics (vérifié dans le code).
+
+### Points ouverts
+- **D6** : contrat d’API CRM (schéma, codes de réponse, mode CORS) — le mode `nocors` ne permet pas de confirmer la livraison ; à documenter.
+- **D11** : validation de la convention d’événements cible (les noms existants sont conservés ; les alias `form_start`/`form_submit_attempt`/`form_submit_success`/`click_cta` ne sont pas émis en double pour ne pas casser les tableaux de bord GTM).
+- **D9** : catégories réellement disponibles chez les partenaires.
+- Test de bout en bout avec endpoints réels : à faire en préproduction.

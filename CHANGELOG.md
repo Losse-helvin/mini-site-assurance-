@@ -84,3 +84,20 @@
 ### Tests
 - Parsing HTML des 127 pages : 0 anomalie de structure.
 - `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement ; `node --check` OK.
+
+## 2026-12-14 — État de mise en œuvre, manifeste de déploiement et durcissement des contrôles QA
+
+### Ajouté
+- `tools/build_sitemap_state.py` : génère l’état réel des 127 pages et le manifeste des fichiers.
+- `02_ARCHITECTURE/04B_SITEMAP_CIBLE_ETAT_MISE_EN_OEUVRE.csv` : 127 pages (111 du classeur, 16 hors matrice) avec fichier réel, décision d’indexation et présence au sitemap (124 indexables, 3 `noindex, follow`).
+- `08_DEPLOYMENT/02_MANIFESTE_FICHIERS.csv` : 157 fichiers du dossier `site-assurances_02/` (rôle, taille en octets).
+- `08_DEPLOYMENT/01_GUIDE_DEPLOIEMENT_ROLLBACK.md` § 6 bis : état prêt-à-déployer et liste de contrôle humaine avant envoi.
+
+### Modifié
+- `04_CONTENT/01_MATRICE_CONTENU.csv` : colonnes `fichier_cible`, `mots_apres_developpement`, `statut_mise_en_oeuvre` — 111/111 lignes réalisées, 15 pages fines passées de 200–479 mots à 907–1 138 mots.
+- `06_TRACKING_CRM/01_PLAN_MARQUAGE.md` : D1 marqué résorbé, événements `form_step`, `form_error`, `form_submit_failure` documentés, § 6 « État de mise en œuvre » (ce qui est en place, points ouverts D6/D11/D9).
+- `tools/check_site.py` : nouveaux contrôles bloquants — JSON-LD valide (avec WebPage et questions FAQ complètes), balises Open Graph `og:title/description/url/image`, présence d’un unique lien d’évitement et de l’ancre `#contenu`.
+
+### Tests
+- `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement (avec les nouveaux contrôles).
+- `node --check site-assurances_02/script.js site-assurances_02/sms-verification.js` : OK.
