@@ -13,7 +13,7 @@ Phase courante : **Phases 0 et 1 terminées — Phase 2 (architecture cible) doc
 | 3 — Stratégie UX/UI | ✅ Appliquée au site isolé | Navigation 5 rubriques, composants différenciés, styles ajoutés dans `pages.css` |
 | 4 — Contenus | ✅ Rédigés pour le site isolé | 84 pages rédigées ; 15 pages fines enrichies ; pages légales avec champs « À VALIDER » |
 | 5 — Développement P1 | ✅ Réalisé dans `site-assurances_02/` (non publié) | 56 pages P1 : 15 existantes harmonisées/enrichies + 41 créées |
-| 6 — Intégration LP | ⏸️ Bloquée (LP non vérifiables, CRM non documenté) | 4 LP fournies à valider, 68 LP à identifier |
+| 6 — Intégration LP | 🟡 4 LP fournies vérifiées (pages publiques) — raccordement non fait (D2), backend/CRM à valider | `01_AUDIT/05_FICHES_LP_SEA_VERIFIEES.csv`, `01_AUDIT/06_RAPPORT_VERIFICATION_LP_SEA.md` |
 | 7 — Tracking & CRM | 🟡 Plan de marquage proposé | `06_TRACKING_CRM/01_PLAN_MARQUAGE.md` |
 | 8 — Développement P2 | ✅ Réalisé dans `site-assurances_02/` (non publié) | 55 pages P2 : 12 existantes conservées + 43 créées (6 enrichies) |
 | 9 — QA complète | 🟡 Contrôles statiques OK | `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement ; `node --check` OK ; QA visuelle et fonctionnelle à faire |
@@ -37,7 +37,7 @@ Phase courante : **Phases 0 et 1 terminées — Phase 2 (architecture cible) doc
 7. Aucune donnée de pilotage (feuille 4 vide côté performance).
 
 ## Décisions bloquantes (voir audit § 9)
-D1 paramètres de tracking avant consentement • D2 mode de collecte • D3 mapping existant ↔ classeur • D4 pages hors matrice • D5 indexation LP • D6 CRM/API • D7 vérification 4 LP • D8 contenus juridiques • D9 partenaires/offres • D10 URLs/domaine • D11 plan de marquage.
+D1 paramètres de tracking avant consentement (tranché) • D2 mode de collecte (tranché) • D3 mapping existant ↔ classeur (tranché) • D4 pages hors matrice (tranché) • D5 indexation LP • D6 CRM/API • D7 vérification 4 LP (pages publiques vérifiées le 14/12/2026, backend/CRM à confirmer) • D8 contenus juridiques (rédigés, relecture) • D9 partenaires/offres • D10 URLs/domaine • D11 plan de marquage.
 
 ## Prochaines tâches immédiatement réalisables (non bloquées)
 - Validation de l’architecture cible (`02_ARCHITECTURE/`).
