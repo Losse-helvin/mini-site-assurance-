@@ -11,7 +11,7 @@ Vérifie sur site-assurances_02/ :
   - cohérence sitemap.xml / fichiers HTML
 Code de sortie 0 si aucun écart bloquant, 1 sinon.
 """
-import collections, glob, os, re, sys
+import collections, glob, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site-assurances_02")
@@ -46,6 +46,30 @@ def main():
             errors.append(f"{n}: canonical manquant")
         elif not canon.group(1).endswith("/" + n):
             errors.append(f"{n}: canonical incohérent ({canon.group(1)})")
+        # JSON-LD valide
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+            try:
+                data = json.loads(block)
+                graph = data.get("@graph", [])
+                types = {node.get("@type") for node in graph if isinstance(node, dict)}
+                if "WebPage" not in types:
+                    errors.append(f"{n}: JSON-LD sans WebPage")
+                for node in graph:
+                    if isinstance(node, dict) and node.get("@type") == "FAQPage":
+                        for q in node.get("mainEntity", []):
+                            if not q.get("name") or not q.get("acceptedAnswer", {}).get("text"):
+                                errors.append(f"{n}: question FAQ incomplète dans le JSON-LD")
+            except Exception as exc:
+                errors.append(f"{n}: JSON-LD invalide ({exc})")
+        # métadonnées sociales et accessibilité
+        for prop in ('og:title', 'og:description', 'og:url', 'og:image'):
+            if f'property="{prop}"' not in s:
+                errors.append(f"{n}: {prop} manquant")
+        skip_count = s.count('class="skip-link"')
+        if skip_count != 1:
+            errors.append(f"{n}: {skip_count} lien(s) d'évitement (1 attendu)")
+        if 'id="contenu"' not in s:
+            errors.append(f"{n}: ancre #contenu manquante")
         ids = re.findall(r'\sid="([^"]+)"', s)
         for k, v in collections.Counter(ids).items():
             if v > 1:
