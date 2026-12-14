@@ -25,3 +25,30 @@
 - 43 pages existantes saines (0 lien cassé, 0 H1 manquant, 0 doublon de title/description), 27 lignes réutilisables, 84 pages à créer, 16 pages hors matrice.
 - 4 LP SEA fournies non référencées dans le site ; réseau sortant indisponible pour les vérifier.
 - Points sensibles : retrait des paramètres de campagne des liens internes avant consentement, CRM `nocors` sans confirmation, absence totale de pages légales.
+
+## 2026-12-14 — Développement complet (84 pages créées, 43 pages harmonisées, 15 pages enrichies)
+
+### Ajouté — 84 pages nouvelles (41 P1 + 43 P2)
+- `site-assurances_02/` : 84 pages HTML générées par gabarits différenciés (rubriques, offres, métiers, secteurs, profils, besoins, guides, conversion, information).
+- Outils : `tools/site_common.py` (navigation cible à 5 rubriques, en-tête/pied de page uniques, `<head>` avec canonical/OG/twitter/JSON-LD, gabarits de sections), `tools/gen_p1_data.py` (41 pages P1), `tools/gen_p2_data.py` (43 pages P2), `tools/generate_pages.py` (génération + contrôle des liens internes, ancres, H1), `tools/enrich_thin_pages.py` (enrichissement des pages fines, idempotent).
+- 14 pages d’information/légales/service sans formulaire de lead (`data-lead-form="off"`), 3 pages de conversion en `noindex, follow` (devis, rappel, diagnostic-assurances) exclues du sitemap.
+- `site-assurances_02/robots.txt` créé (règles + déclaration du sitemap).
+
+### Modifié
+- `site-assurances_02/script.js` : D1 — conservation de tous les paramètres de campagne dans les liens internes et la session, avec ou sans consentement (sans écrasement de valeur existante) ; `privacyUrl` par défaut → `confidentialite.html` ; pages sans formulaire : aucun formulaire de lead injecté, CTA d’en-tête redirigé vers `devis.html`, CTA sticky/mid/end et observation du formulaire neutralisés ; nouveaux événements `form_step`, `form_error`, `form_submit_failure` (toujours soumis au consentement analytics).
+- `site-assurances_02/pages.css` : styles de la navigation à 5 rubriques (mega-menu, colonnes), encart `.alert-validate`, sommaire `.toc`, grilles contact/info, lien d’évitement.
+- 43 pages existantes : en-tête et pied de page remplacés par la navigation cible unifiée (toutes les pages restent accessibles, aucune URL modifiée/redirigée) ; métadonnées Open Graph/Twitter et dimensions d’image ajoutées ; ancre `#contenu` et lien d’évitement sur toutes les pages.
+- 15 pages fines enrichies (9 P1 + 6 P2) : cartes de solutions, sections détaillées, checklist et FAQ ajoutées avant la section « Pour aller plus loin » (contenu original conservé).
+- `site-assurances_02/sitemap.xml` : 124 URL (127 pages moins les 3 pages `noindex`).
+- `tools/check_site.py` : les pages `noindex` ne sont plus signalées absentes du sitemap.
+
+### Constats
+- 127 pages HTML au total ; 0 lien interne cassé, 0 ancre manquante, 0 page orpheline, 0 H1 multiple, 0 titre/description dupliqué.
+- `python3 tools/check_site.py` : 127 pages analysées, 0 erreur, 0 avertissement.
+- `node --check` OK sur `script.js` et `sms-verification.js`.
+- Aucune offre, aucun tarif, aucun partenaire, aucune garantie spécifique inventé ; les champs manquants restent marqués « À VALIDER ».
+- Les 4 LP SEA fournies ne sont pas raccordées (arbitrage D2) ; aucune URL existante modifiée ni redirigée.
+
+### À valider avant mise en production
+- Relecture juridique des pages légales (mentions, confidentialité, cookies, réclamations, accessibilité) et des encarts « À VALIDER ».
+- Indexation des pages de conversion (D5), contrat API CRM / CORS (D6), vérification des 4 LP (D7), partenaires/offres (D9), domaine (D10), plan de marquage (D11).

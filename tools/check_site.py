@@ -75,7 +75,12 @@ def main():
     if os.path.exists(sm):
         locs = set(re.findall(r"<loc>([^<]+)</loc>", open(sm, encoding="utf8").read()))
         in_sm = {l.rsplit("/", 1)[-1] for l in locs}
-        for n in sorted(names - in_sm):
+        noindex = set()
+        for f in files:
+            s_html = open(f, encoding="utf8").read()
+            if re.search(r'<meta[^>]+name="robots"[^>]+content="[^"]*noindex', s_html):
+                noindex.add(os.path.basename(f))
+        for n in sorted(names - in_sm - noindex):
             warnings.append(f"sitemap: {n} absent")
         for n in sorted(in_sm - names):
             errors.append(f"sitemap: {n} n'existe pas")
