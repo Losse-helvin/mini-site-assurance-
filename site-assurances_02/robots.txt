@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+# Les pages de conversion (devis.html, rappel.html, diagnostic-assurances.html) sont
+# balisees noindex, follow dans leur <head> : elles restent explorables pour que ce
+# signal soit lu, et sont exclues du sitemap.
+
+Sitemap: https://www.comparateurpro.fr/site-assurances/sitemap.xml

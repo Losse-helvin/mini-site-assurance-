@@ -1,0 +1,3359 @@
+{
+ "Feuille 1": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Niveau 1",
+    "B": "Niveau 2",
+    "C": "Niveau 3",
+    "D": "Niveau 4",
+    "E": "URL proposée",
+    "F": "Type de page",
+    "G": "Priorité",
+    "H": "Objectif / contenu",
+    "I": "CTA principal",
+    "J": "URL LP SEA existante",
+    "K": "Intégration recommandée",
+    "L": "Statut de rapprochement",
+    "M": "Point de contrôle SEA / SEO"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Accueil",
+    "E": "/",
+    "F": "Accueil",
+    "G": "P1",
+    "H": "Comparateur Pro : acquisition SEA/SEO, entrées par assurance, métier, entreprise et besoin ; mise en relation avec les assureurs partenaires. Raccourcis et diagnostic de besoins.",
+    "I": "Demander des devis",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "Assurances à comparer",
+    "E": "/assurances",
+    "F": "Page rubrique",
+    "G": "P1",
+    "H": "Catégories d’assurances à comparer ; orientation vers les LP de génération de demandes et les assureurs partenaires.",
+    "I": "Découvrir les offres",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "E": "/assurances/activite-professionnelle",
+    "F": "Page univers",
+    "G": "P1",
+    "H": "Orienter les entreprises vers les assurances de leurs responsabilités, biens, véhicules, projets et risques professionnels.",
+    "I": "Découvrir les offres",
+    "K": "Page d’orientation vers les LP produits existantes ; accès direct depuis le méga-menu.",
+    "L": "Hors mapping LP direct",
+    "M": "Conserver les URL SEA et éviter les clics supplémentaires ; liens directs vers les LP pertinentes."
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Responsabilité civile professionnelle",
+    "E": "/assurances/rc-pro",
+    "F": "Page catégorie / LP de lead",
+    "G": "P1",
+    "H": "RC pro, exploitation et dommages aux tiers",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Responsabilité civile professionnelle",
+    "D": "RC exploitation",
+    "E": "/assurances/rc-pro/rc-exploitation",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Responsabilité civile professionnelle",
+    "D": "RC des dirigeants",
+    "E": "/assurances/rc-pro/rc-dirigeants",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Responsabilité civile professionnelle",
+    "D": "Responsabilité civile médicale",
+    "E": "/assurances/rc-pro/rc-medicale",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Multirisque professionnelle",
+    "E": "/assurances/multirisque-pro",
+    "F": "Page catégorie / LP de lead",
+    "G": "P1",
+    "H": "Couverture globale de l’activité : responsabilité civile, biens, équipements, pertes d’exploitation selon les offres ; lien vers l’assurance des locaux pour un besoin ciblé.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Multirisque professionnelle",
+    "D": "Perte d’exploitation",
+    "E": "/assurances/multirisque-pro/perte-exploitation",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Multirisque professionnelle",
+    "D": "Matériel et marchandises",
+    "E": "/assurances/multirisque-pro/materiel-marchandises",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance des locaux professionnels",
+    "E": "/assurances/multirisque-pro/locaux-professionnels",
+    "F": "Page catégorie / LP de lead",
+    "G": "P1",
+    "H": "Page d’orientation des propriétaires et locataires vers les quatre types de locaux : local commercial, entrepôt, usine et bureaux ; qualification du besoin et mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée aux locaux si disponible ; sinon orienter vers les partenaires adaptés. Maillage réciproque avec la multirisque pro.",
+    "L": "LP à identifier",
+    "M": "Distinguer les intentions SEA/SEO et le besoin du prospect ; conserver l’URL proposée et les URL SEA existantes."
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance des locaux professionnels",
+    "D": "Assurance local commercial",
+    "E": "/assurances/multirisque-pro/locaux-professionnels/local-commercial",
+    "F": "Page offre / LP de lead",
+    "G": "P1",
+    "H": "Boutiques et points de vente : bâtiment, vitrine, incendie, vol et marchandises selon les offres.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP dédiée si disponible ; sinon mutualiser le formulaire avec type de local prérempli : Local commercial.",
+    "L": "LP à identifier",
+    "M": "Vérifier l’adéquation SEA/SEO du contenu, la qualification du risque, les critères d’acceptation et le routage vers les partenaires."
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance des locaux professionnels",
+    "D": "Assurance entrepôt",
+    "E": "/assurances/multirisque-pro/locaux-professionnels/entrepot",
+    "F": "Page offre / LP de lead",
+    "G": "P1",
+    "H": "Entrepôts et plateformes logistiques : bâtiment, stocks, incendie et risques associés selon les offres.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP dédiée si disponible ; sinon mutualiser le formulaire avec type de local prérempli : Entrepôt.",
+    "L": "LP à identifier",
+    "M": "Vérifier l’adéquation SEA/SEO du contenu, la qualification du risque, les critères d’acceptation et le routage vers les partenaires."
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance des locaux professionnels",
+    "D": "Assurance usine et locaux industriels",
+    "E": "/assurances/multirisque-pro/locaux-professionnels/usine-locaux-industriels",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Sites de production et bâtiments industriels : équipements, incendie, machines et pertes d’exploitation selon les offres.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP dédiée si disponible ; sinon mutualiser le formulaire avec type de local prérempli : Usine / local industriel.",
+    "L": "LP à identifier",
+    "M": "Vérifier l’adéquation SEA/SEO du contenu, la qualification du risque, les critères d’acceptation et le routage vers les partenaires."
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance des locaux professionnels",
+    "D": "Assurance bureaux",
+    "E": "/assurances/multirisque-pro/locaux-professionnels/bureaux",
+    "F": "Page offre / LP de lead",
+    "G": "P1",
+    "H": "Cabinets, agences et bureaux : locaux, mobilier, informatique et dégâts des eaux selon les offres.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP dédiée si disponible ; sinon mutualiser le formulaire avec type de local prérempli : Bureaux.",
+    "L": "LP à identifier",
+    "M": "Vérifier l’adéquation SEA/SEO du contenu, la qualification du risque, les critères d’acceptation et le routage vers les partenaires."
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance des locaux professionnels",
+    "D": "Assurance propriétaire non occupant (PNO professionnel)",
+    "E": "/assurances/multirisque-pro/locaux-professionnels/pno-professionnel",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Qualifier le propriétaire bailleur non occupant, le type de local et l’usage ; offre à confirmer auprès des partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance construction",
+    "E": "/assurances/construction",
+    "F": "Page catégorie / LP de lead",
+    "G": "P1",
+    "H": "Risques spécifiques aux travaux et chantiers",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance construction",
+    "D": "Assurance décennale",
+    "E": "/assurances/construction/decennale",
+    "F": "Page offre / LP de lead",
+    "G": "P1",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance construction",
+    "D": "Tous risques chantier",
+    "E": "/assurances/construction/tous-risques-chantier",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance construction",
+    "D": "Dommages-ouvrage",
+    "E": "/assurances/construction/dommages-ouvrage",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance véhicules professionnels",
+    "E": "/assurances/vehicules-pro",
+    "F": "Page catégorie / LP de lead",
+    "G": "P1",
+    "H": "Mobilité d’entreprise, utilitaires et flottes",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance véhicules professionnels",
+    "D": "Auto et utilitaire professionnel",
+    "E": "/assurances/vehicules-pro/auto-utilitaire",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance véhicules professionnels",
+    "D": "Flotte automobile",
+    "E": "/assurances/vehicules-pro/flotte-automobile",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Assurance véhicules professionnels",
+    "D": "Marchandises transportées",
+    "E": "/assurances/vehicules-pro/marchandises-transportees",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Cyberassurance",
+    "E": "/assurances/cyber",
+    "F": "Page catégorie / LP de lead",
+    "G": "P1",
+    "H": "Cyberattaques, incidents numériques et continuité",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Assurances de l’activité professionnelle",
+    "C": "Protection juridique professionnelle",
+    "E": "/assurances/protection-juridique",
+    "F": "Page catégorie / LP de lead",
+    "G": "P1",
+    "H": "Prévention, assistance et litiges professionnels",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Protection sociale",
+    "E": "/assurances/protection-sociale",
+    "F": "Page univers",
+    "G": "P1",
+    "H": "Distinguer protection individuelle des TNS et protection collective des salariés ; orienter vers les LP SEA existantes.",
+    "I": "Découvrir les offres",
+    "K": "Page d’orientation vers les LP produits existantes ; accès direct depuis le méga-menu.",
+    "L": "Hors mapping LP direct",
+    "M": "Conserver les URL SEA et éviter les clics supplémentaires ; liens directs vers les LP pertinentes."
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Protection sociale",
+    "C": "Protection sociale individuelle (TNS)",
+    "E": "/assurances/sante-prevoyance",
+    "F": "Page catégorie / LP de lead",
+    "G": "P1",
+    "H": "Protection sociale individuelle : santé, prévoyance et loi Madelin des indépendants ; orienter vers la LP TNS existante.",
+    "I": "Demander des devis",
+    "K": "Accès direct à la LP individuelle TNS déjà renseignée sur la ligne Loi Madelin ; aucune nouvelle URL SEA à créer.",
+    "L": "LP associée – à valider",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Protection sociale",
+    "C": "Protection sociale individuelle (TNS)",
+    "D": "Loi Madelin – protection sociale des TNS",
+    "E": "/assurances/sante-prevoyance/loi-madelin",
+    "F": "Guide",
+    "G": "P1",
+    "H": "Expliquer le dispositif Madelin, la santé et la prévoyance des TNS, les conditions et plafonds de déductibilité, et le lien avec le PER individuel.",
+    "I": "Découvrir les offres TNS",
+    "J": "https://www.comparateurpro.fr/assurance-tns-pro-v2-adw?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "K": "Réutiliser la LP SEA existante pour générer et transmettre une demande qualifiée à un partenaire ; conserver l’URL et les paramètres.",
+    "L": "LP fournie – à valider",
+    "M": "Vérifier le formulaire, l’information sur les destinataires, le cadre de transmission des données, le tracking SEA et le routage des leads."
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Protection sociale",
+    "C": "Protection sociale individuelle (TNS)",
+    "D": "Santé des indépendants",
+    "E": "/assurances/sante-prevoyance/sante-independants",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Garanties santé des indépendants, conditions et éligibilité au dispositif Madelin.",
+    "I": "Demander des devis",
+    "K": "Orienter le CTA vers la LP Protection sociale individuelle (TNS) si son contenu couvre le besoin.",
+    "L": "LP associée – à valider",
+    "M": "Éviter une duplication ; vérifier les garanties réellement proposées sur la LP."
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Protection sociale",
+    "C": "Protection sociale individuelle (TNS)",
+    "D": "Prévoyance des indépendants",
+    "E": "/assurances/sante-prevoyance/prevoyance-independants",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Garanties prévoyance des indépendants, conditions et éligibilité au dispositif Madelin.",
+    "I": "Demander des devis",
+    "K": "Orienter le CTA vers la LP Protection sociale individuelle (TNS) si son contenu couvre le besoin.",
+    "L": "LP associée – à valider",
+    "M": "Éviter une duplication ; vérifier les garanties réellement proposées sur la LP."
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Protection sociale",
+    "C": "Protection sociale individuelle (TNS)",
+    "D": "Prévoyance du dirigeant",
+    "E": "/assurances/sante-prevoyance/prevoyance-dirigeant",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Qualifier le statut du dirigeant et ses besoins de protection ; distinguer la prévoyance TNS et les autres statuts selon offres.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Protection sociale",
+    "C": "Protection sociale collective",
+    "E": "/assurances/sante-prevoyance/protection-sociale-collective",
+    "F": "Page catégorie / LP de lead",
+    "G": "P1",
+    "H": "Protection sociale des salariés et des entreprises : santé et prévoyance collective, selon l’offre.",
+    "I": "Demander des devis",
+    "J": "https://www.comparateurpro.fr/protection-sociale-collective/?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "K": "Réutiliser la LP SEA existante pour générer et transmettre une demande qualifiée à un partenaire ; conserver l’URL et les paramètres.",
+    "L": "LP fournie – à valider",
+    "M": "Vérifier le formulaire, l’information sur les destinataires, le cadre de transmission des données, le tracking SEA et le routage des leads."
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Protection sociale",
+    "C": "Protection sociale collective",
+    "D": "Mutuelle collective",
+    "E": "/assurances/sante-prevoyance/mutuelle-collective",
+    "F": "Page offre / LP de lead",
+    "G": "P1",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Orienter le CTA vers la LP Protection sociale collective si son contenu couvre le besoin.",
+    "L": "LP associée – à valider",
+    "M": "Éviter une duplication ; vérifier les garanties réellement proposées sur la LP."
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Protection sociale",
+    "C": "Protection sociale collective",
+    "D": "Prévoyance collective",
+    "E": "/assurances/sante-prevoyance/prevoyance-collective",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Orienter le CTA vers la LP Protection sociale collective si son contenu couvre le besoin.",
+    "L": "LP associée – à valider",
+    "M": "Éviter une duplication ; vérifier les garanties réellement proposées sur la LP."
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Épargne, retraite et patrimoine",
+    "E": "/assurances/epargne-retraite",
+    "F": "Page univers",
+    "G": "P1",
+    "H": "Solutions de retraite, épargne et gestion du patrimoine pour les dirigeants et leurs équipes",
+    "I": "Découvrir les solutions",
+    "K": "Page d’orientation vers les offres PER, épargne et patrimoine ; accès direct depuis le méga-menu.",
+    "L": "Hors mapping LP direct",
+    "M": "Conserver l’URL proposée et les liens vers les LP lorsque disponibles."
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Épargne, retraite et patrimoine",
+    "C": "Retraite du dirigeant",
+    "E": "/assurances/epargne-retraite/retraite-dirigeant",
+    "F": "Guide",
+    "G": "P2",
+    "H": "Panorama des solutions de retraite du dirigeant et orientation vers le PER individuel selon son statut",
+    "I": "Découvrir le PER individuel",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 39,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Épargne, retraite et patrimoine",
+    "C": "Retraite individuelle (PERin)",
+    "E": "/assurances/epargne-retraite/per-individuel",
+    "F": "Page offre / LP de lead",
+    "G": "P1",
+    "H": "Préparer sa retraite : PER individuel, versements, fiscalité et sorties ; distinguer les anciens contrats retraite Madelin et les possibilités de transfert.",
+    "I": "Demander un rendez-vous",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 40,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Épargne, retraite et patrimoine",
+    "C": "Gestion de patrimoine des dirigeants",
+    "E": "/assurances/epargne-retraite/gestion-patrimoine-dirigeants",
+    "F": "Page offre / mise en relation",
+    "G": "P1",
+    "H": "Présentation des besoins patrimoniaux du dirigeant et mise en relation avec un partenaire compétent, si disponible.",
+    "I": "Être mis en relation",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 41,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Épargne, retraite et patrimoine",
+    "C": "Épargne salariale",
+    "E": "/assurances/epargne-retraite/epargne-salariale",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Critères de choix, garanties et exclusions à comparer selon les offres des partenaires ; formulaire de mise en relation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 42,
+   "cells": {
+    "A": "Assurances à comparer",
+    "B": "Épargne, retraite et patrimoine",
+    "C": "Retraite collective",
+    "E": "/assurances/epargne-retraite/retraite-collective",
+    "F": "Page offre / LP de lead",
+    "G": "P2",
+    "H": "Solutions de retraite collective d’entreprise selon offres partenaires et critères d’éligibilité.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 43,
+   "cells": {
+    "A": "Votre métier",
+    "E": "/metiers",
+    "F": "Page rubrique",
+    "G": "P1",
+    "H": "Accès aux LP par secteur d’activité et aux partenaires susceptibles de répondre au besoin.",
+    "I": "Trouver des offres adaptées",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 44,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Bâtiment et travaux publics",
+    "E": "/metiers/btp",
+    "F": "Page secteur",
+    "G": "P1",
+    "H": "Artisans, constructeurs et entreprises du BTP ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 45,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Bâtiment et travaux publics",
+    "C": "Plombier-chauffagiste",
+    "E": "/metiers/btp/plombier",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 46,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Bâtiment et travaux publics",
+    "C": "Électricien",
+    "E": "/metiers/btp/electricien",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 47,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Bâtiment et travaux publics",
+    "C": "Maçon",
+    "E": "/metiers/btp/macon",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 48,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Bâtiment et travaux publics",
+    "C": "Peintre",
+    "E": "/metiers/btp/peintre",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 49,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Commerce de proximité",
+    "E": "/metiers/commerces",
+    "F": "Page secteur",
+    "G": "P1",
+    "H": "Commerces, boutiques et points de vente ; orientation vers les offres des assureurs partenaires ; lien vers Assurance local commercial.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 50,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Commerce de proximité",
+    "C": "Boulangerie-pâtisserie",
+    "E": "/metiers/commerces/boulangerie",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 51,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Commerce de proximité",
+    "C": "Commerce alimentaire",
+    "E": "/metiers/commerces/commerce-alimentaire",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 52,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Commerce de gros et distribution B2B",
+    "E": "/metiers/commerce-de-gros",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "Grossistes, distributeurs, importateurs et négociants : entrepôts, stocks, marchandises transportées, RC après livraison et pertes d’exploitation. ; orientation vers les offres des assureurs partenaires ; lien vers Assurance entrepôt.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP Commerce de gros si disponible ; sinon orienter vers les LP produits.",
+    "L": "LP à identifier",
+    "M": "Vérifier l’offre, le ciblage B2B et les parcours SEA avant de prioriser la page."
+   }
+  },
+  {
+   "row": 53,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Hôtellerie et restauration",
+    "E": "/metiers/hotellerie-restauration",
+    "F": "Page secteur",
+    "G": "P1",
+    "H": "Cafés, hôtels, restaurants et traiteurs ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 54,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Hôtellerie et restauration",
+    "C": "Restaurant",
+    "E": "/metiers/hotellerie-restauration/restaurant",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 55,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Hôtellerie et restauration",
+    "C": "Hôtel",
+    "E": "/metiers/hotellerie-restauration/hotel",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 56,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Artisanat",
+    "E": "/metiers/artisanat",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "Ateliers, métiers artisanaux et équipements ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 57,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Artisanat",
+    "C": "Coiffure et esthétique",
+    "E": "/metiers/artisanat/coiffure-esthetique",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 58,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Industrie",
+    "E": "/metiers/industrie",
+    "F": "Page secteur",
+    "G": "P1",
+    "H": "Entreprises industrielles et manufacturières : sites de production, bris de machines, stocks, pertes d’exploitation, RC et cyberrisques ; orientation vers les offres des assureurs partenaires ; lien vers Assurance usine et locaux industriels.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP Industrie si elle existe ; sinon créer une page secteur orientant vers les LP produits.",
+    "L": "LP à identifier",
+    "M": "Vérifier l’adéquation avec les risques industriels, le formulaire, le suivi SEA et l’indexation."
+   }
+  },
+  {
+   "row": 59,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Services, conseil et numérique",
+    "E": "/metiers/services-conseil",
+    "F": "Page secteur",
+    "G": "P1",
+    "H": "Prestations intellectuelles et activités digitales ; orientation vers les offres des assureurs partenaires ; lien vers Assurance bureaux.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 60,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Services, conseil et numérique",
+    "C": "Consultant",
+    "E": "/metiers/services-conseil/consultant",
+    "F": "Page métier",
+    "G": "P1",
+    "H": "Assurances IARD pour consultants et sociétés de conseil ; garanties à confirmer sur la LP. ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "J": "https://www.comparateurpro.fr/assurance-consultant-societe-conseil-v2/?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "K": "Réutiliser la LP SEA existante pour générer et transmettre une demande qualifiée à un partenaire ; conserver l’URL et les paramètres.",
+    "L": "LP fournie – à valider",
+    "M": "Vérifier le formulaire, l’information sur les destinataires, le cadre de transmission des données, le tracking SEA et le routage des leads."
+   }
+  },
+  {
+   "row": 61,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Services, conseil et numérique",
+    "C": "Freelance informatique",
+    "E": "/metiers/services-conseil/freelance-informatique",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 62,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Services, conseil et numérique",
+    "C": "Agence de communication",
+    "E": "/metiers/services-conseil/agence-communication",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 63,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Santé et professions libérales",
+    "E": "/metiers/sante-professions-liberales",
+    "F": "Page secteur",
+    "G": "P1",
+    "H": "Risques spécifiques aux professions libérales ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 64,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Santé et professions libérales",
+    "C": "Professionnels de santé",
+    "E": "/metiers/sante-professions-liberales/professionnels-sante",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 65,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Santé et professions libérales",
+    "C": "Professions du droit et du chiffre",
+    "E": "/metiers/sante-professions-liberales/droit-chiffre",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 66,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Immobilier",
+    "E": "/metiers/immobilier",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "Agents immobiliers et administrateurs de biens ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 67,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Immobilier",
+    "C": "Syndics et gestionnaires immobiliers",
+    "E": "/metiers/immobilier/syndics-gestionnaires",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "RC professionnelle, protection juridique et besoins spécifiques ; vérifier l’appétence des partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 68,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Transport et logistique",
+    "E": "/metiers/transport-logistique",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "Transporteurs, coursiers, taxis et VTC ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 69,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Transport et logistique",
+    "C": "Taxi et VTC",
+    "E": "/metiers/transport-logistique/taxi-vtc",
+    "F": "Page métier",
+    "G": "P2",
+    "H": "Risques du métier, assurances pertinentes et liens vers produits ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 70,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Associations",
+    "E": "/metiers/associations",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "Risques liés aux activités associatives ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 71,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Agriculture",
+    "E": "/metiers/agriculture",
+    "F": "Page secteur",
+    "G": "P1",
+    "H": "Assurances des agriculteurs et exploitations agricoles ; offre à confirmer selon le contenu de la LP. ; orientation vers les offres des assureurs partenaires.",
+    "I": "Demander des devis",
+    "J": "https://www.comparateurpro.fr/assurance/agriculteur?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "K": "Réutiliser la LP SEA existante pour générer et transmettre une demande qualifiée à un partenaire ; conserver l’URL et les paramètres.",
+    "L": "LP fournie – à valider",
+    "M": "Vérifier le formulaire, l’information sur les destinataires, le cadre de transmission des données, le tracking SEA et le routage des leads."
+   }
+  },
+  {
+   "row": 72,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Garages et professionnels de l’automobile",
+    "E": "/metiers/garages-automobile",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "RC, multirisque et locaux ; vérifier les offres des partenaires et leur capacité à recevoir ces leads.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 73,
+   "cells": {
+    "A": "Votre métier",
+    "B": "E-commerce",
+    "E": "/metiers/e-commerce",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "RC, cyber, stocks et marchandises ; vérifier les offres des partenaires et leur capacité à recevoir ces leads.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 74,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Franchisés",
+    "E": "/metiers/franchises",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "Multirisque, RC et protection sociale ; vérifier les offres des partenaires et leur capacité à recevoir ces leads.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 75,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Entreprises de nettoyage",
+    "E": "/metiers/nettoyage",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "RC professionnelle et véhicules ; vérifier les offres des partenaires et leur capacité à recevoir ces leads.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 76,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Entreprises de sécurité",
+    "E": "/metiers/securite",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "Responsabilité civile et risques du métier ; vérifier les offres des partenaires et leur capacité à recevoir ces leads.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 77,
+   "cells": {
+    "A": "Votre métier",
+    "B": "Organismes de formation",
+    "E": "/metiers/formation",
+    "F": "Page secteur",
+    "G": "P2",
+    "H": "RC professionnelle et locaux ; vérifier les offres des partenaires et leur capacité à recevoir ces leads.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 78,
+   "cells": {
+    "A": "Votre entreprise",
+    "E": "/entreprises",
+    "F": "Page rubrique",
+    "G": "P1",
+    "H": "Orientation selon le profil, le statut et la taille de l’entreprise ; mise en relation avec les partenaires.",
+    "I": "Identifier mes besoins",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 79,
+   "cells": {
+    "A": "Votre entreprise",
+    "B": "Micro-entrepreneurs et freelances",
+    "E": "/entreprises/micro-entrepreneurs",
+    "F": "Page profil",
+    "G": "P1",
+    "H": "Offres ciblées pour indépendants, avec accès au PER individuel et à la gestion de patrimoine ; mise en relation selon le profil.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 80,
+   "cells": {
+    "A": "Votre entreprise",
+    "B": "Créateurs d’entreprise",
+    "E": "/entreprises/creation-entreprise",
+    "F": "Page profil",
+    "G": "P1",
+    "H": "Diagnostic de démarrage, premières couvertures et préparation de la retraite du dirigeant ; mise en relation selon le profil.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 81,
+   "cells": {
+    "A": "Votre entreprise",
+    "B": "TPE et PME",
+    "E": "/entreprises/tpe-pme",
+    "F": "Page profil",
+    "G": "P1",
+    "H": "Protection de l’entreprise et de ses salariés, retraite individuelle et accompagnement patrimonial du dirigeant ; mise en relation selon le profil.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 82,
+   "cells": {
+    "A": "Votre entreprise",
+    "B": "ETI et grandes entreprises",
+    "E": "/entreprises/eti-grandes-entreprises",
+    "F": "Page profil",
+    "G": "P2",
+    "H": "Risques complexes, offres sur mesure ; mise en relation selon le profil.",
+    "I": "Demander des devis",
+    "K": "Réutiliser la LP si elle correspond à l’intention ; sinon créer une page d’orientation vers la LP.",
+    "L": "LP à identifier",
+    "M": "Conserver l’URL, les formulaires et le suivi des conversions ; vérifier contenu, navigation et indexation."
+   }
+  },
+  {
+   "row": 83,
+   "cells": {
+    "A": "Votre besoin",
+    "E": "/besoins",
+    "F": "Page rubrique",
+    "G": "P1",
+    "H": "Entrée par intention ; raccourcis vers les offres existantes (activité, locaux, RC, salariés, dirigeant, retraite, création), et quatre parcours de situation.",
+    "I": "Identifier mon besoin",
+    "K": "Raccourcis directs vers les LP et pages existantes ; ne pas créer de doublons.",
+    "L": "Hors mapping LP direct",
+    "M": "Tester navigation et CTA ; voir onglet Parcours par besoin."
+   }
+  },
+  {
+   "row": 84,
+   "cells": {
+    "A": "Votre besoin",
+    "B": "Changer d’assurance professionnelle",
+    "E": "/besoins/changer-assurance-professionnelle",
+    "F": "Page intention / LP de lead",
+    "G": "P1",
+    "H": "Qualifier le contrat actuel, motif de changement, activité et échéance ; orienter vers un partenaire.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 85,
+   "cells": {
+    "A": "Votre besoin",
+    "B": "Renouveler mon assurance professionnelle",
+    "E": "/besoins/renouvellement-assurance-professionnelle",
+    "F": "Page intention / LP de lead",
+    "G": "P1",
+    "H": "Qualifier la date d’échéance, le type d’assurance et les besoins renouvelés ; transmission au partenaire.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 86,
+   "cells": {
+    "A": "Votre besoin",
+    "B": "Assurance professionnelle après résiliation",
+    "E": "/besoins/assurance-apres-resiliation",
+    "F": "Page intention / LP de lead",
+    "G": "P2",
+    "H": "Qualifier la situation de résiliation et vérifier l’appétence des partenaires sans promettre une acceptation.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 87,
+   "cells": {
+    "A": "Votre besoin",
+    "B": "Assurer plusieurs établissements",
+    "E": "/besoins/assurance-multi-etablissements",
+    "F": "Page intention / LP de lead",
+    "G": "P2",
+    "H": "Qualifier le nombre de sites, les activités, locaux et besoins de couverture ; orienter si partenaires disponibles.",
+    "I": "Demander des devis",
+    "K": "Réutiliser une LP dédiée si disponible ; sinon mutualiser le parcours existant avec le besoin prérempli.",
+    "L": "LP à identifier",
+    "M": "Valider le périmètre des partenaires, la demande SEA, le formulaire, le tracking et le routage."
+   }
+  },
+  {
+   "row": 88,
+   "cells": {
+    "A": "Conseils et ressources",
+    "E": "/conseils",
+    "F": "Page rubrique",
+    "G": "P1",
+    "H": "Guides d’aide à la décision et prévention",
+    "I": "Lire les conseils",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 89,
+   "cells": {
+    "A": "Conseils et ressources",
+    "B": "Assurances obligatoires",
+    "E": "/conseils/assurances-obligatoires",
+    "F": "Guide",
+    "G": "P1",
+    "H": "Guide par activité, avec vérification réglementaire",
+    "I": "Voir les assurances",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 90,
+   "cells": {
+    "A": "Conseils et ressources",
+    "B": "Combien coûte une assurance pro ?",
+    "E": "/conseils/prix-assurance-pro",
+    "F": "Guide",
+    "G": "P1",
+    "H": "Comparer les facteurs de prix et les garanties selon le profil ; orienter vers les demandes de devis, sans promettre de tarifs instantanés.",
+    "I": "Voir les assurances",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 91,
+   "cells": {
+    "A": "Conseils et ressources",
+    "B": "RC pro ou multirisque ?",
+    "E": "/conseils/rc-pro-ou-multirisque",
+    "F": "Guide",
+    "G": "P1",
+    "H": "Comparer les besoins et garanties",
+    "I": "Voir les assurances",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 92,
+   "cells": {
+    "A": "Conseils et ressources",
+    "B": "Prévention des risques",
+    "E": "/conseils/prevention-risques",
+    "F": "Guide",
+    "G": "P2",
+    "H": "Bonnes pratiques : locaux, cyber, mobilité",
+    "I": "Voir les assurances",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 93,
+   "cells": {
+    "A": "Conseils et ressources",
+    "B": "FAQ assurance professionnelle",
+    "E": "/conseils/faq",
+    "F": "Guide",
+    "G": "P1",
+    "H": "Réponses aux questions fréquentes",
+    "I": "Voir les assurances",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 94,
+   "cells": {
+    "A": "Conseils et ressources",
+    "B": "Glossaire",
+    "E": "/conseils/glossaire",
+    "F": "Guide",
+    "G": "P2",
+    "H": "Définitions et termes de contrats",
+    "I": "Voir les assurances",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 95,
+   "cells": {
+    "A": "Devis et mise en relation",
+    "E": "/contact",
+    "F": "Page rubrique",
+    "G": "P1",
+    "H": "Entrée vers les formulaires de qualification des besoins, transmission aux partenaires assureurs et demande de contact.",
+    "I": "Demander des devis",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 96,
+   "cells": {
+    "A": "Devis et mise en relation",
+    "B": "Demander des devis",
+    "E": "/contact/devis",
+    "F": "Conversion",
+    "G": "P1",
+    "H": "Formulaire de qualification : activité, besoin, coordonnées, information sur la transmission au partenaire ; pas de devis garanti ou de souscription directe.",
+    "I": "Envoyer ma demande",
+    "K": "Raccorder les CTA au formulaire LP et organiser le routage des demandes qualifiées.",
+    "L": "Parcours à identifier",
+    "M": "Tester l’information sur les destinataires, la transmission, la confirmation et la mesure des leads."
+   }
+  },
+  {
+   "row": 97,
+   "cells": {
+    "A": "Devis et mise en relation",
+    "B": "Être rappelé",
+    "E": "/contact/rappel",
+    "F": "Conversion",
+    "G": "P1",
+    "H": "Demande de rappel par un partenaire ou par le service d’orientation selon le parcours réel.",
+    "I": "Être rappelé",
+    "K": "Raccorder le CTA au formulaire ou parcours SEA existant, si pertinent.",
+    "L": "Parcours à identifier",
+    "M": "Tester formulaire, page de confirmation, consentement et mesure des conversions."
+   }
+  },
+  {
+   "row": 98,
+   "cells": {
+    "A": "Devis et mise en relation",
+    "B": "Diagnostic des besoins en assurance",
+    "E": "/contact/diagnostic-assurances",
+    "F": "Conversion",
+    "G": "P1",
+    "H": "Parcours indicatif : activité, taille, locaux, risques et besoins ; orienter vers les LP adaptées. Proposer les besoins complémentaires au choix de l’utilisateur.",
+    "I": "Identifier mes besoins",
+    "K": "Formulaire progressif mutualisé ; préremplir les champs connus, séparer les demandes complémentaires et confirmer la transmission aux partenaires.",
+    "L": "Parcours à développer",
+    "M": "Mesurer abandon par étape, validation, acceptation et routage ; information sur destinataires et accord adapté."
+   }
+  },
+  {
+   "row": 99,
+   "cells": {
+    "A": "Aide et contact",
+    "E": "/assistance",
+    "F": "Page rubrique",
+    "G": "P2",
+    "H": "Assistance limitée aux demandes de mise en relation et questions sur le fonctionnement du comparateur.",
+    "I": "Contacter Comparateur Pro",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 100,
+   "cells": {
+    "A": "Aide et contact",
+    "B": "Suivre ma demande",
+    "E": "/assistance/suivi-demande",
+    "F": "Service",
+    "G": "P2",
+    "H": "Informations sur les prochaines étapes et contact du service pour une demande transmise ; suivi en ligne uniquement si disponible.",
+    "I": "Contacter Comparateur Pro",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 101,
+   "cells": {
+    "A": "Aide et contact",
+    "B": "À qui déclarer un sinistre ?",
+    "E": "/assistance/qui-contacter-sinistre",
+    "F": "Guide",
+    "G": "P2",
+    "H": "Indiquer que les déclarations, l’instruction et l’indemnisation relèvent de l’assureur ou de son gestionnaire ; orienter vers le contact du contrat.",
+    "I": "Contacter mon assureur",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 102,
+   "cells": {
+    "A": "Aide et contact",
+    "B": "Où obtenir mes attestations et contrats ?",
+    "E": "/assistance/attestations-contrats",
+    "F": "Guide",
+    "G": "P2",
+    "H": "Orienter vers l’assureur ou son intermédiaire désigné ; Comparateur Pro ne délivre pas d’attestation ni de contrat.",
+    "I": "Contacter mon assureur",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 103,
+   "cells": {
+    "A": "Aide et contact",
+    "B": "Nous contacter",
+    "E": "/assistance/nous-contacter",
+    "F": "Service",
+    "G": "P1",
+    "H": "Contact de Comparateur Pro pour questions sur le service ou l’envoi d’une demande, pas pour la gestion de contrats.",
+    "I": "Contacter Comparateur Pro",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 104,
+   "cells": {
+    "A": "À propos et informations légales",
+    "E": "/informations",
+    "F": "Page rubrique",
+    "G": "P1",
+    "H": "Réassurance et transparence",
+    "I": "Nous contacter",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 105,
+   "cells": {
+    "A": "À propos et informations légales",
+    "B": "Qui sommes-nous ?",
+    "E": "/informations/qui-sommes-nous",
+    "F": "Information",
+    "G": "P1",
+    "H": "Présentation de Comparateur Pro comme plateforme de génération de leads et mise en relation avec des assureurs partenaires ; préciser son rôle réel.",
+    "I": "Comprendre le service",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 106,
+   "cells": {
+    "A": "À propos et informations légales",
+    "B": "Comment fonctionne Comparateur Pro ?",
+    "E": "/informations/fonctionnement",
+    "F": "Information",
+    "G": "P1",
+    "H": "Expliquer le parcours : qualification de la demande, transmission aux partenaires, prise de contact ; transparence sur le périmètre et l’absence de souscription directe.",
+    "I": "Demander des devis",
+    "K": "Page de réassurance reliée à tous les formulaires.",
+    "L": "Hors mapping LP direct",
+    "M": "Valider le fonctionnement réel et éviter toute promesse de comparaison instantanée."
+   }
+  },
+  {
+   "row": 107,
+   "cells": {
+    "A": "À propos et informations légales",
+    "B": "Partenaires et transparence",
+    "E": "/informations/partenaires-transparence",
+    "F": "Information",
+    "G": "P1",
+    "H": "Présenter le périmètre des partenaires, les modalités de mise en relation, de référencement et de rémunération selon le modèle réel ; critères de classement si applicables.",
+    "I": "Comprendre le service",
+    "K": "Lien visible depuis les formulaires et le pied de page.",
+    "L": "Hors mapping LP direct",
+    "M": "Valider les informations et mentions applicables avec l’équipe juridique."
+   }
+  },
+  {
+   "row": 108,
+   "cells": {
+    "A": "À propos et informations légales",
+    "B": "Mentions légales",
+    "E": "/informations/mentions-legales",
+    "F": "Information",
+    "G": "P1",
+    "H": "Identité de l’éditeur, rôle et statut juridique réel, mentions applicables à valider ; ne pas présenter Comparateur Pro comme assureur.",
+    "I": "Nous contacter",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 109,
+   "cells": {
+    "A": "À propos et informations légales",
+    "B": "Politique de confidentialité",
+    "E": "/informations/confidentialite",
+    "F": "Information",
+    "G": "P1",
+    "H": "Information sur les données collectées et leur transmission aux partenaires, finalités, destinataires et droits ; à valider avec le responsable de traitement.",
+    "I": "Nous contacter",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 110,
+   "cells": {
+    "A": "À propos et informations légales",
+    "B": "Gestion des cookies",
+    "E": "/informations/cookies",
+    "F": "Information",
+    "G": "P1",
+    "H": "Choix et préférences de consentement",
+    "I": "Nous contacter",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 111,
+   "cells": {
+    "A": "À propos et informations légales",
+    "B": "Réclamations et médiation",
+    "E": "/informations/reclamations",
+    "F": "Information",
+    "G": "P1",
+    "H": "Réclamations relatives au service de mise en relation ; distinguer les réclamations relatives au contrat, à adresser à l’assureur. Procédure à valider.",
+    "I": "Nous contacter",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  },
+  {
+   "row": 112,
+   "cells": {
+    "A": "À propos et informations légales",
+    "B": "Accessibilité",
+    "E": "/informations/accessibilite",
+    "F": "Information",
+    "G": "P2",
+    "H": "Informations d’accessibilité à adapter au site",
+    "I": "Nous contacter",
+    "K": "Page de navigation, service ou contenu ; lien vers les LP pertinentes si utile.",
+    "L": "Hors mapping LP direct",
+    "M": "Vérifier le maillage et éviter les redirections inutiles."
+   }
+  }
+ ],
+ "Benchmark et recommandations": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Recommandation",
+    "C": "Menu : Assurances à comparer | Votre métier | Votre entreprise | Votre besoin | Conseils. Accès direct aux LP via méga-menu et raccourcis ; CTA : Demander des devis."
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "P1 – lancement",
+    "C": "56 pages prioritaires proposées. À valider selon les offres des partenaires et les performances."
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "P2 – enrichissement",
+    "C": "55 extensions possibles. À prioriser selon la demande SEA, l’acceptation et la rentabilité des leads."
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "Architecture SEO",
+    "C": "Une URL canonique par produit, liens depuis les pages métiers et profils ; éviter le contenu dupliqué. Les URLs sont des propositions."
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "Intégration des LP SEA",
+    "C": "Rattacher les LP à l’univers et à l’offre correspondante, en conservant leurs URL et paramètres SEA. La colonne E reste une URL cible indicative ; la colonne J contient les URL SEA existantes."
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "Inventaire des LP",
+    "C": "4 LP fournies (protection sociale individuelle TNS, protection sociale collective, agriculteur, IARD conseil) : rapprochement effectué sur la base des intitulés et URLs. Contenu et parcours à valider avant intégration."
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "Navigation et conversion",
+    "C": "Accueil et rubriques = orientation ; LP = qualification et collecte de leads transmis aux assureurs partenaires. Les assureurs établissent les conditions de l’offre et gèrent les contrats."
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "Migration éventuelle",
+    "C": "Si une URL doit changer, établir une correspondance ancienne/nouvelle URL ; vérifier les campagnes, les paramètres de suivi, les redirections et le fonctionnement des formulaires avant publication."
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "Indexation",
+    "C": "Décider au cas par cas si une LP mérite d’être indexée ou doit rester dédiée aux campagnes. Contrôler les doublons, les liens internes et les pages canoniques."
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "Recette SEA",
+    "C": "Vérifier les liens et destinations publicitaires, la mesure des leads, le consentement, le suivi des conversions et l’affichage mobile ; ne pas modifier les campagnes avant validation."
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": "Loi Madelin – fiscalité",
+    "B": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006307458",
+    "C": "Article 154 bis du CGI : conditions de déduction des cotisations, dont certaines garanties de santé et de prévoyance. Validation juridique des contenus avant publication."
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": "Retraite Madelin",
+    "B": "https://www.impots.gouv.fr/particulier/questions/je-cotise-un-contrat-madelin-quel-est-mon-avantage-fiscal",
+    "C": "Les anciens contrats de retraite Madelin ne sont plus commercialisés depuis octobre 2020 ; distinguer les contrats en cours et le PER individuel."
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "Positionnement Comparateur Pro",
+    "C": "Génération de leads qualifiés pour des assureurs partenaires ; ne pas se présenter comme assureur, promettre des devis instantanés ou un comparatif exhaustif sans capacité avérée."
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": "Transparence du service",
+    "B": "https://www.economie.gouv.fr/particuliers/emprunter-et-sassurer/comparateurs-en-ligne-quelles-sont-les-obligations-dinformation",
+    "C": "Référence sur la transparence des comparateurs ; vérifier les obligations applicables au modèle B2B et au rôle juridique réel de Comparateur Pro."
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "Hiérarchie à quatre niveaux",
+    "C": "Trois univers dans Assurances à comparer. Deux nouvelles pages univers (activité et protection sociale) et promotion de la page Épargne, retraite et patrimoine déjà existante. Ne pas modifier les URL des offres ni des LP existantes. Accès direct aux offres via le méga-menu."
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": "Segmentation des locaux professionnels",
+    "C": "Quatre sous-pages : local commercial, entrepôt, usine et bureaux. Formulaire mutualisé avec type de local prérempli ; routage selon les critères d’acceptation des partenaires. Priorités indicatives ; vérifier les LP existantes et la demande SEA."
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": "Optimisation de la génération de leads",
+    "C": "Entrée Votre besoin et raccourcis vers les pages existantes ; diagnostic progressif ; distinction individuelle/collective ; nouveaux secteurs et intentions à valider. Voir onglets Parcours par besoin et Pilotage des leads."
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": "Pilotage économique",
+    "C": "Mesurer les leads acceptés et facturables, pas uniquement les formulaires ; renseigner des données comparables par période et LP. Priorités indicatives faute de données SEA et critères partenaires."
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": "Source Google Ads",
+    "B": "https://support.google.com/google-ads/answer/2998031",
+    "C": "Mesure des conversions qualifiées après le formulaire, avec mise en œuvre du suivi et de la transmission des données à valider."
+   }
+  }
+ ],
+ "Parcours par besoin": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Entrée / raccourci",
+    "B": "Destination proposée (existante dans l’arborescence)",
+    "C": "LP SEA existante (si connue)",
+    "D": "Priorité",
+    "E": "Qualification / CTA"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Assurer mon entreprise",
+    "B": "/assurances/activite-professionnelle",
+    "D": "P1",
+    "E": "Orienter par risque et métier ; demander des devis."
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "Assurer mes locaux",
+    "B": "/assurances/multirisque-pro/locaux-professionnels",
+    "D": "P1",
+    "E": "Type de local, propriétaire/locataire, activité ; formulaire prérempli."
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "Couvrir ma responsabilité",
+    "B": "/assurances/rc-pro",
+    "D": "P1",
+    "E": "Activité, nature du risque, garanties recherchées."
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "Protéger mes salariés",
+    "B": "/assurances/sante-prevoyance/protection-sociale-collective",
+    "C": "https://www.comparateurpro.fr/protection-sociale-collective/?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "D": "P1",
+    "E": "Effectif, besoins santé/prévoyance, échéance."
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "Me protéger en tant que dirigeant",
+    "B": "/assurances/sante-prevoyance",
+    "C": "https://www.comparateurpro.fr/assurance-tns-pro-v2-adw?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "D": "P1",
+    "E": "Statut du dirigeant, protection santé/prévoyance ; distinguer PER."
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "Préparer ma retraite",
+    "B": "/assurances/epargne-retraite/per-individuel",
+    "D": "P1",
+    "E": "Orienter vers la LP PER si disponible ; demander un rendez-vous."
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "Changer d’assurance",
+    "B": "/besoins/changer-assurance-professionnelle",
+    "D": "P1",
+    "E": "Contrat, raison, échéance et besoin."
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "Renouveler mon assurance",
+    "B": "/besoins/renouvellement-assurance-professionnelle",
+    "D": "P1",
+    "E": "Échéance et type de contrat."
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "Créer mon entreprise",
+    "B": "/entreprises/creation-entreprise",
+    "D": "P1",
+    "E": "Statut, activité, date de création, locaux et besoins."
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": "Comparer les tarifs",
+    "B": "/conseils/prix-assurance-pro",
+    "D": "P1",
+    "E": "Orienter vers les devis existants ; aucune promesse de prix instantané."
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": "Assurance après résiliation",
+    "B": "/besoins/assurance-apres-resiliation",
+    "D": "P2",
+    "E": "Vérifier l’appétence partenaire et les critères de qualification."
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "Assurer plusieurs établissements",
+    "B": "/besoins/assurance-multi-etablissements",
+    "D": "P2",
+    "E": "Nombre et type de sites, risque, multi-établissements."
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": "Diagnostic des besoins",
+    "B": "/contact/diagnostic-assurances",
+    "D": "P1",
+    "E": "Étape 1 activité ; 2 taille et statut ; 3 locaux, besoins ; 4 coordonnées et transmission ; confirmation."
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "Besoin complémentaire (optionnel)",
+    "B": "/contact/diagnostic-assurances",
+    "D": "P1",
+    "E": "Proposer des besoins complémentaires pertinents, non présélectionnés ; demande distincte selon information et accord."
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": "Règle UX",
+    "E": "Raccourcis depuis l’accueil et méga-menu ; pas de page dupliquée par raccourci. Accès direct aux LP SEA."
+   }
+  }
+ ],
+ "Pilotage des leads": [
+  {
+   "row": 1,
+   "cells": {
+    "A": "Parcours / offre",
+    "B": "Priorité",
+    "C": "URL proposée",
+    "D": "URL LP SEA existante",
+    "E": "Période",
+    "F": "Volume recherche (mensuel)",
+    "G": "Partenaires actifs",
+    "H": "Clics SEA",
+    "I": "Dépense média (€)",
+    "J": "Leads collectés",
+    "K": "Leads acceptés",
+    "L": "Leads facturés",
+    "M": "Prix net / lead (€)",
+    "N": "Autres coûts variables (€)",
+    "O": "CPC (€)",
+    "P": "Tx conversion",
+    "Q": "CPL collecté (€)",
+    "R": "Tx acceptation",
+    "S": "CPL accepté (€)",
+    "T": "CA leads (€)",
+    "U": "Marge contributive (€)",
+    "V": "Taux de marge"
+   }
+  },
+  {
+   "row": 2,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Responsabilité civile professionnelle",
+    "B": "P1",
+    "C": "/assurances/rc-pro",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 3,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Responsabilité civile professionnelle › RC exploitation",
+    "B": "P2",
+    "C": "/assurances/rc-pro/rc-exploitation",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 4,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Responsabilité civile professionnelle › RC des dirigeants",
+    "B": "P2",
+    "C": "/assurances/rc-pro/rc-dirigeants",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 5,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Responsabilité civile professionnelle › Responsabilité civile médicale",
+    "B": "P2",
+    "C": "/assurances/rc-pro/rc-medicale",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 6,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Multirisque professionnelle",
+    "B": "P1",
+    "C": "/assurances/multirisque-pro",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 7,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Multirisque professionnelle › Perte d’exploitation",
+    "B": "P2",
+    "C": "/assurances/multirisque-pro/perte-exploitation",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 8,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Multirisque professionnelle › Matériel et marchandises",
+    "B": "P2",
+    "C": "/assurances/multirisque-pro/materiel-marchandises",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 9,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance des locaux professionnels",
+    "B": "P1",
+    "C": "/assurances/multirisque-pro/locaux-professionnels",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 10,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance des locaux professionnels › Assurance local commercial",
+    "B": "P1",
+    "C": "/assurances/multirisque-pro/locaux-professionnels/local-commercial",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 11,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance des locaux professionnels › Assurance entrepôt",
+    "B": "P1",
+    "C": "/assurances/multirisque-pro/locaux-professionnels/entrepot",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 12,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance des locaux professionnels › Assurance usine et locaux industriels",
+    "B": "P2",
+    "C": "/assurances/multirisque-pro/locaux-professionnels/usine-locaux-industriels",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 13,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance des locaux professionnels › Assurance bureaux",
+    "B": "P1",
+    "C": "/assurances/multirisque-pro/locaux-professionnels/bureaux",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 14,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance des locaux professionnels › Assurance propriétaire non occupant (PNO professionnel)",
+    "B": "P2",
+    "C": "/assurances/multirisque-pro/locaux-professionnels/pno-professionnel",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 15,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance construction",
+    "B": "P1",
+    "C": "/assurances/construction",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 16,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance construction › Assurance décennale",
+    "B": "P1",
+    "C": "/assurances/construction/decennale",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 17,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance construction › Tous risques chantier",
+    "B": "P2",
+    "C": "/assurances/construction/tous-risques-chantier",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 18,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance construction › Dommages-ouvrage",
+    "B": "P2",
+    "C": "/assurances/construction/dommages-ouvrage",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 19,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance véhicules professionnels",
+    "B": "P1",
+    "C": "/assurances/vehicules-pro",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 20,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance véhicules professionnels › Auto et utilitaire professionnel",
+    "B": "P2",
+    "C": "/assurances/vehicules-pro/auto-utilitaire",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 21,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance véhicules professionnels › Flotte automobile",
+    "B": "P2",
+    "C": "/assurances/vehicules-pro/flotte-automobile",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 22,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Assurance véhicules professionnels › Marchandises transportées",
+    "B": "P2",
+    "C": "/assurances/vehicules-pro/marchandises-transportees",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 23,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Cyberassurance",
+    "B": "P1",
+    "C": "/assurances/cyber",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 24,
+   "cells": {
+    "A": "Assurances à comparer › Assurances de l’activité professionnelle › Protection juridique professionnelle",
+    "B": "P1",
+    "C": "/assurances/protection-juridique",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 25,
+   "cells": {
+    "A": "Assurances à comparer › Protection sociale › Protection sociale individuelle (TNS)",
+    "B": "P1",
+    "C": "/assurances/sante-prevoyance",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 26,
+   "cells": {
+    "A": "Assurances à comparer › Protection sociale › Protection sociale individuelle (TNS) › Loi Madelin – protection sociale des TNS",
+    "B": "P1",
+    "C": "/assurances/sante-prevoyance/loi-madelin",
+    "D": "https://www.comparateurpro.fr/assurance-tns-pro-v2-adw?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 27,
+   "cells": {
+    "A": "Assurances à comparer › Protection sociale › Protection sociale individuelle (TNS) › Santé des indépendants",
+    "B": "P2",
+    "C": "/assurances/sante-prevoyance/sante-independants",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 28,
+   "cells": {
+    "A": "Assurances à comparer › Protection sociale › Protection sociale individuelle (TNS) › Prévoyance des indépendants",
+    "B": "P2",
+    "C": "/assurances/sante-prevoyance/prevoyance-independants",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 29,
+   "cells": {
+    "A": "Assurances à comparer › Protection sociale › Protection sociale individuelle (TNS) › Prévoyance du dirigeant",
+    "B": "P2",
+    "C": "/assurances/sante-prevoyance/prevoyance-dirigeant",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 30,
+   "cells": {
+    "A": "Assurances à comparer › Protection sociale › Protection sociale collective",
+    "B": "P1",
+    "C": "/assurances/sante-prevoyance/protection-sociale-collective",
+    "D": "https://www.comparateurpro.fr/protection-sociale-collective/?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 31,
+   "cells": {
+    "A": "Assurances à comparer › Protection sociale › Protection sociale collective › Mutuelle collective",
+    "B": "P1",
+    "C": "/assurances/sante-prevoyance/mutuelle-collective",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 32,
+   "cells": {
+    "A": "Assurances à comparer › Protection sociale › Protection sociale collective › Prévoyance collective",
+    "B": "P2",
+    "C": "/assurances/sante-prevoyance/prevoyance-collective",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 33,
+   "cells": {
+    "A": "Assurances à comparer › Épargne, retraite et patrimoine › Retraite individuelle (PERin)",
+    "B": "P1",
+    "C": "/assurances/epargne-retraite/per-individuel",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 34,
+   "cells": {
+    "A": "Assurances à comparer › Épargne, retraite et patrimoine › Gestion de patrimoine des dirigeants",
+    "B": "P1",
+    "C": "/assurances/epargne-retraite/gestion-patrimoine-dirigeants",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 35,
+   "cells": {
+    "A": "Assurances à comparer › Épargne, retraite et patrimoine › Épargne salariale",
+    "B": "P2",
+    "C": "/assurances/epargne-retraite/epargne-salariale",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 36,
+   "cells": {
+    "A": "Assurances à comparer › Épargne, retraite et patrimoine › Retraite collective",
+    "B": "P2",
+    "C": "/assurances/epargne-retraite/retraite-collective",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 37,
+   "cells": {
+    "A": "Votre métier › Bâtiment et travaux publics",
+    "B": "P1",
+    "C": "/metiers/btp",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 38,
+   "cells": {
+    "A": "Votre métier › Bâtiment et travaux publics › Plombier-chauffagiste",
+    "B": "P2",
+    "C": "/metiers/btp/plombier",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 39,
+   "cells": {
+    "A": "Votre métier › Bâtiment et travaux publics › Électricien",
+    "B": "P2",
+    "C": "/metiers/btp/electricien",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 40,
+   "cells": {
+    "A": "Votre métier › Bâtiment et travaux publics › Maçon",
+    "B": "P2",
+    "C": "/metiers/btp/macon",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 41,
+   "cells": {
+    "A": "Votre métier › Bâtiment et travaux publics › Peintre",
+    "B": "P2",
+    "C": "/metiers/btp/peintre",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 42,
+   "cells": {
+    "A": "Votre métier › Commerce de proximité",
+    "B": "P1",
+    "C": "/metiers/commerces",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 43,
+   "cells": {
+    "A": "Votre métier › Commerce de proximité › Boulangerie-pâtisserie",
+    "B": "P2",
+    "C": "/metiers/commerces/boulangerie",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 44,
+   "cells": {
+    "A": "Votre métier › Commerce de proximité › Commerce alimentaire",
+    "B": "P2",
+    "C": "/metiers/commerces/commerce-alimentaire",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 45,
+   "cells": {
+    "A": "Votre métier › Commerce de gros et distribution B2B",
+    "B": "P2",
+    "C": "/metiers/commerce-de-gros",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 46,
+   "cells": {
+    "A": "Votre métier › Hôtellerie et restauration",
+    "B": "P1",
+    "C": "/metiers/hotellerie-restauration",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 47,
+   "cells": {
+    "A": "Votre métier › Hôtellerie et restauration › Restaurant",
+    "B": "P2",
+    "C": "/metiers/hotellerie-restauration/restaurant",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 48,
+   "cells": {
+    "A": "Votre métier › Hôtellerie et restauration › Hôtel",
+    "B": "P2",
+    "C": "/metiers/hotellerie-restauration/hotel",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 49,
+   "cells": {
+    "A": "Votre métier › Artisanat",
+    "B": "P2",
+    "C": "/metiers/artisanat",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 50,
+   "cells": {
+    "A": "Votre métier › Artisanat › Coiffure et esthétique",
+    "B": "P2",
+    "C": "/metiers/artisanat/coiffure-esthetique",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 51,
+   "cells": {
+    "A": "Votre métier › Industrie",
+    "B": "P1",
+    "C": "/metiers/industrie",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 52,
+   "cells": {
+    "A": "Votre métier › Services, conseil et numérique",
+    "B": "P1",
+    "C": "/metiers/services-conseil",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 53,
+   "cells": {
+    "A": "Votre métier › Services, conseil et numérique › Consultant",
+    "B": "P1",
+    "C": "/metiers/services-conseil/consultant",
+    "D": "https://www.comparateurpro.fr/assurance-consultant-societe-conseil-v2/?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 54,
+   "cells": {
+    "A": "Votre métier › Services, conseil et numérique › Freelance informatique",
+    "B": "P2",
+    "C": "/metiers/services-conseil/freelance-informatique",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 55,
+   "cells": {
+    "A": "Votre métier › Services, conseil et numérique › Agence de communication",
+    "B": "P2",
+    "C": "/metiers/services-conseil/agence-communication",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 56,
+   "cells": {
+    "A": "Votre métier › Santé et professions libérales",
+    "B": "P1",
+    "C": "/metiers/sante-professions-liberales",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 57,
+   "cells": {
+    "A": "Votre métier › Santé et professions libérales › Professionnels de santé",
+    "B": "P2",
+    "C": "/metiers/sante-professions-liberales/professionnels-sante",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 58,
+   "cells": {
+    "A": "Votre métier › Santé et professions libérales › Professions du droit et du chiffre",
+    "B": "P2",
+    "C": "/metiers/sante-professions-liberales/droit-chiffre",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 59,
+   "cells": {
+    "A": "Votre métier › Immobilier",
+    "B": "P2",
+    "C": "/metiers/immobilier",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 60,
+   "cells": {
+    "A": "Votre métier › Immobilier › Syndics et gestionnaires immobiliers",
+    "B": "P2",
+    "C": "/metiers/immobilier/syndics-gestionnaires",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 61,
+   "cells": {
+    "A": "Votre métier › Transport et logistique",
+    "B": "P2",
+    "C": "/metiers/transport-logistique",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 62,
+   "cells": {
+    "A": "Votre métier › Transport et logistique › Taxi et VTC",
+    "B": "P2",
+    "C": "/metiers/transport-logistique/taxi-vtc",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 63,
+   "cells": {
+    "A": "Votre métier › Associations",
+    "B": "P2",
+    "C": "/metiers/associations",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 64,
+   "cells": {
+    "A": "Votre métier › Agriculture",
+    "B": "P1",
+    "C": "/metiers/agriculture",
+    "D": "https://www.comparateurpro.fr/assurance/agriculteur?ltm_source=ADW&ltm_category=462&ltm_typ=typ-categories",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 65,
+   "cells": {
+    "A": "Votre métier › Garages et professionnels de l’automobile",
+    "B": "P2",
+    "C": "/metiers/garages-automobile",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 66,
+   "cells": {
+    "A": "Votre métier › E-commerce",
+    "B": "P2",
+    "C": "/metiers/e-commerce",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 67,
+   "cells": {
+    "A": "Votre métier › Franchisés",
+    "B": "P2",
+    "C": "/metiers/franchises",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 68,
+   "cells": {
+    "A": "Votre métier › Entreprises de nettoyage",
+    "B": "P2",
+    "C": "/metiers/nettoyage",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 69,
+   "cells": {
+    "A": "Votre métier › Entreprises de sécurité",
+    "B": "P2",
+    "C": "/metiers/securite",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 70,
+   "cells": {
+    "A": "Votre métier › Organismes de formation",
+    "B": "P2",
+    "C": "/metiers/formation",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 71,
+   "cells": {
+    "A": "Votre entreprise › Micro-entrepreneurs et freelances",
+    "B": "P1",
+    "C": "/entreprises/micro-entrepreneurs",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 72,
+   "cells": {
+    "A": "Votre entreprise › Créateurs d’entreprise",
+    "B": "P1",
+    "C": "/entreprises/creation-entreprise",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 73,
+   "cells": {
+    "A": "Votre entreprise › TPE et PME",
+    "B": "P1",
+    "C": "/entreprises/tpe-pme",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 74,
+   "cells": {
+    "A": "Votre entreprise › ETI et grandes entreprises",
+    "B": "P2",
+    "C": "/entreprises/eti-grandes-entreprises",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 75,
+   "cells": {
+    "A": "Votre besoin › Changer d’assurance professionnelle",
+    "B": "P1",
+    "C": "/besoins/changer-assurance-professionnelle",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 76,
+   "cells": {
+    "A": "Votre besoin › Renouveler mon assurance professionnelle",
+    "B": "P1",
+    "C": "/besoins/renouvellement-assurance-professionnelle",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 77,
+   "cells": {
+    "A": "Votre besoin › Assurance professionnelle après résiliation",
+    "B": "P2",
+    "C": "/besoins/assurance-apres-resiliation",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 78,
+   "cells": {
+    "A": "Votre besoin › Assurer plusieurs établissements",
+    "B": "P2",
+    "C": "/besoins/assurance-multi-etablissements",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 79,
+   "cells": {
+    "A": "Devis et mise en relation › Demander des devis",
+    "B": "P1",
+    "C": "/contact/devis",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 80,
+   "cells": {
+    "A": "Devis et mise en relation › Être rappelé",
+    "B": "P1",
+    "C": "/contact/rappel",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 81,
+   "cells": {
+    "A": "Devis et mise en relation › Diagnostic des besoins en assurance",
+    "B": "P1",
+    "C": "/contact/diagnostic-assurances",
+    "O": null,
+    "P": null,
+    "Q": null,
+    "R": null,
+    "S": null,
+    "T": null,
+    "U": null,
+    "V": null
+   }
+  },
+  {
+   "row": 200,
+   "cells": {}
+  }
+ ]
+}

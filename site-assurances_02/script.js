@@ -24,7 +24,7 @@
     smsEndpoint: standardSmsEndpointDefault,
     requireSmsVerification: true,
     gtmId: 'GTM-53SH7D7F',
-    privacyUrl: 'https://www.comparateurpro.fr/politique-de-confidentialite-donnees-personnelles/'
+    privacyUrl: 'confidentialite.html'
   }, window.COMPARATEURPRO_CONFIG || {});
   const nav = document.querySelector('#navigation');
   const mobileToggle = document.querySelector('.menu-toggle');
@@ -158,12 +158,11 @@
         const destination = new URL(raw, window.location.href);
         if (destination.origin !== window.location.origin) return;
         const linkTracking = { ...tracking, ...readUrlTracking(destination.href) };
+        // D1 (14/12/2026) : les paramètres de campagne sont conservés dans la navigation interne
+        // avec ou sans consentement pour préserver l'attribution SEA ; la transmission au CRM et
+        // les événements analytics restent filtrés par le consentement au moment de l'envoi.
         trackingKeys.forEach(key => {
-          const consented = marketingTrackingKeys.includes(key)
-            ? window.COMPARATEURPRO_MARKETING_CONSENT === true
-            : window.COMPARATEURPRO_ANALYTICS_CONSENT === true;
-          if (consented && !destination.searchParams.has(key) && linkTracking[key]) destination.searchParams.set(key, linkTracking[key]);
-          if (!consented) destination.searchParams.delete(key);
+          if (!destination.searchParams.has(key) && linkTracking[key]) destination.searchParams.set(key, linkTracking[key]);
         });
         link.href = destination.pathname + destination.search + destination.hash;
       } catch (_) { /* Keep malformed/external links untouched; validation reports local link problems separately. */ }
@@ -172,10 +171,7 @@
   const refreshTrackingConsent = () => {
     const stored = {};
     trackingKeys.forEach(key => {
-      const consented = marketingTrackingKeys.includes(key)
-        ? window.COMPARATEURPRO_MARKETING_CONSENT === true
-        : window.COMPARATEURPRO_ANALYTICS_CONSENT === true;
-      if (consented && tracking[key]) stored[key] = tracking[key];
+      if (tracking[key]) stored[key] = tracking[key];
     });
     try { sessionStorage.setItem(trackingStorageKey, JSON.stringify(stored)); } catch (_) { /* Session storage may be disabled. */ }
     decorateInternalLinks();
@@ -249,6 +245,8 @@
     }
   };
 
+  // Page d'information, légale ou de service : marquée explicitement data-lead-form="off".
+  const noLeadFormPage = document.body?.dataset?.leadForm === 'off';
   const topicDataElement = document.getElementById('topic-form-data');
   let topicFormData = null;
   if (topicDataElement) {
@@ -272,7 +270,13 @@
   const needsFields = configuredFields[needsFieldIndex] || configuredFields[0] || '';
   const solutionsFields = configuredFields.filter((_, index) => index !== needsFieldIndex).join('');
 
-  const formAnchor = document.createElement('section');
+  let formAnchor;
+  if (noLeadFormPage) {
+    // Page d'information, légale ou de service : aucun formulaire de lead n'est injecté.
+    formAnchor = document.querySelector('#demande') || document.querySelector('.page-hero-conversion-anchor') || null;
+    if (formAnchor) formAnchor.classList.add('conversion-anchor-only');
+  } else {
+  formAnchor = document.createElement('section');
   formAnchor.className = 'compare-form-section in-hero-form';
   formAnchor.id = 'demande';
   formAnchor.setAttribute('aria-labelledby', 'lead-form-label');
@@ -298,9 +302,19 @@
     </form>
   </div>`;
 
+  }
+  // Sur une page sans formulaire, le CTA d'en-tête renvoie vers la page de préparation de demande.
+  if (noLeadFormPage) {
+    document.querySelectorAll('.header-compare, .conversion-cta-button, .sticky-compare-cta').forEach(link => {
+      if (link.getAttribute('href') === '#demande') link.setAttribute('href', 'devis.html');
+    });
+  }
   const detailHero = document.querySelector('.page-hero .page-hero-content');
   const homeHeroGrid = document.querySelector('.c-stage--with-navigation .c-stage__content__grid');
-  if (detailHero) {
+  const hasLeadForm = Boolean(formAnchor && formAnchor.querySelector('form'));
+  if (!hasLeadForm) {
+    // Page sans formulaire : on poursuit uniquement avec les comportements transverses (menu, tracking).
+  } else if (detailHero) {
     const copy = document.createElement('div');
     copy.className = 'page-hero-copy';
     while (detailHero.firstChild) copy.append(detailHero.firstChild);
@@ -318,359 +332,367 @@
     if (placement) placement.insertAdjacentElement('afterend', formAnchor);
   }
 
-  const form = formAnchor.querySelector('form');
-  form.querySelectorAll('.form-step input, .form-step select').forEach(field => {
-    field.required = true;
-    const label = field.id ? form.querySelector(`label[for="${field.id}"]`) : null;
-    if (label && !label.querySelector('[aria-hidden="true"]')) {
-      const requiredMark = document.createElement('span');
-      requiredMark.setAttribute('aria-hidden', 'true');
-      requiredMark.textContent = ' *';
-      label.append(requiredMark);
-    }
-  });
-  const leadConfig = window.COMPARATEURPRO_CONFIG || {};
-  const crmEndpoint = leadConfig.crmEndpoint || standardCrmEndpointDefault;
-  const sheetsEndpoint = leadConfig.sheetsEndpoint || standardSheetsEndpointDefault;
-  const crmMode = leadConfig.crmMode || 'nocors';
-  const crmSuffixByForm = {
-    'protection-activite.html': 'b',
-    'assurance-dirigeant.html': 'c',
-    'assurance-salaries.html': 'd',
-    'assurance-credit.html': 'e',
-    'outre-mer.html': 'f'
-  };
-  const breadcrumbLinks = [...document.querySelectorAll('.page-breadcrumb a[href]')];
-  const breadcrumbCrmSuffix = breadcrumbLinks
-    .map(link => new URL(link.href, window.location.href).pathname.split('/').pop())
-    .map(parentPage => crmSuffixByForm[parentPage])
-    .find(Boolean);
-  const crmSuffix = crmSuffixByForm[pageName] || breadcrumbCrmSuffix || 'a';
-  const crmFormIdBase = leadConfig.crmFormIdBase || 'a90175559945824';
-  const defaultCrmFormId = `${crmFormIdBase}${crmSuffix}`;
-  const crmFormId = (leadConfig.crmFormIds && leadConfig.crmFormIds[pageConfig.category]) || leadConfig.crmFormId || defaultCrmFormId;
-  const privacyLink = formAnchor.querySelector('#lead-privacy');
-  if (privacyLink) {
-    if (leadConfig.privacyUrl) {
-      try {
-        const privacyAddress = new URL(leadConfig.privacyUrl, window.location.href);
-        if (privacyAddress.protocol === 'https:' || privacyAddress.origin === window.location.origin) privacyLink.href = privacyAddress.href;
-        else throw new Error('URL de confidentialité invalide');
-      } catch (_) { privacyLink.removeAttribute('href'); privacyLink.textContent = 'notice de confidentialité non publiée'; }
-    } else { privacyLink.removeAttribute('href'); privacyLink.textContent = 'notice de confidentialité non publiée'; }
-  }
-  const smsRequiredByConfig = leadConfig.requireSmsVerification !== false;
-  const smsConfigured = !smsRequiredByConfig || Boolean(leadConfig.smsEndpoint || window.SMS_VERIFICATION_CONFIG?.apiUrl);
-  const crmCanConfirm = Boolean(crmEndpoint && crmFormId && crmMode === 'cors');
-  const integrationReady = Boolean((sheetsEndpoint || crmCanConfirm) && smsConfigured && privacyLink?.hasAttribute('href'));
-  const contactStep = form.querySelector('[data-step="2"]');
-  const unavailableNote = form.querySelector('#form-unavailable-note');
-  if (!integrationReady) {
-    contactStep.querySelectorAll('input, select, textarea').forEach(field => { field.disabled = true; });
-    form.querySelector('.form-submit').disabled = true;
-  } else {
-    unavailableNote.hidden = true;
-    const contactHint = contactStep.querySelector('.form-step-hint');
-    if (contactHint) contactHint.textContent = 'Vos coordonnées seront transmises au service indiqué dans la notice après votre accord.';
-  }
-  let gtmLoaded = false;
-  const ensureGtmLoaded = () => {
-    if (gtmLoaded || !(window.COMPARATEURPRO_ANALYTICS_CONSENT || window.COMPARATEURPRO_MARKETING_CONSENT) || !/^GTM-[A-Z0-9]+$/.test(leadConfig.gtmId || '')) return;
-    gtmLoaded = true;
-    window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(leadConfig.gtmId)}`;
-    document.head.appendChild(script);
-  };
-  const updateMarketingAttributionConsent = window.comparateurProUpdateMarketingConsent;
-  window.comparateurProUpdateAnalyticsConsent = allowed => {
-    window.COMPARATEURPRO_ANALYTICS_CONSENT = allowed === true;
-    window.gtag('consent', 'update', { analytics_storage: window.COMPARATEURPRO_ANALYTICS_CONSENT ? 'granted' : 'denied' });
-    refreshTrackingConsent();
-    ensureGtmLoaded();
-  };
-  window.comparateurProUpdateMarketingConsent = allowed => {
-    window.COMPARATEURPRO_MARKETING_CONSENT = allowed === true;
-    if (typeof updateMarketingAttributionConsent === 'function') updateMarketingAttributionConsent(allowed);
-    window.gtag('consent', 'update', {
-      ad_storage: window.COMPARATEURPRO_MARKETING_CONSENT ? 'granted' : 'denied',
-      ad_user_data: window.COMPARATEURPRO_MARKETING_CONSENT ? 'granted' : 'denied',
-      ad_personalization: window.COMPARATEURPRO_MARKETING_CONSENT ? 'granted' : 'denied'
-    });
-    ensureGtmLoaded();
-  };
-  const saveCookieChoices = (analytics, marketing) => {
-    const choice = { choiceMade: true, analytics: analytics === true, marketing: marketing === true, savedAt: new Date().toISOString() };
-    try { localStorage.setItem(CONSENT_STORAGE_KEY, JSON.stringify(choice)); } catch (_) { /* Consent still applies in-memory for this page view. */ }
-    window.comparateurProUpdateAnalyticsConsent(choice.analytics);
-    window.comparateurProUpdateMarketingConsent(choice.marketing);
-  };
-  const showCookiePreferences = () => {
-    const existingBanner = document.getElementById('comparateurpro-cookie-banner');
-    if (existingBanner) {
-      existingBanner.hidden = false;
-      document.querySelectorAll('.cp-cookie-settings').forEach(button => { button.hidden = true; });
-      existingBanner.querySelector('[data-choice="save"]')?.focus();
-      return;
-    }
-    const style = document.createElement('style');
-    style.id = 'comparateurpro-cookie-style';
-    style.textContent = '.cp-cookie-banner{position:fixed;z-index:9999;inset:auto 0 0;background:#fff;color:#152b45;box-shadow:0 -8px 28px #10294326;border-top:1px solid #d8e1eb;padding:18px 22px;font:14px/1.5 Arial,sans-serif}.cp-cookie-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:minmax(220px,1.2fr) minmax(220px,1fr) auto;gap:18px;align-items:center}.cp-cookie-banner p{margin:5px 0}.cp-cookie-options{display:grid;gap:6px}.cp-cookie-actions{display:flex;gap:8px;flex-wrap:wrap}.cp-cookie-actions button,.cp-cookie-settings{border:1px solid #1b5fd9;border-radius:5px;padding:9px 12px;font-weight:600;cursor:pointer}.cp-cookie-actions button{background:#1b5fd9;color:#fff}.cp-cookie-actions button[data-choice=reject]{background:#fff;color:#1b5fd9}.cp-cookie-settings{position:fixed;z-index:9998;bottom:12px;left:12px;background:#fff;color:#1b5fd9}.cp-cookie-banner[hidden],.cp-cookie-settings[hidden]{display:none}@media(max-width:760px){.cp-cookie-inner{grid-template-columns:1fr}.cp-cookie-actions button{flex:1}}';
-    if (!document.getElementById(style.id)) document.head.appendChild(style);
-    const banner = document.createElement('section');
-    banner.id = 'comparateurpro-cookie-banner';
-    banner.className = 'cp-cookie-banner';
-    banner.setAttribute('role', 'region');
-    banner.setAttribute('aria-label', 'Préférences de confidentialité');
-    banner.innerHTML = `<div class="cp-cookie-inner"><div><strong>Vos préférences de confidentialité</strong><p>Choisissez si ComparateurPro peut utiliser des traceurs de mesure d’audience et de publicité. Votre choix peut être modifié ultérieurement.</p><a href="${privacyLink.href}" target="_blank" rel="noopener">Politique de confidentialité</a></div><div class="cp-cookie-options"><label><input type="checkbox" data-consent="analytics"> Mesure d’audience</label><label><input type="checkbox" data-consent="marketing"> Publicité et attribution des campagnes</label></div><div class="cp-cookie-actions"><button type="button" data-choice="reject">Tout refuser</button><button type="button" data-choice="save">Enregistrer</button><button type="button" data-choice="accept">Tout accepter</button></div></div>`;
-    document.body.appendChild(banner);
-    const settings = document.createElement('button');
-    settings.type = 'button';
-    settings.className = 'cp-cookie-settings';
-    settings.textContent = 'Cookies';
-    settings.setAttribute('aria-label', 'Modifier les préférences de cookies');
-    settings.hidden = true;
-    document.body.appendChild(settings);
-    document.querySelectorAll('.cp-cookie-settings').forEach(button => { button.hidden = true; });
-    const close = (analytics, marketing) => {
-      saveCookieChoices(analytics, marketing);
-      banner.hidden = true;
-      settings.hidden = false;
-    };
-    banner.querySelector('[data-choice="reject"]').addEventListener('click', () => close(false, false));
-    banner.querySelector('[data-choice="accept"]').addEventListener('click', () => close(true, true));
-    banner.querySelector('[data-choice="save"]').addEventListener('click', () => close(banner.querySelector('[data-consent="analytics"]').checked, banner.querySelector('[data-consent="marketing"]').checked));
-    settings.addEventListener('click', () => {
-      banner.querySelector('[data-consent="analytics"]').checked = window.COMPARATEURPRO_ANALYTICS_CONSENT === true;
-      banner.querySelector('[data-consent="marketing"]').checked = window.COMPARATEURPRO_MARKETING_CONSENT === true;
-      banner.hidden = false;
-      settings.hidden = true;
-      banner.querySelector('[data-choice="save"]').focus();
-    });
-  };
-  if (storedConsent.choiceMade === true || externalConsentWasSet) {
-    window.comparateurProUpdateAnalyticsConsent(window.COMPARATEURPRO_ANALYTICS_CONSENT === true);
-    window.comparateurProUpdateMarketingConsent(window.COMPARATEURPRO_MARKETING_CONSENT === true);
-    const settings = document.createElement('button');
-    settings.type = 'button';
-    settings.className = 'cp-cookie-settings';
-    settings.textContent = 'Cookies';
-    settings.setAttribute('aria-label', 'Modifier les préférences de cookies');
-    document.body.appendChild(settings);
-    settings.addEventListener('click', showCookiePreferences);
-  } else {
-    showCookiePreferences();
-  }
-  const pushTrackingEvent = (eventName, extra = {}) => {
-    if (window.COMPARATEURPRO_ANALYTICS_CONSENT === true) window.dataLayer.push({ event: eventName, page_path: window.location.pathname, ...extra });
-  };
-  let formStarted = false;
-  let formViewed = false;
+  const form = formAnchor ? formAnchor.querySelector('form') : null;
   if (form) {
-    const feedback = form.querySelector('.form-feedback');
-    form.addEventListener('sms-verifie', event => {
-      if (event.detail && Number.isFinite(event.detail.elapsedMs)) pushTrackingEvent('sms_verification_success', { verification_duration_ms: event.detail.elapsedMs });
+    const form = formAnchor.querySelector('form');
+    form.querySelectorAll('.form-step input, .form-step select').forEach(field => {
+      field.required = true;
+      const label = field.id ? form.querySelector(`label[for="${field.id}"]`) : null;
+      if (label && !label.querySelector('[aria-hidden="true"]')) {
+        const requiredMark = document.createElement('span');
+        requiredMark.setAttribute('aria-hidden', 'true');
+        requiredMark.textContent = ' *';
+        label.append(requiredMark);
+      }
     });
-    form.addEventListener('input', () => {
-      if (formStarted) return;
-      formStarted = true;
-      pushTrackingEvent('referral_form_start', { referral_category: pageConfig.category });
-    }, { once: true });
-    form.addEventListener('submit', () => pushTrackingEvent('referral_form_submit_attempt', { referral_category: pageConfig.category }));
-    if ('IntersectionObserver' in window) {
-      const formObserver = new IntersectionObserver(entries => {
-        if (entries.some(entry => entry.isIntersecting) && !formViewed) {
-          formViewed = true;
-          pushTrackingEvent('referral_form_view', { referral_category: pageConfig.category });
-        }
-      }, { threshold: 0.25 });
-      formObserver.observe(formAnchor);
-    } else {
-      formViewed = true;
-      pushTrackingEvent('referral_form_view', { referral_category: pageConfig.category });
+    const leadConfig = window.COMPARATEURPRO_CONFIG || {};
+    const crmEndpoint = leadConfig.crmEndpoint || standardCrmEndpointDefault;
+    const sheetsEndpoint = leadConfig.sheetsEndpoint || standardSheetsEndpointDefault;
+    const crmMode = leadConfig.crmMode || 'nocors';
+    const crmSuffixByForm = {
+      'protection-activite.html': 'b',
+      'assurance-dirigeant.html': 'c',
+      'assurance-salaries.html': 'd',
+      'assurance-credit.html': 'e',
+      'outre-mer.html': 'f'
+    };
+    const breadcrumbLinks = [...document.querySelectorAll('.page-breadcrumb a[href]')];
+    const breadcrumbCrmSuffix = breadcrumbLinks
+      .map(link => new URL(link.href, window.location.href).pathname.split('/').pop())
+      .map(parentPage => crmSuffixByForm[parentPage])
+      .find(Boolean);
+    const crmSuffix = crmSuffixByForm[pageName] || breadcrumbCrmSuffix || 'a';
+    const crmFormIdBase = leadConfig.crmFormIdBase || 'a90175559945824';
+    const defaultCrmFormId = `${crmFormIdBase}${crmSuffix}`;
+    const crmFormId = (leadConfig.crmFormIds && leadConfig.crmFormIds[pageConfig.category]) || leadConfig.crmFormId || defaultCrmFormId;
+    const privacyLink = formAnchor.querySelector('#lead-privacy');
+    if (privacyLink) {
+      if (leadConfig.privacyUrl) {
+        try {
+          const privacyAddress = new URL(leadConfig.privacyUrl, window.location.href);
+          if (privacyAddress.protocol === 'https:' || privacyAddress.origin === window.location.origin) privacyLink.href = privacyAddress.href;
+          else throw new Error('URL de confidentialité invalide');
+        } catch (_) { privacyLink.removeAttribute('href'); privacyLink.textContent = 'notice de confidentialité non publiée'; }
+      } else { privacyLink.removeAttribute('href'); privacyLink.textContent = 'notice de confidentialité non publiée'; }
     }
-    let activeStepNumber = 1;
-    const setStep = number => {
-      activeStepNumber = number;
-      form.querySelectorAll('.form-step').forEach(step => {
-        const active = Number(step.dataset.step) === number;
-        step.hidden = !active;
-        step.classList.toggle('is-active', active);
+    const smsRequiredByConfig = leadConfig.requireSmsVerification !== false;
+    const smsConfigured = !smsRequiredByConfig || Boolean(leadConfig.smsEndpoint || window.SMS_VERIFICATION_CONFIG?.apiUrl);
+    const crmCanConfirm = Boolean(crmEndpoint && crmFormId && crmMode === 'cors');
+    const integrationReady = Boolean((sheetsEndpoint || crmCanConfirm) && smsConfigured && privacyLink?.hasAttribute('href'));
+    const contactStep = form.querySelector('[data-step="2"]');
+    const unavailableNote = form.querySelector('#form-unavailable-note');
+    if (!integrationReady) {
+      contactStep.querySelectorAll('input, select, textarea').forEach(field => { field.disabled = true; });
+      form.querySelector('.form-submit').disabled = true;
+    } else {
+      unavailableNote.hidden = true;
+      const contactHint = contactStep.querySelector('.form-step-hint');
+      if (contactHint) contactHint.textContent = 'Vos coordonnées seront transmises au service indiqué dans la notice après votre accord.';
+    }
+    let gtmLoaded = false;
+    const ensureGtmLoaded = () => {
+      if (gtmLoaded || !(window.COMPARATEURPRO_ANALYTICS_CONSENT || window.COMPARATEURPRO_MARKETING_CONSENT) || !/^GTM-[A-Z0-9]+$/.test(leadConfig.gtmId || '')) return;
+      gtmLoaded = true;
+      window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(leadConfig.gtmId)}`;
+      document.head.appendChild(script);
+    };
+    const updateMarketingAttributionConsent = window.comparateurProUpdateMarketingConsent;
+    window.comparateurProUpdateAnalyticsConsent = allowed => {
+      window.COMPARATEURPRO_ANALYTICS_CONSENT = allowed === true;
+      window.gtag('consent', 'update', { analytics_storage: window.COMPARATEURPRO_ANALYTICS_CONSENT ? 'granted' : 'denied' });
+      refreshTrackingConsent();
+      ensureGtmLoaded();
+    };
+    window.comparateurProUpdateMarketingConsent = allowed => {
+      window.COMPARATEURPRO_MARKETING_CONSENT = allowed === true;
+      if (typeof updateMarketingAttributionConsent === 'function') updateMarketingAttributionConsent(allowed);
+      window.gtag('consent', 'update', {
+        ad_storage: window.COMPARATEURPRO_MARKETING_CONSENT ? 'granted' : 'denied',
+        ad_user_data: window.COMPARATEURPRO_MARKETING_CONSENT ? 'granted' : 'denied',
+        ad_personalization: window.COMPARATEURPRO_MARKETING_CONSENT ? 'granted' : 'denied'
       });
-      const progress = form.querySelector('.progress-track');
-      const progressPercent = Math.round(number / 2 * 100);
-      progress.setAttribute('aria-valuenow', String(number));
-      progress.querySelector('span').style.width = `${progressPercent}%`;
-      form.querySelector('.step-label').textContent = `Étape ${number} sur 2 · ${['Votre besoin', 'Vos coordonnées'][number - 1]}`;
-      form.querySelector('.progress-value').textContent = `${progressPercent} %`;
-      feedback.textContent = '';
-      feedback.classList.remove('is-error', 'is-success');
-      const focusTarget = form.querySelector(`[data-step="${number}"] select:not(:disabled), [data-step="${number}"] input:not(:disabled)`) || form.querySelector(`[data-step="${number}"] .form-back`);
-      focusTarget?.focus();
+      ensureGtmLoaded();
     };
-    const validateStep = number => {
-      const step = form.querySelector(`[data-step="${number}"]`);
-      for (const field of step.querySelectorAll('input, select')) {
-        if (!field.checkValidity()) { field.reportValidity(); field.focus(); return false; }
-      }
-      return true;
+    const saveCookieChoices = (analytics, marketing) => {
+      const choice = { choiceMade: true, analytics: analytics === true, marketing: marketing === true, savedAt: new Date().toISOString() };
+      try { localStorage.setItem(CONSENT_STORAGE_KEY, JSON.stringify(choice)); } catch (_) { /* Consent still applies in-memory for this page view. */ }
+      window.comparateurProUpdateAnalyticsConsent(choice.analytics);
+      window.comparateurProUpdateMarketingConsent(choice.marketing);
     };
-    form.querySelectorAll('.form-next').forEach(button => button.addEventListener('click', () => {
-      const currentStep = Number(button.closest('.form-step').dataset.step);
-      if (validateStep(currentStep)) setStep(currentStep + 1);
-    }));
-    form.querySelectorAll('.form-back').forEach(button => button.addEventListener('click', () => {
-      const currentStep = Number(button.closest('.form-step').dataset.step);
-      setStep(currentStep - 1);
-    }));
-    form.querySelectorAll('input, select').forEach(field => field.addEventListener('input', () => {
-      field.setAttribute('aria-invalid', String(!field.checkValidity()));
-    }));
-    form.addEventListener('submit', async event => {
-      event.preventDefault();
-      if (form.dataset.submitting === 'true') return;
-      if (activeStepNumber !== 2) {
-        if (validateStep(activeStepNumber)) setStep(2);
+    const showCookiePreferences = () => {
+      const existingBanner = document.getElementById('comparateurpro-cookie-banner');
+      if (existingBanner) {
+        existingBanner.hidden = false;
+        document.querySelectorAll('.cp-cookie-settings').forEach(button => { button.hidden = true; });
+        existingBanner.querySelector('[data-choice="save"]')?.focus();
         return;
       }
-      if (!validateStep(2)) return;
-      const config = leadConfig;
-      if (!integrationReady) {
-        feedback.textContent = 'Le service de mise en relation n’est pas encore disponible.';
-        feedback.classList.add('is-error');
-        return;
-      }
-      if (!form.querySelector('#lead-consent').checked) {
-        form.querySelector('#lead-consent').reportValidity();
-        return;
-      }
-      const phone = form.querySelector('[name="telephone"]');
-      const verification = window.smsVerification;
-      const smsRequired = config.requireSmsVerification !== false;
-      if (smsRequired && (!verification || !verification.estVerifie(phone.value))) {
-        feedback.textContent = 'Vérifiez ce numéro par SMS avant l’envoi de votre demande.';
-        feedback.classList.add('is-error');
-        const smsWidget = form.querySelector('.sms-verification');
-        if (smsWidget && typeof smsWidget.scrollIntoView === 'function') smsWidget.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        form.querySelector('.sms-verification .sms-send')?.focus();
-        return;
-      }
-      form.dataset.submitting = 'true';
-      const submit = form.querySelector('.form-submit');
-      submit.disabled = true;
-      submit.textContent = 'Envoi en cours…';
-      feedback.classList.remove('is-error');
-      const submissionStartedAt = performance.now();
-      const formValues = Object.fromEntries(new FormData(form).entries());
-      const fullName = String(formValues.nom || '').trim();
-      const leadId = form.dataset.leadId || (window.crypto?.randomUUID ? window.crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`);
-      form.dataset.leadId = leadId;
-      const submittedTracking = Object.fromEntries(Object.entries(tracking).filter(([key]) => marketingTrackingKeys.includes(key)
-        ? window.COMPARATEURPRO_MARKETING_CONSENT === true
-        : window.COMPARATEURPRO_ANALYTICS_CONSENT === true));
-      const data = {
-        ...submittedTracking,
-        ...formValues,
-        nom: fullName,
-        prenom: '',
-        nom_complet: fullName,
-        societe: formValues.entreprise || '',
-        mail: String(formValues.email || '').trim().toLowerCase(),
-        telephone_verifie: smsRequired ? 'oui' : 'non',
-        categorie: pageConfig.category,
-        source: submittedTracking.ltm_source || submittedTracking.utm_source || submittedTracking.source || config.source || '',
-        categorie_page: pageConfig.category,
-        page_url: window.location.origin + window.location.pathname,
-        date_demande: new Date().toISOString(),
-        consentement: 'oui'
+      const style = document.createElement('style');
+      style.id = 'comparateurpro-cookie-style';
+      style.textContent = '.cp-cookie-banner{position:fixed;z-index:9999;inset:auto 0 0;background:#fff;color:#152b45;box-shadow:0 -8px 28px #10294326;border-top:1px solid #d8e1eb;padding:18px 22px;font:14px/1.5 Arial,sans-serif}.cp-cookie-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:minmax(220px,1.2fr) minmax(220px,1fr) auto;gap:18px;align-items:center}.cp-cookie-banner p{margin:5px 0}.cp-cookie-options{display:grid;gap:6px}.cp-cookie-actions{display:flex;gap:8px;flex-wrap:wrap}.cp-cookie-actions button,.cp-cookie-settings{border:1px solid #1b5fd9;border-radius:5px;padding:9px 12px;font-weight:600;cursor:pointer}.cp-cookie-actions button{background:#1b5fd9;color:#fff}.cp-cookie-actions button[data-choice=reject]{background:#fff;color:#1b5fd9}.cp-cookie-settings{position:fixed;z-index:9998;bottom:12px;left:12px;background:#fff;color:#1b5fd9}.cp-cookie-banner[hidden],.cp-cookie-settings[hidden]{display:none}@media(max-width:760px){.cp-cookie-inner{grid-template-columns:1fr}.cp-cookie-actions button{flex:1}}';
+      if (!document.getElementById(style.id)) document.head.appendChild(style);
+      const banner = document.createElement('section');
+      banner.id = 'comparateurpro-cookie-banner';
+      banner.className = 'cp-cookie-banner';
+      banner.setAttribute('role', 'region');
+      banner.setAttribute('aria-label', 'Préférences de confidentialité');
+      banner.innerHTML = `<div class="cp-cookie-inner"><div><strong>Vos préférences de confidentialité</strong><p>Choisissez si ComparateurPro peut utiliser des traceurs de mesure d’audience et de publicité. Votre choix peut être modifié ultérieurement.</p><a href="${privacyLink.href}" target="_blank" rel="noopener">Politique de confidentialité</a></div><div class="cp-cookie-options"><label><input type="checkbox" data-consent="analytics"> Mesure d’audience</label><label><input type="checkbox" data-consent="marketing"> Publicité et attribution des campagnes</label></div><div class="cp-cookie-actions"><button type="button" data-choice="reject">Tout refuser</button><button type="button" data-choice="save">Enregistrer</button><button type="button" data-choice="accept">Tout accepter</button></div></div>`;
+      document.body.appendChild(banner);
+      const settings = document.createElement('button');
+      settings.type = 'button';
+      settings.className = 'cp-cookie-settings';
+      settings.textContent = 'Cookies';
+      settings.setAttribute('aria-label', 'Modifier les préférences de cookies');
+      settings.hidden = true;
+      document.body.appendChild(settings);
+      document.querySelectorAll('.cp-cookie-settings').forEach(button => { button.hidden = true; });
+      const close = (analytics, marketing) => {
+        saveCookieChoices(analytics, marketing);
+        banner.hidden = true;
+        settings.hidden = false;
       };
-      const crmPayload = { payload: { formId: crmFormId, id: leadId, data } };
-      const sheetPayload = {
-        form_id: crmFormId || 'comparateurpro-referral',
-        id_lead: leadId,
-        categorie_page: pageConfig.category,
-        civilite: '',
-        nom: data.nom,
-        prenom: data.prenom,
-        nom_complet: fullName,
-        societe: data.societe,
-        mail: data.mail,
-        telephone: data.telephone,
-        telephone_verifie: data.telephone_verifie,
-        besoin: formValues.besoin || '',
-        solution: formValues.solution || '',
-        source: data.source,
-        page_url: data.page_url,
-        date_demande: data.date_demande,
-        consentement: 'oui',
-        ...Object.fromEntries(Object.entries(submittedTracking).filter(([, value]) => Boolean(value)))
+      banner.querySelector('[data-choice="reject"]').addEventListener('click', () => close(false, false));
+      banner.querySelector('[data-choice="accept"]').addEventListener('click', () => close(true, true));
+      banner.querySelector('[data-choice="save"]').addEventListener('click', () => close(banner.querySelector('[data-consent="analytics"]').checked, banner.querySelector('[data-consent="marketing"]').checked));
+      settings.addEventListener('click', () => {
+        banner.querySelector('[data-consent="analytics"]').checked = window.COMPARATEURPRO_ANALYTICS_CONSENT === true;
+        banner.querySelector('[data-consent="marketing"]').checked = window.COMPARATEURPRO_MARKETING_CONSENT === true;
+        banner.hidden = false;
+        settings.hidden = true;
+        banner.querySelector('[data-choice="save"]').focus();
+      });
+    };
+    if (storedConsent.choiceMade === true || externalConsentWasSet) {
+      window.comparateurProUpdateAnalyticsConsent(window.COMPARATEURPRO_ANALYTICS_CONSENT === true);
+      window.comparateurProUpdateMarketingConsent(window.COMPARATEURPRO_MARKETING_CONSENT === true);
+      const settings = document.createElement('button');
+      settings.type = 'button';
+      settings.className = 'cp-cookie-settings';
+      settings.textContent = 'Cookies';
+      settings.setAttribute('aria-label', 'Modifier les préférences de cookies');
+      document.body.appendChild(settings);
+      settings.addEventListener('click', showCookiePreferences);
+    } else {
+      showCookiePreferences();
+    }
+    const pushTrackingEvent = (eventName, extra = {}) => {
+      if (window.COMPARATEURPRO_ANALYTICS_CONSENT === true) window.dataLayer.push({ event: eventName, page_path: window.location.pathname, ...extra });
+    };
+    let formStarted = false;
+    let formViewed = false;
+    if (form) {
+      const feedback = form.querySelector('.form-feedback');
+      form.addEventListener('sms-verifie', event => {
+        if (event.detail && Number.isFinite(event.detail.elapsedMs)) pushTrackingEvent('sms_verification_success', { verification_duration_ms: event.detail.elapsedMs });
+      });
+      form.addEventListener('input', () => {
+        if (formStarted) return;
+        formStarted = true;
+        pushTrackingEvent('referral_form_start', { referral_category: pageConfig.category });
+      }, { once: true });
+      form.addEventListener('submit', () => pushTrackingEvent('referral_form_submit_attempt', { referral_category: pageConfig.category }));
+      if ('IntersectionObserver' in window) {
+        const formObserver = new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting) && !formViewed) {
+            formViewed = true;
+            pushTrackingEvent('referral_form_view', { referral_category: pageConfig.category });
+          }
+        }, { threshold: 0.25 });
+        formObserver.observe(formAnchor);
+      } else {
+        formViewed = true;
+        pushTrackingEvent('referral_form_view', { referral_category: pageConfig.category });
+      }
+      let activeStepNumber = 1;
+      const setStep = number => {
+        activeStepNumber = number;
+        pushTrackingEvent('form_step', { form_id: crmFormId, step_number: number, step_name: ['Votre besoin', 'Vos coordonnées'][number - 1] || '' });
+        form.querySelectorAll('.form-step').forEach(step => {
+          const active = Number(step.dataset.step) === number;
+          step.hidden = !active;
+          step.classList.toggle('is-active', active);
+        });
+        const progress = form.querySelector('.progress-track');
+        const progressPercent = Math.round(number / 2 * 100);
+        progress.setAttribute('aria-valuenow', String(number));
+        progress.querySelector('span').style.width = `${progressPercent}%`;
+        form.querySelector('.step-label').textContent = `Étape ${number} sur 2 · ${['Votre besoin', 'Vos coordonnées'][number - 1]}`;
+        form.querySelector('.progress-value').textContent = `${progressPercent} %`;
+        feedback.textContent = '';
+        feedback.classList.remove('is-error', 'is-success');
+        const focusTarget = form.querySelector(`[data-step="${number}"] select:not(:disabled), [data-step="${number}"] input:not(:disabled)`) || form.querySelector(`[data-step="${number}"] .form-back`);
+        focusTarget?.focus();
       };
-      const confirmedDelivery = (endpointValue, body, mode) => {
-        if (!endpointValue) return Promise.reject(new Error('Destination non configurée'));
-        let endpoint;
-        try { endpoint = new URL(endpointValue, window.location.href); }
-        catch (_) { return Promise.reject(new Error('URL de destination invalide')); }
-        if (endpoint.protocol !== 'https:' && endpoint.origin !== window.location.origin) return Promise.reject(new Error('Destination non sécurisée'));
-        const serialized = JSON.stringify(body);
-        if (mode !== 'cors') {
-          try {
-            if (navigator.sendBeacon && navigator.sendBeacon(endpoint.href, new Blob([serialized], { type: 'text/plain;charset=UTF-8' }))) {
-              return Promise.reject(new Error('Envoi CRM non confirmé par le serveur'));
-            }
-          } catch (_) { /* Fall through to keepalive fetch. */ }
-          return fetch(endpoint.href, { method: 'POST', mode: 'no-cors', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: serialized, keepalive: true })
-            .then(() => Promise.reject(new Error('Envoi non confirmé')));
+      const validateStep = number => {
+        const step = form.querySelector(`[data-step="${number}"]`);
+        for (const field of step.querySelectorAll('input, select')) {
+          if (!field.checkValidity()) {
+            pushTrackingEvent('form_error', { form_id: crmFormId, field_name: field.name || field.id || '', error_type: 'validation' });
+            field.reportValidity(); field.focus(); return false;
+          }
         }
-        const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
-        const timer = controller ? window.setTimeout(() => controller.abort(), 8000) : null;
-        return fetch(endpoint.href, { method: 'POST', mode: 'cors', credentials: 'omit', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: serialized, signal: controller?.signal })
-          .then(async response => {
-            const result = await response.json().catch(() => null);
-            if (!response.ok || !(result?.success === true || result?.status === 'ok')) throw new Error(`Réponse non confirmée (${response.status})`);
-            return result;
-          }).finally(() => { if (timer) window.clearTimeout(timer); });
+        return true;
       };
-      const deliverSheet = () => {
-        if (!sheetsEndpoint) return Promise.reject(new Error('Google Sheets non configuré'));
-        let endpoint;
-        try { endpoint = new URL(sheetsEndpoint, window.location.href); }
-        catch (_) { return Promise.reject(new Error('URL Google Sheets invalide')); }
-        if (endpoint.protocol !== 'https:' && endpoint.origin !== window.location.origin) return Promise.reject(new Error('Destination non sécurisée'));
-        const body = new URLSearchParams();
-        Object.entries(sheetPayload).forEach(([key, value]) => body.set(key, String(value ?? '')));
-        const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
-        const timer = controller ? window.setTimeout(() => controller.abort(), 8000) : null;
-        return fetch(endpoint.href, { method: 'POST', mode: 'cors', credentials: 'omit', body, signal: controller?.signal })
-          .then(async response => {
-            const result = await response.json().catch(() => null);
-            if (!response.ok || result?.status !== 'ok') throw new Error(`Réponse Sheets non confirmée (${response.status})`);
-            return result;
-          }).finally(() => { if (timer) window.clearTimeout(timer); });
-      };
-      const deliveries = [];
-      if (crmFormId) deliveries.push(confirmedDelivery(crmEndpoint, crmPayload, crmMode));
-      if (config.sheetsEndpoint) deliveries.push(deliverSheet());
-      try {
-        if (!deliveries.length) throw new Error('Aucune destination active');
-        await Promise.any(deliveries);
-        feedback.textContent = 'Votre demande a été transmise au service configuré. Chaque assureur reste libre de l’étudier et de vous répondre.';
-        feedback.classList.add('is-success');
-        form.querySelectorAll('.form-step').forEach(step => { step.hidden = true; });
-        form.querySelector('.progress-header').hidden = true;
-        form.querySelector('.progress-track').hidden = true;
-        pushTrackingEvent('formulaire_lead', { form_id: crmFormId, form_name: `ComparateurPro ${pageConfig.category}`, lead_type: 'standard', telephone_verifie: data.telephone_verifie === 'oui', categorie: pageConfig.category, submission_duration_ms: Math.round(performance.now() - submissionStartedAt) });
-      } catch (_) {
-        feedback.textContent = 'Nous n’avons pas pu confirmer la transmission. Vérifiez votre connexion puis réessayez ou contactez le site.';
-        feedback.classList.add('is-error');
-      } finally {
-        form.dataset.submitting = 'false';
-        if (!form.querySelector('.progress-header').hidden) {
-          submit.disabled = false;
-          submit.innerHTML = 'Envoyer ma demande <span aria-hidden="true">→</span>';
+      form.querySelectorAll('.form-next').forEach(button => button.addEventListener('click', () => {
+        const currentStep = Number(button.closest('.form-step').dataset.step);
+        if (validateStep(currentStep)) setStep(currentStep + 1);
+      }));
+      form.querySelectorAll('.form-back').forEach(button => button.addEventListener('click', () => {
+        const currentStep = Number(button.closest('.form-step').dataset.step);
+        setStep(currentStep - 1);
+      }));
+      form.querySelectorAll('input, select').forEach(field => field.addEventListener('input', () => {
+        field.setAttribute('aria-invalid', String(!field.checkValidity()));
+      }));
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (form.dataset.submitting === 'true') return;
+        if (activeStepNumber !== 2) {
+          if (validateStep(activeStepNumber)) setStep(2);
+          return;
         }
-      }
-    });
+        if (!validateStep(2)) return;
+        const config = leadConfig;
+        if (!integrationReady) {
+          feedback.textContent = 'Le service de mise en relation n’est pas encore disponible.';
+          feedback.classList.add('is-error');
+          return;
+        }
+        if (!form.querySelector('#lead-consent').checked) {
+          form.querySelector('#lead-consent').reportValidity();
+          return;
+        }
+        const phone = form.querySelector('[name="telephone"]');
+        const verification = window.smsVerification;
+        const smsRequired = config.requireSmsVerification !== false;
+        if (smsRequired && (!verification || !verification.estVerifie(phone.value))) {
+          feedback.textContent = 'Vérifiez ce numéro par SMS avant l’envoi de votre demande.';
+          feedback.classList.add('is-error');
+          const smsWidget = form.querySelector('.sms-verification');
+          if (smsWidget && typeof smsWidget.scrollIntoView === 'function') smsWidget.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          form.querySelector('.sms-verification .sms-send')?.focus();
+          return;
+        }
+        form.dataset.submitting = 'true';
+        const submit = form.querySelector('.form-submit');
+        submit.disabled = true;
+        submit.textContent = 'Envoi en cours…';
+        feedback.classList.remove('is-error');
+        const submissionStartedAt = performance.now();
+        const formValues = Object.fromEntries(new FormData(form).entries());
+        const fullName = String(formValues.nom || '').trim();
+        const leadId = form.dataset.leadId || (window.crypto?.randomUUID ? window.crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`);
+        form.dataset.leadId = leadId;
+        const submittedTracking = Object.fromEntries(Object.entries(tracking).filter(([key]) => marketingTrackingKeys.includes(key)
+          ? window.COMPARATEURPRO_MARKETING_CONSENT === true
+          : window.COMPARATEURPRO_ANALYTICS_CONSENT === true));
+        const data = {
+          ...submittedTracking,
+          ...formValues,
+          nom: fullName,
+          prenom: '',
+          nom_complet: fullName,
+          societe: formValues.entreprise || '',
+          mail: String(formValues.email || '').trim().toLowerCase(),
+          telephone_verifie: smsRequired ? 'oui' : 'non',
+          categorie: pageConfig.category,
+          source: submittedTracking.ltm_source || submittedTracking.utm_source || submittedTracking.source || config.source || '',
+          categorie_page: pageConfig.category,
+          page_url: window.location.origin + window.location.pathname,
+          date_demande: new Date().toISOString(),
+          consentement: 'oui'
+        };
+        const crmPayload = { payload: { formId: crmFormId, id: leadId, data } };
+        const sheetPayload = {
+          form_id: crmFormId || 'comparateurpro-referral',
+          id_lead: leadId,
+          categorie_page: pageConfig.category,
+          civilite: '',
+          nom: data.nom,
+          prenom: data.prenom,
+          nom_complet: fullName,
+          societe: data.societe,
+          mail: data.mail,
+          telephone: data.telephone,
+          telephone_verifie: data.telephone_verifie,
+          besoin: formValues.besoin || '',
+          solution: formValues.solution || '',
+          source: data.source,
+          page_url: data.page_url,
+          date_demande: data.date_demande,
+          consentement: 'oui',
+          ...Object.fromEntries(Object.entries(submittedTracking).filter(([, value]) => Boolean(value)))
+        };
+        const confirmedDelivery = (endpointValue, body, mode) => {
+          if (!endpointValue) return Promise.reject(new Error('Destination non configurée'));
+          let endpoint;
+          try { endpoint = new URL(endpointValue, window.location.href); }
+          catch (_) { return Promise.reject(new Error('URL de destination invalide')); }
+          if (endpoint.protocol !== 'https:' && endpoint.origin !== window.location.origin) return Promise.reject(new Error('Destination non sécurisée'));
+          const serialized = JSON.stringify(body);
+          if (mode !== 'cors') {
+            try {
+              if (navigator.sendBeacon && navigator.sendBeacon(endpoint.href, new Blob([serialized], { type: 'text/plain;charset=UTF-8' }))) {
+                return Promise.reject(new Error('Envoi CRM non confirmé par le serveur'));
+              }
+            } catch (_) { /* Fall through to keepalive fetch. */ }
+            return fetch(endpoint.href, { method: 'POST', mode: 'no-cors', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: serialized, keepalive: true })
+              .then(() => Promise.reject(new Error('Envoi non confirmé')));
+          }
+          const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+          const timer = controller ? window.setTimeout(() => controller.abort(), 8000) : null;
+          return fetch(endpoint.href, { method: 'POST', mode: 'cors', credentials: 'omit', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: serialized, signal: controller?.signal })
+            .then(async response => {
+              const result = await response.json().catch(() => null);
+              if (!response.ok || !(result?.success === true || result?.status === 'ok')) throw new Error(`Réponse non confirmée (${response.status})`);
+              return result;
+            }).finally(() => { if (timer) window.clearTimeout(timer); });
+        };
+        const deliverSheet = () => {
+          if (!sheetsEndpoint) return Promise.reject(new Error('Google Sheets non configuré'));
+          let endpoint;
+          try { endpoint = new URL(sheetsEndpoint, window.location.href); }
+          catch (_) { return Promise.reject(new Error('URL Google Sheets invalide')); }
+          if (endpoint.protocol !== 'https:' && endpoint.origin !== window.location.origin) return Promise.reject(new Error('Destination non sécurisée'));
+          const body = new URLSearchParams();
+          Object.entries(sheetPayload).forEach(([key, value]) => body.set(key, String(value ?? '')));
+          const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+          const timer = controller ? window.setTimeout(() => controller.abort(), 8000) : null;
+          return fetch(endpoint.href, { method: 'POST', mode: 'cors', credentials: 'omit', body, signal: controller?.signal })
+            .then(async response => {
+              const result = await response.json().catch(() => null);
+              if (!response.ok || result?.status !== 'ok') throw new Error(`Réponse Sheets non confirmée (${response.status})`);
+              return result;
+            }).finally(() => { if (timer) window.clearTimeout(timer); });
+        };
+        const deliveries = [];
+        if (crmFormId) deliveries.push(confirmedDelivery(crmEndpoint, crmPayload, crmMode));
+        if (config.sheetsEndpoint) deliveries.push(deliverSheet());
+        try {
+          if (!deliveries.length) throw new Error('Aucune destination active');
+          await Promise.any(deliveries);
+          feedback.textContent = 'Votre demande a été transmise au service configuré. Chaque assureur reste libre de l’étudier et de vous répondre.';
+          feedback.classList.add('is-success');
+          form.querySelectorAll('.form-step').forEach(step => { step.hidden = true; });
+          form.querySelector('.progress-header').hidden = true;
+          form.querySelector('.progress-track').hidden = true;
+          pushTrackingEvent('formulaire_lead', { form_id: crmFormId, form_name: `ComparateurPro ${pageConfig.category}`, lead_type: 'standard', telephone_verifie: data.telephone_verifie === 'oui', categorie: pageConfig.category, submission_duration_ms: Math.round(performance.now() - submissionStartedAt) });
+        } catch (deliveryError) {
+          pushTrackingEvent('form_submit_failure', { form_id: crmFormId, failure_reason: (deliveryError && deliveryError.message) ? deliveryError.message : 'unknown' });
+          feedback.textContent = 'Nous n’avons pas pu confirmer la transmission. Vérifiez votre connexion puis réessayez ou contactez le site.';
+          feedback.classList.add('is-error');
+        } finally {
+          form.dataset.submitting = 'false';
+          if (!form.querySelector('.progress-header').hidden) {
+            submit.disabled = false;
+            submit.innerHTML = 'Envoyer ma demande <span aria-hidden="true">→</span>';
+          }
+        }
+      });
+    }
   }
 
   document.addEventListener('click', event => {
@@ -704,12 +726,17 @@
     section.innerHTML = `<div class="container conversion-cta-inner"><div><span class="section-eyebrow">MISE EN RELATION EN ASSURANCE</span><h2>Présentez votre besoin aux assureurs</h2><p>Après transmission, un ou plusieurs assureurs peuvent étudier votre demande selon les partenaires disponibles ; chacun décide librement des suites à donner.</p></div><a class="conversion-cta-button" href="#demande">Préparer ma demande <span aria-hidden="true">→</span></a></div>`;
     return section;
   };
-  const midpoint = document.querySelector('.page-solutions') || document.querySelector('.compare-guide') || document.querySelector('.topic-detail') || document.querySelector('#services')?.closest('.carousel.container');
-  if (midpoint) midpoint.insertAdjacentElement('afterend', makeConversionCta('mid'));
-  const footer = document.querySelector('.brand-footer');
-  const main = document.querySelector('main');
-  if (main) main.append(makeConversionCta('end'));
-  else if (footer) footer.insertAdjacentElement('beforebegin', makeConversionCta('end'));
+  const hasFormOnPage = Boolean(document.querySelector('#demande form'));
+  if (hasFormOnPage) {
+    const midpoint = document.querySelector('.page-solutions') || document.querySelector('.compare-guide') || document.querySelector('.topic-detail') || document.querySelector('#services')?.closest('.carousel.container');
+    if (midpoint) midpoint.insertAdjacentElement('afterend', makeConversionCta('mid'));
+    const footer = document.querySelector('.brand-footer');
+    const main = document.querySelector('main');
+    if (main) main.append(makeConversionCta('end'));
+    else if (footer) footer.insertAdjacentElement('beforebegin', makeConversionCta('end'));
+  }
+
+  if (!hasFormOnPage) return;
 
   const stickyCta = document.createElement('a');
   stickyCta.className = 'sticky-compare-cta';
