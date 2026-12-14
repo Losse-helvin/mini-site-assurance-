@@ -67,3 +67,20 @@
 
 ### Tests
 - `python3 tools/generate_pages.py --check` : 84 pages, 0 erreur ; `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement ; `node --check` OK.
+
+## 2026-12-14 — Vérification des 4 LP SEA fournies (point D7)
+
+### Ajouté
+- `tools/gen_lp_data.py` : fiches sourcées des 4 LP fournies (URL, paramètres, formulaire, consentement, vérification SMS, visuels, écarts, points à valider).
+- `01_AUDIT/05_FICHES_LP_SEA_VERIFIEES.csv` : synthèse structurée des 4 fiches.
+- `01_AUDIT/06_RAPPORT_VERIFICATION_LP_SEA.md` : rapport de vérification (constats, écarts de périmètre, décisions, à valider, tests).
+- `07_QA/01_PLAN_TESTS.md` § 7 : contrôles ajoutés (structure HTML, liens/ancres, pages orphelines, classes CSS, JSON-LD, noindex, LP SEA).
+
+### Constats
+- Les 4 LP (`assurance-tns-pro-v2-adw`, `protection-sociale-collective/`, `assurance-consultant-societe-conseil-v2/`, `assurance/agriculteur`) sont en ligne et fonctionnelles côté public : formulaires multi-étapes, case de consentement bloquante, code SMS à 6 chiffres (10 min, usage unique), écran de succès.
+- Backend, endpoint réel, routage CRM et identifiant de formulaire non visibles côté public : **À VALIDER** ; aucune modification, redirection ou copie des LP dans `site-assurances_02/` (D2).
+- `PROJECT_STATUS.md` mis à jour (phase 6, décisions).
+
+### Tests
+- Parsing HTML des 127 pages : 0 anomalie de structure.
+- `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement ; `node --check` OK.

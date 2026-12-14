@@ -40,3 +40,20 @@ Autonomie sans Webflow • code maintenable • 111 pages inventoriées avec sta
 
 ## 6. Script d’audit statique
 `python3 tools/check_site.py` vérifie automatiquement sur `site-assurances_02/` : title/description uniques, H1 unique, canonical, liens internes, images sans alt, doublons d’id, sitemap, profondeur des titres.
+
+## 7. Contrôles ajoutés au fil du développement (14/12/2026)
+
+| Code | Contrôle | Commande / méthode | Résultat |
+|---|---|---|---|
+| T1 | Structure HTML complète (balises fermées, pas d’imbrication invalide) sur les 127 pages | `tools/check_site.py` + parseur `html.parser` (pile de balises) | 0 anomalie |
+| T2 | Liens internes et ancres (127 pages, 0 cassé, 0 ancre manquante) | `python3 tools/generate_pages.py --check` | OK |
+| T3 | Aucune page orpheline (127/127 atteignables) | script de contrôle des liens entrants | OK |
+| T4 | Classes CSS utilisées toutes présentes dans `style.css`/`pages.css`/`compare.css` | script de contrôle | OK |
+| T5 | Syntaxe JavaScript | `node --check script.js sms-verification.js` | OK |
+| T6 | Pages sans formulaire : pas de formulaire de lead injecté, pas de CTA sticky/mid/end | relecture `script.js` lignes `noLeadFormPage` / `hasFormOnPage` | OK (à confirmer en navigateur) |
+| T7 | JSON-LD valide et FAQPage cohérent avec la FAQ visible | contrôle génération (`json.dumps`) + relecture | OK |
+| T8 | Pages de conversion `noindex, follow` hors sitemap | `grep robots` + cohérence `sitemap.xml` | OK (3 pages) |
+| T9 | Parcours formulaire de bout en bout (SMS, CRM, consentement) | À réaliser en préproduction avec endpoints réels | **En attente** |
+| T10 | QA visuelle desktop/mobile (menus mega-menu, hero avec formulaire, pages légales) | À réaliser dans un navigateur | **En attente** |
+| T11 | LP SEA fournies : disponibilité et formulaires | Lecture des pages publiques le 14/12/2026 (`01_AUDIT/06_RAPPORT_VERIFICATION_LP_SEA.md`) | OK côté public ; backend/CRM **à valider** |
+| T12 | Soumissions de formulaires : aucun envoi réel effectué | — | Conforme à la consigne |
