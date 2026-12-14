@@ -52,3 +52,18 @@
 ### À valider avant mise en production
 - Relecture juridique des pages légales (mentions, confidentialité, cookies, réclamations, accessibilité) et des encarts « À VALIDER ».
 - Indexation des pages de conversion (D5), contrat API CRM / CORS (D6), vérification des 4 LP (D7), partenaires/offres (D9), domaine (D10), plan de marquage (D11).
+
+## 2026-12-14 — Pages légales : reprise des informations officielles ComparateurPro
+
+### Source
+- Relevé des pages officielles le 14/12/2026 : `https://www.comparateurpro.fr/mentions-legales/` et `https://www.comparateurpro.fr/politique-de-confidentialite-donnees-personnelles/`.
+
+### Modifié
+- `tools/gen_legal_data.py` (nouveau) : contenus légaux vérifiés pour 8 pages (`mentions-legales`, `confidentialite`, `cookies`, `reclamations`, `nous-contacter`, `informations`, `qui-sommes-nous`, `partenaires-transparence`), chargés en surcharge de `gen_p1_data.py` par `tools/generate_pages.py`.
+- Données officielles intégrées : éditeur Hellodevis (SAS, capital 30 000 €, 5 avenue de la République, 75011 Paris, RCS Paris B 798 043 634) ; marques ComparateurPro et HelloLead ; hébergement des données OVH (Gravelines) ; contacts contact@comparateurpro.fr, dpo@comparateurpro.fr, 07 56 98 60 82 ; responsable des traitements Pierre Bénateau ; politique du 18 novembre 2026 (finalités et bases légales, décision automatique de routage, audiences publicitaires avec données hachées et pseudonymisées, vérification du formulaire par code SMS, conservation 6 mois puis anonymisation puis 3 ans, droits RGPD, prospection téléphonique B2C/B2B).
+- Champs restant « À VALIDER » car absents des pages officielles : numéro de TVA intracommunautaire, directeur de la publication, assurance RC pro de l’éditeur, médiateur de la consommation du site, liste nominative des partenaires, conditions financières de la mise en relation.
+- `tools/site_common.py` : note de bas de hero adaptée aux pages sans formulaire (plus de mention « aucune proposition n’est garantie » sur les pages légales), `body_html()` pour autoriser `strong` et liens `mailto:`/`tel:` dans les sections, `FAQPage` ajouté au JSON-LD des pages générées.
+- `cookies.html` : durée réelle du stockage du choix (`comparateurpro_cookie_choice_v1` sans expiration automatique, session pour `comparateurpro_attribution_v1`), vérifiée dans `script.js`.
+
+### Tests
+- `python3 tools/generate_pages.py --check` : 84 pages, 0 erreur ; `python3 tools/check_site.py` : 127 pages, 0 erreur, 0 avertissement ; `node --check` OK.
